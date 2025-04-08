@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Xrrd8hc.png)
+## Activities
 
 A variety of looting activities allow you to collect experience points, skill points, and money.
   
