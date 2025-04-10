@@ -37,7 +37,15 @@ You can find a keycard inside the building or blow up the keypad to open the pri
   * Police Department and Fire Stations: Documents
 
 * **Lootable Garages**   
-Across San Andreas, you can find garages whose doors can be blown open with dynamite. Inside, you'll find various items. A garage remains open for 15 minutes after being blown up. After that, it takes 30 minutes before it can be blown open again.
+Across San Andreas, you can find garages whose doors can be blown open with dynamite. Inside, you'll find various items. A garage remains open for 15 minutes after being blown up. After that, it takes 30 minutes before it can be blown open again.  
+
+You can achieve a streak by searching the next house, building, trash bin, or vehicle within a certain time limit:   
+Houses: within 5 minutes   
+Buildings: within 15 minutes   
+Trash bins: within 1 minute   
+Vehicles: within 2 minutes
+
+Starting from a streak of 3, you receive bonus skill points.
 
 ## Lootable Building Types
 
