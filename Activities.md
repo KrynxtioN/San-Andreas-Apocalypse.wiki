@@ -1,5 +1,8 @@
 ## Activities
 
+* **Quests**   
+   * [Click here for Quests](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Quests) 🏆
+
 * **Jobs**
    * Search the sea as a **Treasure Hunter** for treasures and shells.
 
