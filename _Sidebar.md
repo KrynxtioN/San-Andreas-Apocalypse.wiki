@@ -5,3 +5,5 @@
 * [Quests](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Quests)
 * [Items](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Items)
 * [User Interface](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/User-Interface)
+* [Collectibles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Collectibles)
+* [Colonys](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Colonys)
