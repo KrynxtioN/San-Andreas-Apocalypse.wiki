@@ -1,1 +1,37 @@
-/
+There is a Newcomer Questline that rewards you with the Survivor Pass upon completion. This pass allows you to leave the starting zone, explore San Andreas, and access other zones. Note: Not all zones are accessible right away.   
+Once you complete the second questline, you’ll receive an upgrade, which grants access to the territories controlled by the San Fierro Rippers.
+
+| Main Quests      | Character      |
+|--------------|---------------|
+| Badge and Batons | -  |
+| The Stolen Freeway    | -     |
+| Mysteries of the Lost Collection    | -     |
+| Evidence of the Truth    | -     |
+| Wrenches of the Wasteland    | -     |
+| The Stolen Sanchez    | -     |
+| The Pizza Rescue    | -     |
+| Firefighters Legacy    | -     |
+| Emergency Supplies    | -     |
+| The Fabric Factory    | -     |
+| The Tattoo Studio    | -     |
+| The Hair Salon Revival    | -     |
+| Dynamite Demolition    | -     |
+| Tuning Expert    | -     |
+| Breakout at the Prison    | -     |
+| Fire Against Steel    | -     |
+| Mission: Moonflight    | -     |
+| Vehicle Recovery Operation   | -     |
+| Treasure Hunter's Legend   | -     |
+| Bear Infestation    | -     |
+| The Legend of Bigfoot    | -     |
+
+| Quest Series      | Character      |
+|--------------|---------------|
+| Brains and Hordes | -  |
+| Mission: Moonflight | -  |
+
+| Standard Quests      | Character      |
+|--------------|---------------|
+| Nicotine in the Apocalypse | -  |
+| Fuel for Hope | -  |
+| Tools of Survival | -  |
