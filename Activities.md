@@ -1,11 +1,12 @@
 ## Activities
 
+* **Jobs**
+   * Search the sea as a **Treasure Hunter** for treasures and shells.
+
 * **Vehicle Missions**   
-At police stations, hospitals, and fire departments, you can find vehicles that start a mission when entered. The mission depends on the type of vehicle.   
-   * **Police Vehicles**
-   * **Ambulances**   
-Across San Andreas, injured survivors can be found. Pick them up and bring them to a hospital. For each injured survivor you collect, you receive experience points, and the survivor is loaded into your vehicle. If you exit the vehicle and end the mission prematurely, you receive fewer experience points per collected survivor than if you successfully complete the mission and deliver them to a hospital.
-   * **Fire Trucks**
+At police stations, hospitals, and fire departments, you can find special vehicles that start missions when entered. The type of mission depends on the vehicle you use — whether it's a police car, ambulance, or fire truck.
+Throughout San Andreas, you'll encounter different emergency situations. As part of these missions, your task is to respond accordingly: rescue injured survivors, assist in emergencies, or handle threats. Survivors or mission-related targets will be loaded into your vehicle upon interaction.
+You earn experience points for each successful action. If you abandon the mission by leaving your vehicle, you will still receive partial rewards based on your progress. However, completing the mission properly — such as bringing survivors to a hospital — grants you significantly more experience, money, and skill points.
 
 * **Nests**   
 Throughout San Andreas, you can find nests — nests full of zombies. They can be destroyed using dynamite. But beware(!): once a nest is destroyed, zombies will rush out. Zombies emerging from nests grant a bonus to experience points.
