@@ -1,3 +1,69 @@
+## Update #10 (v.0.9.9I) (15 December 2024)
+
++ Characters can now be gifted every four hours separately. The number of gifts a character has received is now tracked.
++ You can now complete the second newcomer questline to increase your Survivor Pass level.
++ Skill points are now given for activities.
++ The vehicle selection in the shops of Zones 1 and 2 has been expanded.
++ A new vehicle shop has been added in Zone 4.
++ Vehicle costs have been adjusted.
++ Vehicles can now be tuned in workshops. Workshops are marked on the map after killing 1,000 infected but can still be used even without unlocking the location. Tuning costs vehicle parts.
++ Garages have been added where you can buy engine upgrades. Speed can be increased up to 150% with five upgrades.
++ The vehicle shop in Bayside now only offers the Dinghy.
++ Breaking into houses or buildings can now trigger zombies rushing out when all boards are removed.
++ Sometimes, a character dialogue will now be shown.
++ More trash bins, vehicles, and houses have been added to Zones 1, 2, and 3.
++ The trash bin blocking a baton in Zone 1 has been removed.
++ Zone 3 now has a church.
++ Lootable houses can now contain zombies.
++ A new scavenging item has been added: Bottle.
++ You can now craft Molotovs in the crafting menu using fabrice, bottles, and lighters.
++ A new zone has been added near the San Fierro train station (Zone 4). It requires Survivor Pass Level 1 to enter.
++ Lootable vehicles now have random vehicle models.
++ Los Santos and Las Venturas are now danger zones with PvP enabled.
++ Fall damage is back.
++ Hitting another player now triggers a hit sound.
++ You can now enable or disable a red dot sight with the /reddot command.
++ More decorative NPCs have been added to Zones 1, 2, and 3. You can interact with them for experience points every 5 minutes.
++ Prestige items have been added. These can be bought with money and brain matter and generate money and experience points hourly.
++ A bloodscreen effect has been added.
+
+## Update #9 (v.0.9.9H) (8 December 2024)
+
++ Zone 1 has been expanded in terms of mapping.
++ The blip legend on the map now only shows locations for blips you have discovered at least once. You can now toggle blips on and off by clicking on their respective categories.
++ Fixed an issue where documents could not be collected.
++ Using the megaphone (/m [text]) now deducts one megaphone from your inventory.
++ Players now lose hunger and thirst over time. At 0%, they start losing health.
++ Using a bandage now triggers an animation.
++ New weapon dealers have been added, offering the following weapons: Rocket Launcher, Flamethrower, Minigun, and Satchels. Dealers restock new weapons 30 minutes after the last purchase.
++ Weapons are now stored in the inventory.
++ A crafting menu can now be accessed through the inventory.
++ You can now craft a campfire using wood and lighters, which can then be placed via the inventory.
++ In the leaderboard, the displayed money now combines cash on hand and money in your safe.
++ New activity: Nests. You can now destroy nests with dynamite to earn experience points. Zombies spawned from nests grant more experience points than usual.
++ Gaining experience points is now visually displayed above the player.
++ In the ambulance mission, survivors are now shown only within a 1000-meter radius, ensuring they spawn near your current location.
++ Experience points and money rewards for activities have been rebalanced.
+
+## Update #8 (v.0.9.9G) (1 December 2024)
+
++ Before entering a house/building to search, you now have to remove wooden planks from the doors. Each plank removed gives between 2 and 5 experience points. Additionally, removing a plank will give between 1 and 2 wood. Also, the remaining search time for a house/building is now displayed on the side of the screen.
++ The running style has been changed.
++ When searching Ammunation stores, vehicle parts were mistakenly given. This has been fixed, and now weapon parts are given instead.
++ Depending on the position of the object, an appropriate animation will now play when searching buildings.
++ Main quests are now also shown under F4.
++ While the F11 map is open, you can now hold the Tab key to see which zone corresponds to which number.
++ Dr. Brain now gives out syringes. You can use syringes to collect samples from infected by clicking on them.
++ Blips for searchable houses and buildings are now only shown when you’re close by.
++ Members of your own colony are now shown on the map.
++ In every main protection zone, there is now a helicopter that allows fast travel to another zone.
++ The chance of finding loot in houses has been increased.
++ You can now find more items in vehicles.
++ You now get experience points when looting, even if you don’t find anything.
++ Items you get while looting are now displayed more clearly.
+
+Additionally, gifts can now be collected by looting and killing zombies, and to match the Christmas season, a snow shader has been activated.
+
 ## Update #7 (v.0.9.9F) (24 November 2024)
 
 + New radio towers to unlock the following locations: weapon shops and hospitals. Additionally, more radio tower locations will now be revealed after visiting the first radio tower and collecting the diskette from it.
