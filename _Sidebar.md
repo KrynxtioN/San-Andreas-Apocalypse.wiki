@@ -9,3 +9,4 @@
 * [Colonys](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Colonys)
 * [Vehicles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Vehicles)
 * [Playerworld](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Playerworld)
+* [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)
