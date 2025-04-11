@@ -1,5 +1,11 @@
 ## Activities
 
+* **Vehicle Missions**   
+At police stations, hospitals, and fire departments, you can find vehicles that start a mission when entered. The mission depends on the type of vehicle.   
+
+   * **Ambulances**   
+Across San Andreas, injured survivors can be found. Pick them up and bring them to a hospital. For each injured survivor you collect, you receive experience points, and the survivor is loaded into your vehicle. If you exit the vehicle and end the mission prematurely, you receive fewer experience points per collected survivor than if you successfully complete the mission and deliver them to a hospital.
+
 * **Nests**   
 Throughout San Andreas, you can find nests — nests full of zombies. They can be destroyed using dynamite. But beware(!): once a nest is destroyed, zombies will rush out. Zombies emerging from nests grant a bonus to experience points.
 
