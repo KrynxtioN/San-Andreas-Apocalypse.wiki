@@ -11,5 +11,6 @@
 * [Vehicles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Vehicles)
 * [Playerworld](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Playerworld)
 * [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)
+* [NPCs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/NPCs)
 * [Events](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Events)
 * [Changelogs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Changelogs)
