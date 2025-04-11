@@ -1,5 +1,14 @@
 ## Activities
 
+* **Nests**   
+Throughout San Andreas, you can find nests — nests full of zombies. They can be destroyed using dynamite. But beware(!): once a nest is destroyed, zombies will rush out. Zombies emerging from nests grant a bonus to experience points.
+
+* **Airdrop Supplies**   
+Supply drops are regularly dropped from the sky and land at a randomly selected location. Once a supply drop has been collected, the next one will be dropped after 15 minutes. Supply drops contain a large number of items and are marked on the map with a Blip.
+
+* **Infected Survivors**   
+All across San Andreas, you can find infected survivors whimpering for mercy. When killed, they drop money. After being killed, they take 5 minutes to respawn. Using a syringe, you can take a blood sample from an infected survivor by clicking on them — but they must still be alive for this.
+
 A variety of looting activities allow you to collect experience points, skill points, and money.
   
 * **Abandoned Vehicles**   
