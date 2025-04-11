@@ -1,4 +1,80 @@
-### Update #4 (v.0.9.9D) (10 November 2024)
+## Update #7 (v.0.9.9F) (24 November 2024)
+
++ New radio towers to unlock the following locations: weapon shops and hospitals. Additionally, more radio tower locations will now be revealed after visiting the first radio tower and collecting the diskette from it.
++ Hospitals and weapon shops are now searchable. In weapon shops, you can find the new item "Weapon Part," while hospitals contain the new item "Bandage." Bandages can be used through the inventory to heal 5 HP.
++ Hunger and thirst mechanics have been added. Both are displayed in the HUD. Drinks no longer restore health, but instead quench thirst.
++ Ambulances are now available at hospitals. Entering an ambulance allows you to collect survivors, who spawn periodically. Once you deliver the survivors to a hospital, you will earn experience points and money.
++ The leaderboard has been overhauled and now includes different categories and additional statistics.
++ New player assistance has been added through information pickups, such as details on searchable vehicles and dumpsters.
++ Two new zones have been added, containing new car dealerships, buildings, houses, vehicles, and dumpsters for looting.
++ Uncollected help menu items and documents are now highlighted with a green marker.
++ Vehicles can now be repainted at Pay N' Spray locations.
++ A hot dog stand has been added, with hot dogs restoring 5% hunger.
++ New drink and snack vending machines allow players to purchase items with a simple click.
++ Another standard quest has been added.
++ Shop texts are now displayed correctly and are readable even at lower resolutions.
++ If you enter a vehicle tied to a quest, the delivery point is now marked with a flag on the map.
++ When gifting an item to a character, a dialogue box now appears instead of an info box.
++ During the tutorial, you are now immune to zombies.
++ A quest has been added for Pay ‘N’ Spray locations and a new spawn point.
++ A quest for the pizza delivery scooter has been added. Pizzerias can now be searched.
++ A new server payday happens every hour, where players earn an XP bonus based on the number of working generators and zombies killed in the past hour.
+
+## Update #6 (v.0.9.9E) (18 November 2024)
+
++ Additional infected survivors have been placed. Zone 1 now contains a total of 43 infected survivors.
++ The number of infected kills is now tracked. Infected will respawn after 10 minutes.
++ 13 new achievements related to killing infected survivors have been added.
++ Infected survivors now have a text label above them.
++ Dumpsters that have already been searched are now marked with a red marker instead of a white one.
++ When searching dumpsters, vehicles, and houses, a progress bar is now displayed at the edge of the screen.
++ A short animation is now played when searching dumpsters.
++ You now earn experience points and money when searching dumpsters, even if you find nothing.
++ Searchable vehicles now have a white or red marker indicating whether they can be searched.
++ A short animation is now played when searching items inside buildings.
++ Lootable vehicles no longer float in the air.
++ When searching a vehicle, a preview of the next item is now shown.
++ You can now set a record for the number of items clicked while looting a vehicle.
++ The radar is now hidden when looting a vehicle.
++ You will now automatically exit the vehicle after looting it.
++ Quests now have proper names.
++ Headshot streaks have been fixed and will now break if no headshots are made.
++ After completing the "Evidence of the Truth" quest, you will now receive the SAN News location on your radio.
++ In buildings, you now see how many objects/locations are searchable and how many you have already searched.
++ Found photos can now be viewed using F2.
++ Upon reaching the first radio tower, you will now receive the locations of all gas stations.
++ The Blip Legend has been expanded.
++ Gas stations can now be looted. The item "Wrench" can be found there.
++ The farmer and leather mask outfits can now be removed again.
++ In the inventory, numbers are no longer displayed for keys, outfits, and heads.
++ A new quest has been added in the backrooms of the Dillimore Hopes storeroom.
++ A second set of beginner tasks is now available to upgrade your Survivor Pass to level 1.
++ While talking to characters, you can now press 'P' to give them a gift.
+
+## Update #5 (v.0.9.9D2) (13 November 2024)
+
++ Keys in the shop can no longer be purchased twice.
++ Language can now be changed via F5.
++ A dialogue now appears when completing the gas station quest.
++ The gas station can now be exited again.
++ The back rooms of the gas station can now be entered.
++ The radio can now be used through the inventory.
++ Coordinates can now be received and managed via the radio. They can be used to mark locations on the map.
++ A lighter is now required to smoke a cigarette.
++ If a player goes AFK while sitting on benches, the animation will no longer be interrupted / benches cannot be left in AFK mode.
++ Leaving the zone now causes 5% health loss per second after 10 seconds, until the player re-enters the zone or dies.
++ New item: Camera (required for quest).
++ There are now infected survivors to be found in San Andreas. Killing them provides items, which may include special items or regular loot.
++ New item: Dynamite.
++ New collectible: Photos (currently 1 photo available, obtainable in a quest).
++ New collectible: Crafting recipes (currently 1 recipe available, obtainable in a quest).
++ Looted buildings are now saved correctly.
++ New quest: Cameras for Liam – Liam Parker is located in the back area of the gas station in Dillimore.
++ A new ped in the back area of the gas station now offers dynamite.
++ Required level for the radio in the item shop has been lowered to 15.
++ Blip legend expanded.
+
+## Update #4 (v.0.9.9D) (10 November 2024)
 
 + The leaderboard now correctly displays the top ten players in each category.
 + The correct number of experience points is now shown.
@@ -42,7 +118,7 @@ Quest System:
 
 (Various minor adjustments, bug fixes, and optimizations in preparation for future updates.)
 
-### UPDATE #3 (v.0.9.9C) (13 October 2024)
+## UPDATE #3 (v.0.9.9C) (13 October 2024)
 
 With this update, several new systems have been implemented, and as a player, there is now much more to explore and accomplish. There may still be some errors.
 
@@ -71,7 +147,7 @@ Vehicle system:
 + Map improvements in Dillimore.
 + New helpmenu entries added.
 
-### Update #2 (v.0.9.9B) (21 September 2024)
+## Update #2 (v.0.9.9B) (21 September 2024)
 
 + Patched several vulnerabilities to enhance overall stability.
 + Players are now automatically placed in AFK mode after 5 minutes of inactivity.
@@ -93,7 +169,7 @@ Looting System
 
 Various minor adjustments, bug fixes, and optimizations in preparation for future updates.
 
-### Update #1 (v.0.9.9A) (8 September 2024)
+## Update #1 (v.0.9.9A) (8 September 2024)
 
 + Inventory and item system (accessible with 'I')
 + More achievements (a total of 40 now)
