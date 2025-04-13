@@ -1,3 +1,294 @@
+## 22 v.0.9.9U (6 April 2025)
+
++ At Dr. Brain, you can now obtain not only syringes but also the crafting recipe for a syringe. This requires 50 blood samples. The interface has been redesigned.
++ Radio towers are now a different object. Each zone now contains one radio tower, which unlocks all locations within the same zone. Also, the diskette pickup has been replaced by an interactive keypad.
++ Interacting with Henry Walton now gives you access to the Treasure Hunter quest.
++ Asking Dr. Brain for help now causes him to send you the locations of all radio towers, provided you own a radio device.
++ Adjusted: As a party member, you now receive 25% of the XP that a nearby party member (within 15 meters) gains from killing zombies. As part of a colony, you receive 50% of the XP.
++ You now need to be level 25 to start the Treasure Hunter job.
++ Upon reaching a new rank, all newly unlocked systems will now be displayed.
++ Talking to the Survivor Pass storyline character and asking for help now reveals the locations of all quest givers, provided you have the Survivor Pass and a radio.
++ You can now stand up again from the benches inside Dillimore’s Hope. Additionally, while sitting, you now gain 5 XP every 10 seconds.
++ The Race Arena has received a visual update. Hotring Racers can now be purchased (bug fixed), and a new track has been added.
++ New colony activity: Money transporters left behind after the outbreak. Load them with money bags and deliver them to your colony’s shelter. After a delivery, the transporter respawns after 30 minutes. If destroyed, it drops its cargo, which can be picked up by anyone.
++ Gun shops now have blips on the map.
++ Daily and weekly tasks have been added. New daily tasks are generated after the daily restart, and weekly tasks every Sunday after the restart. Active tasks are displayed on the left side of the screen.
+
+## UPDATE #21 v.0.9.9T (30 March 2025)
+
+* The colony menu has been completely redesigned and now includes a list of all members with the following information:
+  * Rank
+  * Warnings
+  * Last login
+  * Join date
+  * Online status
+
++ The leader of a colony (Rank 5) can now assign ranks between 0 - 4 to members. Leaders can also issue warnings to impose sanctions within the colony.
++ The zone system has been reworked. The map is now divided into 24 zones. The first zone has been expanded and can still be left after obtaining the Survivor Pass.
++ Colonies can now fight for laboratories. More information on this can be found in the colony menu.
++ The weekly playtime of players is now saved. It resets every Sunday with the script restart.
++ Vehicles now have a trunk.
++ The team rank “Developer” has been added.
++ Colonies now have levels. Killing zombies grants experience points to the colony. Every fifth level unlocks an additional player slot and an additional vehicle slot.
+
+## UPDATE #20 v.0.9.9S (March 23, 2025)
+
++ In the interior of the Dillimore's Hope, players can now create a temporary party for free, where up to four additional players can be added. The party remains active until the player leaves the server. To create or join a party, the player must not be a member of a colony. As a party member, you will earn 50% of the experience points collected through zombie kills by your party members when you are near them. Party members will be displayed on the left side of the screen in a list. They will also be marked on the map (if the player has a radio and the radar is unlocked). The party can be managed using F7.
++ In San Andreas, storage rooms can now be found and blown up with dynamite, after which they can be looted.
++ Additional collectibles have been added to San Andreas: packages, horseshoes, tiki statues, and GTA III logos.
++ The server will now restart every 24 hours, with a 30-minute notice before the restart.
++ The shooting range is now functional. By practicing, players can unlock weapon skills for better and more flexible shooting.
+
+Furthermore, various adjustments, bug fixes, and preparations for future updates have been made.
+
+## UPDATE #19 v.0.9.9R (15 March 2025)
+
++ The HUD and radar (if a radio is equipped) are now hidden when a window with cinematic bars is opened.
++ Weather conditions that negatively affect indoor environments have been removed. Additionally, the weather now changes every hour.
++ Fewer zombies now spawn in zones.
++ Fixed the bug where players couldn’t switch weapons after dying.
++ Smaller safe zones are no longer displayed on the map but still exist.
++ All safe zones visible on the map now contain weapon boxes.
++ Objects can no longer be placed in safe zones.
++ The fishing shop in Los Santos is now a safe zone and an explorable location.
++ Vending machines (drinks, snacks, etc.) can now be blown up with dynamite. This grants experience points, money, and the corresponding item if stock is available. Vending machines now have a limited stock of 15 items. After being destroyed, they will restock after 15 minutes and can be blown up again.
++  The prison inmate quest at the Dillimore police station has been completed. The brother in the cabin on Mount Chiliad now provides additional information. Another new character has been added to the cabin, who believes in Bigfoot and offers a new quest.
++ Bears can now be found around Mount Chiliad. Killing them grants bear pelts, which are required for crafting certain clothing items.
++ Fixed the bug where inventory items couldn’t be scrolled after dying.
++ When buying or receiving a weapon, ammunition is now added to the existing weapon instead of granting a duplicate.
++ Ammunition is now correctly saved. Additionally, weapons with no ammo left will be removed.
++ The diving suit can now be equipped and unequipped through the inventory. To dive, oxygen is required, which can be obtained from fishing shops. An oxygen bottle provides 100 units of air. The diving suit’s oxygen tank can hold up to 1000 units, with 100 units allowing for 5 minutes of diving.
++ The treasure hunting activity now rewards players with seashells.
+
+## UPDATE #18 v.0.9.9Q (9 March 2025)
+
++ A new fisherman's shop has been added. Additionally, the following changes have been made: Each shop now has its own items, and two more treasure maps have been added. One is available at each shop. Furthermore, each shop now offers a part of the diving equipment.
++ When purchasing a piece of diving equipment for the first time, players now receive the crafting recipe for a diving suit.
++ A treasure hunter activity has been implemented. It can be found at the newly added fisherman's shop in Los Santos. With a boat, players can explore the waters of San Andreas and use a magnet to pull treasures from the sea. These treasures can be turned in for money. Once a total of 100 treasures have been found and turned in, players receive a Marquis.
++ The leaderboard now also displays the player's own position in each category.
++ Harvesting hemp and trees now grants 25 experience points.
++ Placed campfires are now saved. Additionally, players can heal at a campfire every 5 minutes.
++ From level 10 onwards, players can now purchase placeable weapon boxes. Furthermore, the number of weapons that can be stored in a weapon box can now be increased with the weapon expert skill.
++ The crafting menu now displays all items that belong to a crafting recipe. A scrolling function has been added, and the fields are now cleared after successfully crafting an item.
++ More achievements have been added.
++ The number of planted seeds and harvested plants and trees is now saved and has been integrated into the leaderboard.
++ The item combination of a crafting recipe can now also be viewed under F2.
+
+
+## UPDATE #17 v.0.9.9P (2 March 2025)
+
++ Weapons at weapon dealers now cost weapon parts in addition to money.
++ Various prices and requirements, such as for the Survivor Pass, have been adjusted.
++ Tuning parts now cost money and vehicle parts.
++ Radio towers can now only be used if you own a radio device. Additionally, floppy disk pickups are now located at radio towers, allowing you to obtain new locations instead of a marker.
++ Gas pumps now have a limit of 250 liters. Every hour, a gas pump refills with some fuel.
++ When talking to a fish shop character for the first time, you will now receive the locations of all fish shops.
++ More purchasable shelters have been placed. Additionally, shelters can now be turned into colony shelters, allowing colony members to use them as well.
++ Snack and drink vending machines have been placed in Zones 2, 3, and 4.
++ A new mini-task has been added: In safe zones, NPCs who are hungry or thirsty will occasionally appear. Clicking on them allows you to give them something. A random item from the food and drink category will be selected. Completing this task grants 100 experience points.
++ New skill: Vehicle Expert (Max Level: 20) – With each new level, you gain an additional vehicle slot.
++ Crafting recipes obtained under F2 are now displayed correctly.
++ Every 15 minutes, a newsbox will now appear in the chat. Each newsbox grants all players an experience bonus. The amount is calculated as follows: (5 * your level) * number of logged-in players.
++ Leaderboards can now be viewed in all zones.
++ A garage has been added to the safe zone in Zone 4. Additionally, boats and planes can now also be unparked.
++ If a spawn point was set to a shelter, it could not be undone. This issue has been fixed.
++ Team members can now set their spawn to their current position.
++ A maximum of $50,000 can now be stored in the safe.
++ More achievements have been added.
++ Fast travel is working again.
+
+## UPDATE #16 v.0.9.9O (23 February 2025)
+
++ Inventory items can now be categorized. Available categories: Food/Drink and Healing.
++ Added more thirst-quenching items: Beer, Lemonade, Coffee, Pumpkin Spice Latte, Love Potion, Apple Juice, and Orange Juice.
++ The document inside the fire station can now be collected.
++ Explorable locations with shops or similar (where zombies would be disruptive) are now safe zones.
++ Completing quests now also grants Brain Mass and Skill Points.
++ Quest series can now be found under F4.
++ Fire station buildings now have fire trucks. Entering one starts a mission: Rescue survivors who have caught fire.
++ Zombies now produce sounds.
++ The player interaction menu can no longer be opened by clicking on yourself.
+
++ Added three new explorable locations:
+  + Fisher Shop - Tierra Robada
+  + Fisher Shop - Angel Pine
+  + Seed Shop
+
+Various adjustments and bug fixes have also been made.
+
+## UPDATE #15 v.0.9.9N (16 February 2025)
+
++ The issue where the exit warning would not be dismissed after leaving and re-entering Zone 1 without a Survivor Pass has been fixed. Additionally, the exit warning has been visually enhanced.
++ When entering a zone, its name is now displayed.
++ The window for the Valentin event can now be closed. Collected praline boxes are now counted correctly.
++ House, building, and shelter blips are now hidden by default.
++ Help icons can now only be clicked when in close proximity.
++ When searching houses, the information message is now only displayed once.
++ The F11 map and the radar can now only be used once you have a radio.
++ Four additional possible interiors have been added for gun shops and sex shops/strip clubs.
++ Two additional tutorial pickups have been added for water dispensers and snack machines.
++ Two new achievements have been added.
++ Some decorative NPCs did not grant any experience points when clicked. This bug has been fixed.
++ Increasing your skills is now only possible from level 25 onward.
++ You now need to reach level 5 to ask characters for a tip.
++ To receive standard quests when speaking with characters, you now need to reach level 10.
++ Keys in the shop can no longer be purchased twice. Additionally, prices have been adjusted, the window has been visually enhanced, and a new key—the key to Crazy Joe’s Barn—is now available for purchase.
++ Additional decorative peds have been added.
++ In Zone 2, you can now find a character from whom you can collect a safe key every 12 hours.
++ In some Pay ‘N’ Sprays, you couldn’t see your vehicle while recoloring it. This has been fixed.
++ A weapon shop for rocket launchers and flamethrowers has been added.
++ In the settings, you can now reset your selected favorite character by double-clicking on it again.
++ The blips for dropped crates are now only shown if you have a radio.
++ The information about the Valentine’s event now appears only once.
++ Clicking on another player now opens the player interaction menu, allowing you to pass items to them.
++ Casinos in Las Venturas can now be entered, and a safe can be blown up inside.
++ During character creation, you are now notified if you have entered a name that is already taken.
+And further bug fixes, adjustments, and quality of life changes.
+
+## UPDATE #14 (v.0.9.9M) (9 February 2024)
+
++ In police stations (except for the one in Dillimore), players can now find the key to the prison cells while looting, allowing them to open them. Killing infected prisoners grants a baton. The cells can be opened by clicking the keypad on the wall next to them. There is a chance that the mechanism is broken, preventing the cells from opening.
++ Players could sometimes enter and exit zones without meeting the necessary requirements. This issue has been fixed.
++ The prison cells in the Dillimore police station can now be blown up. Behind them is a new character with a new quest.
++ More searchable (clickable) objects have been added to the game world.
++ Players now receive an experience point bonus for searching all searchable objects in a house/building.
++ Questlines focused on item delivery are now available under F3. A questline has three stages.
++ Water dispensers have been added. Clicking on them allows players to drink.
++ Some vehicle shops were unusable. This has been fixed.
++ Players can now plant apple trees, orange trees, and weed. Seeds can be obtained from the seed shop of the new character and by harvesting the respective plants. Harvested apples and oranges can be eaten, and grass can be used to craft joints.
++ Characters can now be asked for a tip during conversations.
++ Randomly generated vehicle dealers can now be found across San Andreas.
++ A junkyard has been added in Los Santos. Players can turn in lootable vehicles here to receive vehicle parts. A tow truck is required to tow vehicles, which can be found at the scrapyard. The system also introduces the quest "Vehicle Recovery."
++ Decorative campfires have been placed at appropriate locations.
++ Various new objects in the game world can now be searched by clicking on them.
++ When leveling up, players now see what has been unlocked with the new level, if anything.
++ More decorative NPCs have been placed in the world.
++ Players can now achieve a streak while looting (houses, buildings, dumpsters, and vehicles), granting skill points.
++ Supply crates now regularly fall from the sky, containing a large number of items. They are marked on the map.
++ Police stations now have an additional possible interior, where players can find an evidence room along with the usual loot objects. The door can be opened by either blowing it up with dynamite or using a keycard found elsewhere. Evidence rooms contain items such as gunpowder.
++ Fast travel now costs brain mass. Additionally, a new fast travel destination has been added: Pirate Island, which unlocks at level 100.
++ In police and fire station interiors, players can now find a new document that unlocks crafting recipes for handcuffs and fire extinguishers.
++ Discoverable locations have been added. Discovered locations can be viewed under F2.
++ A cave has been added where players can mine stones and diamonds.
++ Two new quests have been added: "Mission: Moon Flight" and "Fire Against Steel."
++ A new safe zone has been added in the Los Santos desert, home to a new faction: a group of former soldiers.
++ Randomly generated tanks can now be found and destroyed using Molotovs and flamethrowers.
++ The generator in Safe Zone 1 (Dillimore) is now automatically refilled.
++ The inventory can now be scrolled.
++ Upon reaching level 10, players now receive the quest "Brains and Hordes."
+
+## Update #13 (v.0.9.9L) (2 February 2024)
+
++ There are now three different types of loot items: very common, common, and less common.
++ Zone 4 is now displayed on the map when pressing TAB. Additionally, Zone 4 now also has a generator.
++ Progress bars for generators are now displayed correctly.
++ Zombies spawning in the building for the quest "Cameras for Liam" are now visible to all players.
++ Additional vehicles have been added that can spawn as searchable vehicles.
++ Fast travel to Zone 4 is now possible.
++ There are now purchasable garages, whose doors can be opened and closed by the owner using the command /mg.
++ The map has been expanded with several thousand objects.
+
++ 5 New Main Quests:
+  + The Fabric Factory – Collect 500 fabric scraps to receive the key to the fabric factory.
+  + The Tattoo Studio – Collect 350 units of tattoo ink to receive the key to the tattoo studio.
+  + The Hair Salon – Collect 600 scissors to receive the key to the hair salon.
+  + Dynamite Recipe – Destroy 10 zombie nests to obtain the crafting recipe for dynamite.
+  + Tuning Expert – Kill 500 infected survivors to unlock the locations of the tuning garages.
+
++ Vehicles can now be refueled at gas stations, provided there is still fuel in the pump.
++ Obtained crafting recipes can now be viewed under F2.
++ Killing infected survivors now drops money instead of items.
++ There are now purchasable objects for colonies that can be used as bases.
++ Toll stations have been added.
++ A new skill, "Weapon Expert," has been added.
++ The kilometers traveled by a vehicle are now saved and displayed on the speedometer.
++ Changing a vehicle’s color now costs 25 spray cans.
++ There is now a 1:5 chance that a killed zombie drops a chip. Chips will be needed for quests in the future. 
++ New Diving Gear: Diving goggles, diving fins, and oxygen. These items can be purchased at the new fisherman's shop.
++ A fisherman's shop has been added, where players can buy diving goggles, diving fins, and oxygen. Additionally, there is a new quest in the shop that rewards a diving suit.
++ Players can now collect seashells near water, which can be exchanged at the fisherman’s shop and are required for quests.
+
++ The race arena now displays how many players are in a lobby. Additionally, race rewards have been adjusted:
+  + 1st place: 10 race tokens
+  + 2nd place: 5 race tokens
+  + rd place: 3 race tokens
+
++ Players can now purchase Hotring Racer vehicles in front of race arenas.
++ A major performance-impacting bug has been fixed.
++ The chance of zombies spawning in houses has been set to 1:2. Additionally, a bug causing zombies to be invisible in some interiors has been fixed.
++ The inventory limit for weapons is now 40.
++ The experience points gained from activities and quests have been adjusted.
+
++ Fast travel now requires level 25.
+  + At level 25, players can travel between Zone 1 and Zone 2.
+  + More destinations unlock at higher levels.
+  + NPCs are now stationed at all fast-travel helicopters.
+  + When closing the fast-travel window, players no longer get stuck inside the vehicle but instead exit automatically.
+
++ New Lucky Wheel Rewards:
+  * Experience points
+  * Money
+  * Brain mass
+  * Free spin
+  * Coupons
+  * Items
+  * SA Coin Box
+  * Vehicle Box
+
++ Lucky wheels are now available in all zones.
++ Collision immunity for 10 seconds after spawning or park out a vehicle. 
++ 25 new purchasable shelters.
++ Bonus codes can now be redeemed under F5.
++ The blip legend now allows players to toggle blips for lootable houses and buildings on or off.
++ Three additional vehicle shops and three additional weapon shops have been added.
++ Prices for vehicles and weapons have been adjusted.
++ New items: SA Coin Boxes, Vehicle Boxes, Tires, Engine, Item boxes, toolboxes, engines, tires, hammers, screws, saws, and nails.
++ In Zone 2, players can now open safes if they have the required keys, obtaining a randomly selected box as a reward.
+
++ The bonus code "ANEWHOPE" can now be redeemed via F5. It grants:
+  * 250 Brain Mass
+  * 10 Crowbars
+  * 2 Vehicle Slots
+  * Status: San Andreas Apocalypse
+
+## Update #12 (v.0.9.9K) (26 January 2024)
+
++ A new radio tower has been added for tattoo studio locations.
++ Two new quests have been added, requiring fireman helmets and bandages. Additionally, two new crafting recipes (fire extinguisher and medkit) are available upon completing the new quests.
++ Police stations now feature police vehicles, which you can enter to start a vehicle mission, where you pick up survivors on the run.
++ Hunger and thirst are now correctly deducted.
++ A Pay 'N' Spray gate that wasn't opening has been fixed.
++ Race arenas have been added in Los Santos, Las Venturas, and San Fierro, where regularly scheduled server-generated races take place.
++ Headwear and outfits are now displayed correctly in the inventory again.
++ When you copy the YT/Discord link, an info box now appears.
++ Weapon boxes have been updated for the new weapon system and now function as expected. The number of weapons that can be stored is limited to 5.
++ New item: Spray can.
++ Campfires are now destroyed after 5 minutes.
+
+And other small things.
+
+## Update #11 (v.0.9.9J) (19 January 2024)
+
++ New Items: Water bottles and chips. Items can now be bought to-go at vending machines with a right-click.
++ New Item: Hot Dog. Hot dogs can now be bought to-go at hot dog stands with a right-click.
++ Weapons dropped by dead players can now be picked up.
++ Ammo is now deducted when shooting.
++ The shooting range is now located in Zone 1.
++ New Items: Ammo for pistols, SMGs, assault rifles, and rifles. Ammo can be found in houses, buildings, dumpsters, and vehicles.
++ Campfires now heal players when nearby.
++ Vehicles spawn at their parking location when the script starts.
++ The radio has been fixed and is usable again.
++ Vehicles now lose fuel.
++ New radio towers have been added for hair salons, Cluckin’ Bells, bars, fire stations, and police stations locations. Also from now you only need to approach a radio tower to receive new location data.
++ A vehicle interaction menu can now be opened by clicking on a player-owned vehicle. This allows locking/unlocking, reparking, and viewing ownership details.
++ Four locations are now available for purchasing airplanes.
++ Non-clickable objects in buildings have been replaced with clickable ones.
++ Supermarkets, Cluckin' Bells, bars, Burgershots, donut shops, hair salons, police stations, fire stations, and tattoo studios can now be looted. Supermarkets have candy, Cluckin' Bells have chicken legs, bars have wine, Burgershots have burgers, donut shops have donuts, tattoo studios have tattoo ink, hair salons have scissors, and police/fire stations have police hats and firefighter helmets as an exclusive item.
++ HUD ammo display is now correct.
++ Misplaced dumpster in Zone 1 safe zone has been removed.
++ Shelters can now be purchased and are marked with an "S" on the map. Players can spawn at their shelters.
++ Command /m has been fixed.
+
 ## Update #10 (v.0.9.9I) (15 December 2024)
 
 + Characters can now be gifted every four hours separately. The number of gifts a character has received is now tracked.
