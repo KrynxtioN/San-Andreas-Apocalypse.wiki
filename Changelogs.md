@@ -1,3 +1,16 @@
+## UPDATE #23 v.0.9.9V (13 April 2025)
+
++ Collecting a supply package now also grants 1000 experience points and 10 skill points.
++ Searching a supply package can now be cancelled with ‘E’.
++ The number of destructible tanks that can exist simultaneously has been limited to 15.
++ The possible vehicle models for lootable vehicles have been expanded. They are now sorted into 3 rarity tiers. The rarer the vehicle, the more items it can contain. Additionally, the clickable items are now displayed more clearly, and looting a vehicle can now also be cancelled with ‘E’.
++ Trash bins can no longer be clicked through windows. Also, searching trash bins can now be cancelled with ‘E’.
++ The keycard for the prison cells inside the police station (in lootable buildings) can now only be found once per interior. A bug was also fixed where players weren’t automatically teleported into a specific interior after breaking open the door.
++ Blowing up a searchable garage now grants 250 experience points and 100 skill points. Additionally, each player can now search the garage once.
++ More possible daily and weekly tasks have been added.
++ Players now receive 5 daily and weekly tasks.
++ More items can now be found during all loot activities.
+
 ## 22 v.0.9.9U (6 April 2025)
 
 + At Dr. Brain, you can now obtain not only syringes but also the crafting recipe for a syringe. This requires 50 blood samples. The interface has been redesigned.
