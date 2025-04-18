@@ -3,3 +3,4 @@
 * Photos
 * Packages
 * Status
+* Prestige Objects
