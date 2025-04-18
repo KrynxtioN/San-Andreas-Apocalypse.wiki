@@ -12,6 +12,7 @@
 * [Playerworld](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Playerworld)
 * [Systems](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Systems)
 * [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)
+* [Bossfights](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Bossfights)
 * [NPCs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/NPCs)
 * [Events](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Events)
 * [Changelogs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Changelogs)
