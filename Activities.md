@@ -8,7 +8,6 @@
    * Collect stones, ores, and diamonds as a **Cave Explorer**.
    * Collect wood and process or sell it as a **Lumberjack**.
 
-
 * **Vehicle Missions**   
 At police stations, hospitals, and fire departments, you can find special vehicles that start missions when entered. The type of mission depends on the vehicle you use — whether it's a police car, ambulance, or fire truck.
 Throughout San Andreas, you'll encounter different emergency situations. As part of these missions, your task is to respond accordingly: rescue injured survivors, assist in emergencies, or handle threats. Survivors or mission-related targets will be loaded into your vehicle upon interaction.
