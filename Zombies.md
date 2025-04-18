@@ -1,1 +1,1 @@
-Zombies roam all across San Andreas. Kill them to earn experience points and money.
+Zombies roam all across San Andreas. Kill them to earn experience points and money. Kill zombies with headshots without missing to build a headshot streak and earn bonus experience points and money.
