@@ -2,3 +2,4 @@
 * Radio
 * HUD
 * Nametag
+* Scoreboard
