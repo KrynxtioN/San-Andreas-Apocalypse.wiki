@@ -5,8 +5,8 @@
 
 * **Jobs**
    * Search the sea for treasures and shells as a **Treasure Hunter**.
-   * Collect stones, ores, and diamonds as a **cave explorer**.
-   * Collect wood and process or sell it as a **lumberjack**.
+   * Collect stones, ores, and diamonds as a **Cave Explorer**.
+   * Collect wood and process or sell it as a **Lumberjack**.
 
 
 * **Vehicle Missions**   
