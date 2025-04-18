@@ -4,7 +4,10 @@
    * [Click here for Quests](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Quests) 🏆
 
 * **Jobs**
-   * Search the sea as a **Treasure Hunter** for treasures and shells.
+   * Search the sea for treasures and shells as a **Treasure Hunter**.
+   * Collect stones, ores, and diamonds as a **cave explorer**.
+   * Collect wood and process or sell it as a **lumberjack**.
+
 
 * **Vehicle Missions**   
 At police stations, hospitals, and fire departments, you can find special vehicles that start missions when entered. The type of mission depends on the vehicle you use — whether it's a police car, ambulance, or fire truck.
