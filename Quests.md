@@ -2,7 +2,7 @@
 There is a Newcomer Questline that rewards you with the Survivor Pass upon completion. This pass allows you to leave the starting zone, explore San Andreas, and access other zones. Not all zones are accessible right away. Once you complete more questlines, you’ll receive upgrades, which grants access to the territories controlled by other colonys.   After obtaining the Survivor Pass, you can receive the locations of all quest givers.
 
 * **Daily & Weekly Tasks**   
---
+With the daily script restart, players receive 5 randomly selected daily tasks. If it's Sunday, they also receive 5 randomly selected weekly tasks.
 
 | Main Quests      | Character      |
 |--------------|---------------|
