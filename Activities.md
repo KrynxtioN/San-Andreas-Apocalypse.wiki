@@ -1,4 +1,4 @@
-## Activities
+# Activities
 
 * **Quests**   
    * [Click here for Quests](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Quests) 🏆
@@ -23,7 +23,7 @@ Supply drops are regularly dropped from the sky and land at a randomly selected 
 * **Infected Survivors**   
 All across San Andreas, you can find infected survivors whimpering for mercy. When killed, they drop money. After being killed, they take 5 minutes to respawn. Using a syringe, you can take a blood sample from an infected survivor by clicking on them — but they must still be alive for this.
 
-A variety of looting activities allow you to collect experience points, skill points, and money.
+### A variety of looting activities:
   
 * **Abandoned Vehicles**   
 They can be found throughout San Andreas. Entering a vehicle initiates the looting process, which involves clicking on as many on-screen items as possible within 15 seconds. The more items you click, the more rewards you receive. Once a vehicle has been looted, it enters a 15-minute cooldown before it can be looted again. This cooldown applies only to the individual player. Other players who have not yet looted the vehicle can still do so. A marker on the vehicle indicates its status: white (lootable) or red (not lootable).
