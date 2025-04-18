@@ -1,1 +1,1 @@
-/
+Zombies roam all across San Andreas. Kill them to earn experience points and money.
