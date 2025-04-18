@@ -4,7 +4,9 @@ There is a Newcomer Questline that rewards you with the Survivor Pass upon compl
 * **Daily & Weekly Tasks**   
 With the daily script restart, players receive 5 randomly selected daily tasks. If it's Sunday, they also receive 5 randomly selected weekly tasks.
 
-| Main Quests      | Character      |
+### Main Quests   
+
+| Quest      | Character      |
 |--------------|---------------|
 | Badge and Batons | -  |
 | The Stolen Freeway    | -     |
@@ -28,12 +30,16 @@ With the daily script restart, players receive 5 randomly selected daily tasks. 
 | Bear Infestation    | -     |
 | The Legend of Bigfoot    | -     |
 
-| Quest Series      | Character      |
+### Quest Series  
+
+| Series      | Character      |
 |--------------|---------------|
 | Brains and Hordes | -  |
 | Mission: Moonflight | -  |
 
-| Standard Quests      | Character      |
+### Standard Quests  
+
+| Quest      | Character      |
 |--------------|---------------|
 | Nicotine in the Apocalypse | -  |
 | Fuel for Hope | -  |
