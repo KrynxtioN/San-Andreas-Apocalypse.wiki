@@ -1,3 +1,75 @@
+## UPDATE #25 v.0.9.9X (27 April 2025)
+
++ In the weapon skill training window, it now clearly shows which weapon skills are unlocked with each class.
++ Weapon skills were previously activated only after a reconnect upon successful training. This has been fixed.
++ Ammunition was not deducted when firing a Minigun. This issue has been resolved.
++ The sprint level system now functions as intended.
++ The following weather types have been removed: Fog and Sandstorm.
++ Earthquakes can now occur, influencing gameplay.
++ Weapon boxes could not be purchased. This issue has been fixed.
++ In Zone 1, players can now purchase the "Black Board" object starting at level 30. A Black Board can be placed and customized with text. It can be interacted with by clicking on it.
++ Fisher shop NPCs now provide a location when asked for help.
++ New items added: Meat, Leather, and Trash.
++ Killing animals now drops Meat. Cows have been added in Zone 1. Killing a cow also drops Leather.
++ 23 new achievements have been added.
++ One new daily task and one new weekly task have been added.
++ Some locations could not be selected using the radio. This issue has been fixed.
++ Area 51 has been mapped.
++ Previously, campfires allowed a one-time healing of 75 HP with a global cooldown of 5 minutes. Now, healing is independent per campfire, but each has its own 10-minute cooldown.
++ The Medic skill now provides the following benefits:
+    Level 1: Bandages heal 10% of health.
+    Level 2: Bandages heal 15% of health.
+    Level 3: Bandages heal 20% of health.
+    Level 4: Bandages heal 25% of health.
+    Level 5: Bandages can now be found outside of hospitals.
++ Lootable vehicles no longer float in the air.
++ The UI for daily and weekly tasks is now hidden while the Payday is displayed.
++ Trash can now be collected by driving over it with a street sweeper vehicle. Trash can be sold. 
++ The prison in Los Santos can now be entered.
++ More discoverable locations have been added. 
++ Safe zones now only appear on the map after discovering the corresponding location.
++ Zone 3 has been mapped.
++ When collecting a free spin, the incorrect time was displayed. This has been fixed.
++ The Minigun from the Bigfoot quest could not be collected. This issue has been fixed.
++ Fast travel is now functional again.
++ Fuel could not be used. This has been fixed.
++ Item and tool crates can now be opened through the inventory. Item crates contain up to 50 loot items; tool crates contain up to 50 tool items.
++ SAA Coin crates can now be opened and contain up to 50 SAA Coins.
++ The following leaderboard categories are now available: Harvested Plants / Trees and Killed Animals.
++ The first Survivor Pass upgrade no longer requires specific quests; completing any 5 quests is now sufficient.
++ The growth time for plants was previously miscalculated. Plants now require 4 hours to grow before harvesting. Trees are harvested with a click; hemp is harvested using the "H" key (while standing near the hemp plant).
++ Entering Zone 19 (Area 51) now requires the second Survivor Pass upgrade.
++ Animals can no longer be killed from inside a vehicle.
++ The Bigfoot quest can now be completed.
++ Information in the Shooting Range window was incorrect. This has been corrected.
++ A Vehicle Shooter Arena (fun activity) has been added at the Los Santos stadium.
++ Zones 12 and 16 have been mapped.
++ Safes can now be purchased as placeable objects.
++ Cacti can now be planted. Cactus seeds are available in the seed shop.
++ The Race Arena now has a map blip.
++ A bug that prevented players from leaving a building has been fixed.
+
+And various other bug fixes, text adjustments, and improvements.
+
+## UPDATE #24 v.0.9.9W (20 April 2025)
+
++ 13 new achievements have been added.
++ Additional items are now available in fishing shops: Bait: Worms, Shrimps, Meat, Fishing Hook and Fishing Net
++ The Cave Explorer (Mining) activity now includes iron and gold ore. The mining system has also been made more complex and is now a mini-game.
++ A new job activity can now be found in Zone 1: Lumberjack. You can sell logs or process them to obtain wood.
++ Zone 1 now features a furnace, which allows you to smelt iron and gold ores into bars.
++ A sprint level system has been introduced. The higher your level, the longer you can sprint continuously. Your progress is shown during running, but the display can be disabled if desired.
++ Infected survivors, collectibles, lootable houses, and zombie nests can now be found in Zone 1.
++ The wheel of fortune prizes now update only after a spin. You must now confirm the reward by pressing the spacebar. A wheel of fortune is also now available in Zone 1.
++ Lootable garages are now available in Zone 1.
++ The number of blown-up garages and the number of times you’ve completed the Cave Explorer job are now being saved.
+
+Several reported bugs have been fixed, including:
++ Zones that couldn't be entered
++ Daily tasks not counting correctly
++ Trash bins that couldn’t be searched
++ And other minor issues
+
 ## UPDATE #23 v.0.9.9V (13 April 2025)
 
 + Collecting a supply package now also grants 1000 experience points and 10 skill points.
