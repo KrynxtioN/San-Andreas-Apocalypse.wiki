@@ -1,1 +1,1 @@
-/
+You can collect experience points through various activities. By collecting experience points, you can level up. A higher level unlocks additional gameplay options. To level up, you need `250 × (your level + 1) + ((your level + 1) × 25)` experience points. If any gameplay features are unlocked when you level up, they will be displayed.
