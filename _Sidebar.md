@@ -4,6 +4,7 @@
 * [Accounts and Characters](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Accounts-and-Character)
 * [User Interface](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/User-Interface)
 * [Activities](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Activities)
+* [Levelsystem](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Levelsystem)
 * [Quests](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Quests)
 * [Bossfights](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Bossfights)
 * [Items](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Items)
