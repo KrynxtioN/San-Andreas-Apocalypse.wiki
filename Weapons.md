@@ -1,1 +1,3 @@
 * By successfully completing the training for the respective weapon class in the shooting range, weapon skills can be unlocked.
+* Weapons are stored in the inventory. You can carry up to 10 weapons. If you die, you lose the weapon you're currently carrying. For a short period, they can be picked up again.
+* Most weapons can be purchased in shops. Some weapons can only be crafted or unlocked through quests. There are also weapon dealers who spawn randomly and offer weapons that are not available in shops.
