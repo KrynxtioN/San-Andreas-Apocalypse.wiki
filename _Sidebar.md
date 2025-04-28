@@ -16,5 +16,6 @@
 * [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)
 * [Skills](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Skills)
 * [NPCs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/NPCs)
+* [Objects](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Objects)
 * [Events](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Events)
 * [Changelogs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Changelogs)
