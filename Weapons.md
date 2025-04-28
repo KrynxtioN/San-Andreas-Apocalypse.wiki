@@ -1,1 +1,1 @@
-/
+* By successfully completing the training for the respective weapon class in the shooting range, weapon skills can be unlocked.
