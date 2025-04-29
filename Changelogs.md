@@ -230,7 +230,7 @@ Various adjustments and bug fixes have also been made.
 + During character creation, you are now notified if you have entered a name that is already taken.
 And further bug fixes, adjustments, and quality of life changes.
 
-## UPDATE #14 (v.0.9.9M) (9 February 2024)
+## UPDATE #14 (v.0.9.9M) (9 February 2025)
 
 + In police stations (except for the one in Dillimore), players can now find the key to the prison cells while looting, allowing them to open them. Killing infected prisoners grants a baton. The cells can be opened by clicking the keypad on the wall next to them. There is a chance that the mechanism is broken, preventing the cells from opening.
 + Players could sometimes enter and exit zones without meeting the necessary requirements. This issue has been fixed.
@@ -524,8 +524,8 @@ Additionally, gifts can now be collected by looting and killing zombies, and to 
 + The double purchase bug in the item shop has been fixed.
 
 New items:
-+ Cigars (restores 75% health)
-+ Joints (restores 25% health)
+  * Cigars (restores 75% health)
+  * Joints (restores 25% health)
 
 + The info box now shows a small bar representing the remaining display time.
 + There are now zones in addition to protection zones. Zones are PvP+free areas. The first zone, "Zone 1", can be left once you have obtained the Survivor Pass.
@@ -572,9 +572,9 @@ With this update, several new systems have been implemented, and as a player, th
 + New quest with Ronald Dark (find police badges and batons).
 
 Vehicle system:
-+ Buy vehicles and store them in your garage.
-+ Start engine with X, toggle lights with L.
-+ Vehicles require gasoline.
+  * Buy vehicles and store them in your garage.
+  * Start engine with X, toggle lights with L.
+  * Vehicles require gasoline.
 
 + More buildings to explore.
 + Gain experience points for character interactions.
