@@ -13,6 +13,7 @@
 * [Colonys](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Colonys)
 * [Vehicles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Vehicles)
 * [Playerworld](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Playerworld)
+* [Shops](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Shops)
 * [Systems](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Systems)
 * [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)
 * [Skills](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Skills)
