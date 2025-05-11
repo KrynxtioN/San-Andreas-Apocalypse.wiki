@@ -61,6 +61,9 @@ You can find a keycard inside the building or blow up the keypad to open the pri
 * **Lootable Garages**   
 Across San Andreas, you can find garages whose doors can be blown open with dynamite. Inside, you'll find various items. A garage remains open for 15 minutes after being blown up. After that, it takes 30 minutes before it can be blown open again.  
 
+* **Bossfights**
+   * [Click here for Bossfights](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Bossfights) 💀
+
 You can achieve a streak by searching the next house, building, trash bin, or vehicle within a certain time limit:   
 * Trash bins: within 1 minute
 * Houses: within 5 minutes  
