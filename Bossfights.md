@@ -1,2 +1,2 @@
-### Bigfoot   
+* **Bigfoot**  
 After defeating Bigfoot for the first time and completing the related quest, players gain access to a Minigun with limited ammo every 4 hours and are given the location of the Bigfoot Club. At this location, they’ll find both the Bigfoot Prison and the Bigfoot Clubhouse. By turning in 50 Bigfoot heads at the prison, players receive a key to the Clubhouse. Inside the Clubhouse, they unlock the "Bigfoot Club" spawn point and can repeatedly turn in 25 Bigfoot heads in exchange for experience points, a safe key, and a random item crate.
