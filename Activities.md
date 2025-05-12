@@ -7,6 +7,12 @@
    * Search the sea for treasures and shells as a **Treasure Hunter**.
    * Collect stones, ores, and diamonds as a **Cave Explorer**.
    * Collect wood and process or sell it as a **Lumberjack**.
+   * Collect trash using a sweeper as a **Street Cleaner**.
+   * Collect trash in the sea as an **Ocean Cleaner**.
+   * Search for treasures with a metal detector as a **Treasure Seeker**.
+   * Assist in towing vehicles as a **Mechanic Helper**.
+
+* **Fishing**
 
 * **Vehicle Missions**   
 At police stations, hospitals, and fire departments, you can find special vehicles that start missions when entered. The type of mission depends on the vehicle you use — whether it's a police car, ambulance, or fire truck.
@@ -59,7 +65,7 @@ You can find a keycard inside the building or blow up the keypad to open the pri
   * Police Department and Fire Stations: Documents
 
 * **Lootable Garages**   
-Across San Andreas, you can find garages whose doors can be blown open with dynamite. Inside, you'll find various items. A garage remains open for 15 minutes after being blown up. After that, it takes 30 minutes before it can be blown open again.  
+Across San Andreas, you can find garages whose doors can be blown open with dynamite. Inside, you'll find various items. A garage remains open for 15 minutes after being blown up. After that, it takes 30 minutes before it can be blown open again. There are also garages that may contain a vehicle which can be dismantled. 
 
 * **Bossfights**
    * [Click here for Bossfights](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Bossfights) 💀
