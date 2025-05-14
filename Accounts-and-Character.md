@@ -39,7 +39,7 @@ Violations may lead to **account sanctions**, which can be **temporary or perman
 
 You can choose between the following spawn locations:
 
-- **Dillimore *(Safe Zone)*
+- **Dillimore** *(Safe Zone)*
 - **Crazy Joe’s Farm**
 - **Blueberry** *(Safe Zone)*
 - **Adam Turner's Cabin** *(in the woods)*
