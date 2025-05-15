@@ -4,6 +4,7 @@
 * [Accounts and Characters](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Accounts-and-Character)
 * [User Interface](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/User-Interface)
 * [Playerworld](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Playerworld)
+* [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)   
 
 * [Activities](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Activities)
 * [Levelsystem](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Levelsystem)
@@ -17,7 +18,6 @@
 * [Zones](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zones)
 * [Shops](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Shops)
 * [Systems](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Systems)
-* [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)
 * [Skills](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Skills)
 * [NPCs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/NPCs)
 * [Objects](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Objects)
