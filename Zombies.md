@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://i.imgur.com/7Dlgxfb.png" alt="Image" />
+</p>
+
 # 🧟 Survive the Outbreak – Cleanse San Andreas 🧼
 
 Outside the safety of protected zones, chaos reigns. Zombies roam the streets freely — **kill them before they kill you** and help reclaim **San Andreas** from the infection.
