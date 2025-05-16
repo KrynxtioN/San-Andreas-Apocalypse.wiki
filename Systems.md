@@ -52,7 +52,7 @@
 - In San Andreas, you can find **skill bases** offering various skills for benefits.
 - Skills cost skill points earned through activities.
 
-### Available Skills:
+**Available Skills:**
 - Medic
 - Mechanic
 - Weapon Expert
