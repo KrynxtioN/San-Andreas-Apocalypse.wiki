@@ -48,9 +48,15 @@
 
 ## ⚡ Skills
 
-- There is a **sprint level** that increases as you run.
-- The higher your sprint level, the longer you can run continuously.
-- In San Andreas, you can find
+- There is a **sprint level** that increases as you run. The higher your sprint level, the longer you can run continuously.
+- In San Andreas, you can find **skill bases** offering various skills for benefits.
+- Skills cost skill points earned through activities.
+
+### Available Skills:
+- Medic
+- Mechanic
+- Weapon Expert
+- Vehicle Expert
 
 ---
 
