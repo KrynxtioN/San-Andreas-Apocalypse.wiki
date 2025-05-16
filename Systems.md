@@ -90,7 +90,7 @@ Placeable objects can be **bought** or **crafted**, and placed in the world:
   - Hemp  
   - Cacti
 
---
+---
 
 ## ⏱️ Server Events & Bonuses
 
