@@ -178,3 +178,20 @@ Earn bonus skill points for looting multiple things within a time limit:
 | Hair Salon            | Scissors             |
 | Donut Shop            | Donut                |
 | Tattoo Studio         | Tattoo Ink           |
+
+---
+
+## 🔫 Shooter Arena
+
+- In the **Shooter Arena**, players battle each other while driving an **Infernus**.
+- Your vehicle is equipped with **vehicle weapons**, allowing you to shoot while driving.
+- The goal is to eliminate other players by **ramming** and **shooting** them off the arena.
+- You respawn automatically after being destroyed, with no penalties.
+
+---
+
+## 🏁 Race Arena
+
+- The **Race Arena** lets you compete against other players in fast-paced **vehicle races**.
+- Tracks are set up across San Andreas with **checkpoints** and **laps**.
+- All players start at the same time, and the race begins after a short countdown.
