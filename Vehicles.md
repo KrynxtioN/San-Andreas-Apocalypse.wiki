@@ -1,5 +1,3 @@
-## 🚗 Vehicle System
-
 You can acquire vehicles via **shops**, **dealers**, or as **quest rewards**.  
 ➡️ A **free vehicle slot** is required to buy or receive a vehicle.
 
