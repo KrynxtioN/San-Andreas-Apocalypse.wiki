@@ -60,6 +60,38 @@
 
 ---
 
+## ⛏️ Mining & Crafting
+
+- During the **mining activity**, you can collect **ores**.
+- Ores can be smelted in a **furnace** into **bars**.
+- These bars can be used to **craft items**.
+
+---
+
+## 🪑 Placeable Objects
+
+Placeable objects can be **bought** or **crafted**, and placed in the world:
+
+- Safe
+- Campfire (for healing)
+- Bulletin Board (place and write your own text)
+- Weapon Box
+- Water Dispenser
+
+---
+
+## 🌱 Farming System
+
+- In the **seed shop**, you can purchase seeds and plant them.
+- The following things can be planted:
+
+  - Apple Trees  
+  - Orange Trees  
+  - Hemp  
+  - Cacti
+
+--
+
 ## ⏱️ Server Events & Bonuses
 
 - Every 15 minutes, a chatbox appears showing server information and granting players a bonus of experience points.
