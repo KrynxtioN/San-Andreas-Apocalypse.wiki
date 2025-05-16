@@ -2,6 +2,7 @@
 
 * [Accounts and Characters](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Accounts-and-Character)
 * [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)   
+* [Activities](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Activities)
 * [Vehicles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Vehicles)
 * [Systems](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Systems)
 * [Changelogs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Changelogs)
