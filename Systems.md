@@ -92,6 +92,36 @@ Placeable objects can be **bought** or **crafted**, and placed in the world:
 
 ---
 
+## 🛒 Player Market
+
+- Buy a **market stall** to offer your items for sale.
+- Other players can purchase these items directly from your stall.
+
+---
+
+## 📈 Experience & Level System
+
+- You can gain **experience points** through various activities.
+- Experience allows you to **level up** and unlock additional gameplay features.
+- Required XP to level up:  
+  `250 × (your level + 1) + ((your level + 1) × 25)`
+
+- When leveling up, any new features you unlock will be displayed.
+- Your level also determines your **rank**.
+
+### 📊 Ranks
+
+- There are **16 total ranks**, ranging from **Beginner** to **Legend**.
+- With each new rank, you receive the location of a **special place**.
+
+---
+
+## 🆘 Help Menu
+
+- Press **F1** to open the in-game **Help Menu**.
+
+---
+
 ## ⏱️ Server Events & Bonuses
 
 - Every 15 minutes, a chatbox appears showing server information and granting players a bonus of experience points.
