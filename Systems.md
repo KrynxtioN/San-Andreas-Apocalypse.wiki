@@ -28,8 +28,7 @@
 
 - Money can be safely stored in **safes**.
 - Every 4 hours, you can spin a **wheel of fortune** for free, winning valuable items, vehicles, and more.
-- Every full in-game hour you receive a **payday** with money and experience points, depending on your level.
-- Additionally, you receive a **SAA Coin** with each payday.
+- Every full in-game hour you receive a **payday** with money and experience points, depending on your level. Additionally, you receive a **SAA Coin** with each payday.
 
 ---
 
