@@ -1,7 +1,3 @@
-# ⚙️ Activities
-
----
-
 ## 🏆 Quests
 
 - 📜 [Click here for Quests](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Quests)
