@@ -60,7 +60,7 @@
 
 ---
 
-## ⛏️ Mining & Crafting
+## ⛏️ Mining
 
 - During the **mining activity**, you can collect **ores**.
 - Ores can be smelted in a **furnace** into **bars**.
