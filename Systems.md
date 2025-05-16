@@ -1,3 +1,60 @@
+## 👥 Player Interaction
+
+- Clicking on another player opens the **player interaction menu**.
+- Here you can **give items** to other players and **send friend requests**.
+
+---
+
+## 🤝 Parties
+
+- Create a **temporary party** to team up with others and defeat zombies together.
+- Zombie kills by party members in close proximity grant **bonus experience points**.
+
+---
+
+## 📢 Chat System
+
+- Messages sent with `/s [text]` (shout) and `/m [text]` (megaphone) have **increased range**.
+
+---
+
+## 🏆 Leaderboard
+
+- A **top 10 leaderboard** displays the best players in various categories.
+
+---
+
+## 💰 Economy
+
+- Money can be safely stored in **safes**.
+- Every 4 hours, you can spin a **wheel of fortune** for free, winning valuable items, vehicles, and more.
+- Every full in-game hour you receive a **payday** with money and experience points, depending on your level.
+- Additionally, you receive a **SAA Coin** with each payday.
+
+---
+
+## 🔫 Weapon System
+
+- Weapons are stored in your **inventory**.
+- Weapons can be obtained via:
+  - Shops
+  - Quests
+  - Crafting
+- There are **weapon boxes** to store weapons.
+- A skill exists that increases how many weapons you can store.
+
+- In the **Shooting Range**, you can train weapons to improve your weapon skills.
+
+---
+
+## ⚡ Skills
+
+- There is a **sprint level** that increases as you run.
+- The higher your sprint level, the longer you can run continuously.
+- In San Andreas, you can find
+
+---
+
 ## ⏱️ Server Events & Bonuses
 
 - Every 15 minutes, a chatbox appears showing server information and granting players a bonus of experience points.
