@@ -7,11 +7,9 @@
 * [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)   
 
 * [Activities](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Activities)
-* [Levelsystem](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Levelsystem)
 * [Quests](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Quests)
 * [Bossfights](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Bossfights)
 * [Items](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Items)
-* [Weapons](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Weapons)
 * [Collectibles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Collectibles)
 * [Colonys](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Colonys)
 * [Vehicles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Vehicles)
