@@ -3,3 +3,10 @@
 |1|Billy Miller|11|Shop for Drinks|
 |2|Jack Miller|11|Weaponshop|
 |3|Leeroy Miller|11|Wheel of Fortune|
+|4|Soldier|11|Quest|
+|5|Christopher Brown|11|Money Safe Information|
+|6|Charles Smith|11|Item Shop|
+|7|Thomas Johnson|11|Armor Shop|
+|8|Ryan White|11|Quest|
+|9|Ronald Clark|11|Quest|
+|10|Bobby Jones|11|Quest|
