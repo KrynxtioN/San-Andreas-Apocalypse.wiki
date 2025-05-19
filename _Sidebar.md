@@ -5,5 +5,6 @@
 * [Activities](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Activities)
 * [Vehicles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Vehicles)
 * [Systems](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Systems)
+* [Colonys](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Colonys)
 * [NPCs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/NPCs)
 * [Changelogs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Changelogs)
