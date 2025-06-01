@@ -10,3 +10,8 @@
 |8|Ryan White|11|Quest|
 |9|Ronald Clark|11|Quest|
 |10|Bobby Jones|11|Quest|
+|11|Beaves Montgomery|11|Weapon Storage|
+|12|Edward Lee|11|Fast Travel|
+|13|Kenneth Allen|11|Freespin|
+|14|Caspian Stone|11|Key Shop|
+|15|Matthew Davis|11|Vehicle Shop|
