@@ -12,13 +12,14 @@
 - 🧹 Collect trash using a sweeper as a **Street Cleaner**.  
 - ♻️ Collect trash in the sea as an **Ocean Cleaner**.  
 - 🧭 Search for treasures with a metal detector as a **Treasure Seeker**.  
-- 🛠️ Assist in towing vehicles as a **Mechanic Helper**.
+- 🛠️ Assist in towing vehicles as a **Mechanic Helper**.  
+- ⚰️ Maintain graves as a **Grave Keeper**.
 
 ---
 
 ## 🎣 Fishing
 
-- More info coming soon.
+Visit a fishing shop, find a spot you like, and try your luck at catching fish and also collect shells. Fish can be sold, cooked and eaten, or placed in an aquarium where they generate experience points.
 
 ---
 
