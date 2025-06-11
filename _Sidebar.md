@@ -8,4 +8,5 @@
 * [Colonys](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Colonys)
 * [NPCs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/NPCs)
 * [Collectibles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Collectibles)
+* [Bossfights](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Bossfights)
 * [Changelogs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Changelogs)
