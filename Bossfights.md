@@ -7,7 +7,7 @@ After killing **Bigfoot** for the first time and completing the associated quest
   - 🏛️ The **Bigfoot Prison**
   - 🏚️ The **Bigfoot Clubhouse**
 
-🔑 After turning in **50 Bigfoot heads** at the prison, you receive the **key to the Clubhouse**.
+🔑 After turning in **25 Bigfoot heads** at the prison, you receive the **key to the Clubhouse**.
 
 Inside the Clubhouse:
 - 📍 You unlock the spawn point **"Bigfoot Club"**
