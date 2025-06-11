@@ -1,3 +1,20 @@
-* **Bigfoot**
+## 🐾 Bigfoot
 
-After killing Bigfoot for the first time and completing the associated quest, you gain the ability to collect a Minigun with limited ammo every 4 hours and receive the location of the Bigfoot Club. There, you'll find the Bigfoot Prison and the Bigfoot Clubhouse. You receive the key to the Clubhouse after turning in 50 Bigfoot heads at the Bigfoot Prison. Inside the Bigfoot Clubhouse, you unlock the spawn point "Bigfoot Club" and gain the option to repeatedly turn in 25 Bigfoot heads for rewards: experience points, a safe key, and a random item crate.
+After killing **Bigfoot** for the first time and completing the associated quest, you gain access to powerful new features:
+
+- 🔫 You can collect a **Minigun** with limited ammo every **4 hours**
+- 📍 You receive the location of the **Bigfoot Club**, which includes:
+  - 🏛️ The **Bigfoot Prison**
+  - 🏚️ The **Bigfoot Clubhouse**
+
+🔑 After turning in **50 Bigfoot heads** at the prison, you receive the **key to the Clubhouse**.
+
+Inside the Clubhouse:
+- 📍 You unlock the spawn point **"Bigfoot Club"**
+- ♻️ You can repeatedly turn in **25 Bigfoot heads** for:
+  - ⭐ Experience Points  
+  - 🗝️ A Safe Key  
+  - 🎁 A Random Item Crate  
+
+📈 Additionally, the **captured Bigfoot** passively generates experience points **while you're online**,  
+*provided you’re a member of the club.*
