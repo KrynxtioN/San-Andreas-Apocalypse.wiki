@@ -68,3 +68,4 @@ The world includes a variety of shops:
 - **Vehicle Dealership**
 - **Weapon Store**
 - **Seed Shop**
+- **Clothes Shop**
