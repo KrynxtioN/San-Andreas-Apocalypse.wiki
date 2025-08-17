@@ -18,3 +18,15 @@ Inside the Clubhouse:
 
 📈 Additionally, the **captured Bigfoot** passively generates experience points **while you're online**,  
 *provided you’re a member of the club.*
+
+
+## 🦖 Spinosaurus
+
+The mighty **Spinosaurus** lurks inside sealed caves.  
+To find them, you must uncover a **document** with their coordinates.  
+Only after an **earthquake** do the caves become accessible.
+
+To defeat the Spinosaurus:
+- 🎯 Lure him into **dynamite traps**
+- 💥 Detonate carefully to avoid blowing yourself up
+- 📸 Killing him grants you a **photo** and a massive amount of **Experience Points**
