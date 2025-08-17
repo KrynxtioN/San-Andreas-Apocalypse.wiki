@@ -9,5 +9,8 @@
 * [Systems](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Systems)
 * [Colonys](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Colonys)
 * [NPCs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/NPCs)
+* [Quests](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Quests)
+* [Objects](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Objects)
+* [Items](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Items)
 * [Collectibles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Collectibles)
 * [Changelogs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Changelogs)
