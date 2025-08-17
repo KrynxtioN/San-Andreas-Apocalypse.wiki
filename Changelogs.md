@@ -1,3 +1,149 @@
+## UPDATE #29 v.0.9.9Z2.2 (17 August 2025)
+
+Added:
++ Survivor Pass Upgrade II
+This upgrade can be found in the House of the Episode, which now also serves as a kind of information hub. The second and final upgrade requires 10,000 zombie kills.
+Upgrading costs $7,500 and 1,000 brain mass. After upgrading, players can access Zone 19, which includes Area 51 among other locations.
++ Moon
+The questline where players collect rocket parts could already be completed, but the rocket itself was missing. This has now been added. After completing the questline, players can fly to the Moon. While on the Moon, players with a pickaxe can collect moon stones. Since there is only one rocket, only one player can be on the Moon at a time. Moon stones currently have no function, but a shop for them will be added in the next update.
++ Shakes
+The new shake shop offers various shakes, similar to hot dogs. There are both regular shakes and shakes that prevent thirst for a certain period. Shakes can be consumed on-site or purchased as items. The shop is located in San Fierro – Chinatown.
++ Weekly Zombie Kill Competition
+The new weekly zombie kill competition starts every Sunday after the script restart. Players aim to kill as many zombies as possible during the week. The top 10 players receive experience points, money, and skill points at the end of the competition. First place also receives a gold medal. The leaderboard can be viewed at the Dillimore Base.
++ Side Missions
+Randomly generated NPCs now offer side missions, which currently involve finding various items. More complex missions will be added in the future. Quest NPCs are regenerated regularly, and a mission can only be accepted by one player at a time. 
++ Spinosaurus Boss Fight
+The coordinates for the Spinosaurus boss fight caves can now be purchased in the bonus points shop. After killing the Spinosaurus for the first time, players now receive a photo and an achievement. Daily and weekly tasks related to the Spinosaurus have also been added.
++ Yacht Harbor Pier
+A fishing shop has been added, where players can also sell their caught fish.
+
+Fixed:
++ Survivor Pass Upgrade I required 250 kills instead of the intended 2,500.
++ Daily and weekly tasks could not be scrolled.
++ Players can no longer be parked dead.
++  The fishing shop in the desert was blocked by objects.
+
+Changed:
++ Standard quests are now deleted after completion, allowing them to be accepted unlimited times.
++ Texts in the help menu have been updated.
++ Players can now move while smoking, eating, and drinking.
+
+## UPDATE #28 v.0.9.9Z2.1 (27 July 2025)
+
+Added:
++ 2 documents, 36 achievements, and 9 daily and weekly tasks have been added.
++ 2 new zombie movement styles have been added: Stumbling (very slow) and Running.
++ The item "Storage Crate" can now be purchased at the San Fierro train station. Storage crates can be placed and interacted with. They can store up to 500 items.
++ The Bigfoot at the Bigfoot Club now generates experience points while you're online, if you're a club member. A new character with a new quest can also be found there.
++ Abandoned tanks now contain rockets (search by entering). Rockets can be used from the inventory to reload the rocket launcher you're currently holding.
++ Sharks can now be found in the waters of Santa Maria Beach. They can be fed with shells to obtain a shark fin. Shark fins are required for a quest.
++ Fishing is now possible at the Yacht Harbor Pier. There are 10 different fish. Hooks and bait are required. You can also catch shells while fishing.
++ The shooter arena is now fenced in, preventing players from leaving the airport area.
++ The new activity "Weapon Transport" allows weapon delivery with a group of at least 3 players. Each player gets a boat to deliver to a drop-off point. If all succeed, a group bonus is awarded. Boats can be stolen. The drop-off location depends on colony status and whether it has a warehouse.
++ Armor can now be crafted using iron and gold bars. Armor adds up to 100% bonus health. It can be equipped if you have at least 95% standard vest. Iron adds 10%, gold adds 25% armor.
++ Additional searchable vehicles have been placed in Zone 24. Searchable trash bins were also added, and the map of Zone 24 has been expanded.
++ A metal detector can now be found during gameplay. It can be used to search for treasures across San Andreas.
++ New items: Needles and Syringe Casings – found while looting. Can be used to craft syringes.
++ Vehicle crates can now be opened. Towed vehicles are stored temporarily and can be reclaimed via /me if you have a free vehicle slot.
++ If you have Dr. Brain’s photo, you can now bring it to him. You will then receive a location where a keycard for the Area 51 rooms and further information can be found.
++ Area 51 now features a lab where colony members can experiment on zombies. This grants XP and other bonuses. Rewards must be collected inside the lab.
++ Colonies can now use a trash compactor via F7. Items can be compressed. The higher the colony level, the more fits inside. After each use, it requires maintenance (25 repair kits and some time). Using it grants XP to the colony.
++ A friendship system has been added. When a friend logs in, you are notified. If both players have added each other, they earn XP every minute while both are online.
++ A new personal menu has been added under /me. Players can manage their info, trophies, vehicles, and friends.
++ The "Hall of Achievements" has been added. Players can collect trophies for reaching certain achievements. Trophies generate timed bonuses. An achievement database shows the top 25 players and lets you view other players’ achievements.
++ Colonies can now buy warehouses through the colony management (F7). A certain number of items can be stored. To deposit or withdraw, you must visit the warehouse location.
++ Rocket launchers now grant $75 per zombie kill.
++ Bayside is now a discoverable location.
++ The leaderboard now includes: NPCs gifted.
++ Lootable houses may now contain safes. These can be opened using dynamite or the new Lockpick item (found while looting). Contents range from basic to valuable.
++ All items now have a base XP and money value. This applies to systems such as the trash compactor.
++ Underground garages have been added at key locations to park vehicles.
++ A new activity has been added: Oil Delivery. Accept a contract, leave a deposit for the delivery van, and deliver to customers. Return the van undamaged to reclaim your deposit and earn your payment.
++ New items: Electronic Scrap, Glass Lens, Battery, Plastic Casing, Cable, Wooden Handle, Metal Scrap, Duct Tape, Sharpening Stone, Metal Parts, Lock Mechanism, Handle Material, Camera, Axe, Pressure Container, Chemical Powder, Valve, Hose, and Fire Extinguisher.
++ Earthquakes now open cave entrances that lead to a new boss fight.
+
+Fixed:
++ The info message displayed every 15 minutes is now shown correctly. It also grants 100 XP per player currently online.
++ The server payday now correctly displays the number of zombies killed during the past hour.
++ Vehicle mileage is now shown without decimal points.
++ The message displayed when trying to open a trunk without the required key is now shown correctly.
++ The Bigfoot cave can now be entered again.
++ Picking up a police badge previously triggered no animation.
++ The quest that requires turning in bandages can now be completed.
++ Incorrect quest texts have been corrected.
++ Some activity descriptions were displayed incorrectly.
++ The red marker on respawned trash is no longer visible.
++ Some decorative peds were not properly seated on their intended chairs or objects.
++ The "Dynamite Recipe" quest could not be completed and is now fixed.
++ Crafting recipes under F2 are now displayed correctly.
++ Police hats are now found in police stations, and firefighter helmets in fire stations (previously swapped).
++ Some vehicles were missing images at vehicle dealers.
++ Safe keys could previously only open the smallest safe. XL and XXL safes can now also be opened. The correct number of owned keys is now displayed.
++ Weapon dealers now work correctly.
++ Bonus XP in the red zone is now properly awarded.
++ Sprint level progress is now displayed correctly after logging in.
++ The sprint stamina level now resets correctly when in vehicles.
++ The markers on searchable trash bins now always show the correct color.
++ The prestige object “Snake Farm” can now be purchased.
++ All bikes in the bike shop now display images.
++ Starting from mechanic skill level 2, the vehicle you're driving now consumes fuel more slowly as intended.
++ Line breaks in the info box now work correctly for long texts.
++ Coupons for double money can now be activated again.
++ The number of safe keys you have is now correctly shown.
+
+Adjusted:
++ The cost of special engines has been adjusted.
++ The cost of tuning parts has been adjusted.
++ The safe zone in Bayside has been expanded.
+
+## UPDATE #27 v.0.9.9Z1 (19 May 2025)
+
+Added:
++ When receiving money, it is now displayed similarly to gaining experience points.
++ A new prestige object: Snake Farm.
++ Explodable garages have been added, containing a vehicle. This vehicle can be brought to a new NPC who can dismantle it in their workshop, granting you an engine and 4 tires.
++ Mechanic Skill:
+    + From skill level 1: You can now repair your vehicle using repair kits (1 kit per 50 HP – vehicles have 1000 HP).
+    + From skill level 2: Vehicles you drive now consume less fuel.
++ 145 new achievements have been added.
++ You can now purchase placeable water dispensers from level 25.
++ Each hour, there's now a chance that up to 15 additional airdrops may spawn during the following hour.
++ There is now a chance to receive an item or tool crate when searching an airdrop.
++ 5 new daily and weekly tasks have been added.
++ More possible spawn points for airdrops have been added.
++ Additional destroyable tanks have been added.
++ The number of torn-off boards, collected trash in the Ocean Cleaner job, and collected airdrops are now saved.
++ New quest: Apocalyptic Junkyard (Located in Palomino Creek at the trash activity).
+    + After collecting 1000 trash pieces, you will receive a Sweeper.
++ All vehicle mission locations now also feature drop-off markers for survivors.
++ New collectible: Rusty Chainsaw.
++ New quest: Find Rusty Chainsaws. Completing it rewards you with a chainsaw, enabling you to take part in the Lumberjack activity.
++ New colony activity: Transport goods using a transporter. You earn money and experience based on how many goods remain at delivery / whether the transport is successful.
++ More zombie skins.
++ Zombies can now attack from behind and bite your throat, causing instant death.
++ If you’ve unlocked the radio device, the number of nearby zombies is now displayed in the bottom right corner of the screen. 
++ Vehicle dealers now offer more vehicles.
++ New peds have been added who can show you the current vehicle dealer locations for money.
++ At the Bigfoot Club location, you’ll now find two new interiors, including the Bigfoot Prison:
+    + Here you can turn in Bigfoot heads (turn in 50 to receive the key to the Bigfoot Club clubhouse).
+    + In the clubhouse, you can repeatedly turn in 25 Bigfoot heads for experience points, safe keys, and item crates.
+    + You can also unlock the Bigfoot Club spawn point at the clubhouse.
+    + A water dispenser and vending machine have also been added to the Bigfoot Club location.
++ Starting a job activity now shows a job description.
++ Zone 24 has been mapped (by izerman).
+
+Adjusted:
++ Upon death, the respawn time is now 120 seconds. This duration can be reduced via skills.
++ Airdrops are now generated every 5 minutes.
++ At the beginning, Rhinos now spawn at all available positions. Then, every 5 minutes, a new one spawns if a free spot is available.
++ Completed daily tasks are now marked green, tasks in progress are orange, and not started ones remain unchanged.
++ Only the vehicle owner can remove items from the trunk.
++ Market stands now work properly.
+
+Fixed:
++ If you died while in AFK mode, you were no longer frozen afterward.
++ The oven now works.
+
 ## UPDATE #26 v.0.9.9Y (4 May 2025)
 
 Added:
