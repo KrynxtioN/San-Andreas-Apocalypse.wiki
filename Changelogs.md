@@ -1,20 +1,20 @@
 ## UPDATE #29 v.0.9.9Z2.2 (17 August 2025)
 
 Added:
-+ Survivor Pass Upgrade II
++ Survivor Pass Upgrade II   
 This upgrade can be found in the House of the Episode, which now also serves as a kind of information hub. The second and final upgrade requires 10,000 zombie kills.
 Upgrading costs $7,500 and 1,000 brain mass. After upgrading, players can access Zone 19, which includes Area 51 among other locations.
-+ Moon
++ Moon   
 The questline where players collect rocket parts could already be completed, but the rocket itself was missing. This has now been added. After completing the questline, players can fly to the Moon. While on the Moon, players with a pickaxe can collect moon stones. Since there is only one rocket, only one player can be on the Moon at a time. Moon stones currently have no function, but a shop for them will be added in the next update.
-+ Shakes
++ Shakes   
 The new shake shop offers various shakes, similar to hot dogs. There are both regular shakes and shakes that prevent thirst for a certain period. Shakes can be consumed on-site or purchased as items. The shop is located in San Fierro – Chinatown.
-+ Weekly Zombie Kill Competition
++ Weekly Zombie Kill Competition   
 The new weekly zombie kill competition starts every Sunday after the script restart. Players aim to kill as many zombies as possible during the week. The top 10 players receive experience points, money, and skill points at the end of the competition. First place also receives a gold medal. The leaderboard can be viewed at the Dillimore Base.
-+ Side Missions
++ Side Missions   
 Randomly generated NPCs now offer side missions, which currently involve finding various items. More complex missions will be added in the future. Quest NPCs are regenerated regularly, and a mission can only be accepted by one player at a time. 
-+ Spinosaurus Boss Fight
++ Spinosaurus Boss Fight   
 The coordinates for the Spinosaurus boss fight caves can now be purchased in the bonus points shop. After killing the Spinosaurus for the first time, players now receive a photo and an achievement. Daily and weekly tasks related to the Spinosaurus have also been added.
-+ Yacht Harbor Pier
++ Yacht Harbor Pier   
 A fishing shop has been added, where players can also sell their caught fish.
 
 Fixed:
