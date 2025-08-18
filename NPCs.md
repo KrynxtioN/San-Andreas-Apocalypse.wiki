@@ -15,3 +15,8 @@
 |13|Kenneth Allen|11|Freespin|
 |14|Caspian Stone|11|Key Shop|
 |15|Matthew Davis|11|Vehicle Shop|
+|16|Ryder|11|Coupon Shop|
+|17|James Anderson|11|Toplist|
+|18|Dr. Brain|11|Shop + Quest|
+|19|Mr. Skeleton|11|Halloween Event|
+|20|Crecky|11|Quest|
