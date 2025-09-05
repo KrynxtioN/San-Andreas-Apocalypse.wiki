@@ -20,4 +20,11 @@
 |18| Halloween Candy|/|
 |19| Cigar|/|
 |20| Joint|/|
+|21|Car Parts|/|
+|22|Weapon Parts|/|
+|23|Dildo|/|
+|24|Survivor Pass|/|
+|25|Camera|/|
+|26|Dynamite|/|
+|27|Wrench|/|
 | 68 | SAA Coin Crate | Open an SAA Coin Crate and, with a bit of luck, receive a large amount of SAA Coins. |
