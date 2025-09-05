@@ -27,4 +27,24 @@
 |25|Camera|/|
 |26|Dynamite|/|
 |27|Wrench|/|
+|28|Bandage|/|
+|29|Pizza|/|
+|30|Virus sample|/|
+|31|Syringe|/|
+|32|Fabric|/|
+|33|Candy|/|
+|34|Wood|/|
+|35|Campfire|/|
+|36|Gingerbread Man|/|
+|37|/|/|
+|38|Christmas Present|/|
+|39|Bottle|/|
+|40|Molotov|/|
+|41|Water Bottle|/|
+|42|Hot Dog|/|
+|43|Chips|/|
+|44|Ammo: Handguns|/|
+|45|Ammo: Submachine Guns|/|
+|46|Ammo: Assault Rifles|/|
+|47|Ammo: Rifles|/|
 | 68 | SAA Coin Crate | Open an SAA Coin Crate and, with a bit of luck, receive a large amount of SAA Coins. |
