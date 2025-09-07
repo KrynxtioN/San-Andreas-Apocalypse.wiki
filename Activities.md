@@ -40,8 +40,7 @@ Throughout San Andreas, you’ll encounter different emergency situations. Your 
 
 - Found all over San Andreas.
 - Can be destroyed using **dynamite**.
-- ⚠️ Once destroyed, **zombies rush out**.
-- 🧠 Zombies from nests give **bonus XP**.
+- ⚠️ Once destroyed, **zombies rush out. Zombies from nests give **bonus XP**.
 
 ---
 
