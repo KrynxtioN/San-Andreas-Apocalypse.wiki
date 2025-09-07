@@ -42,6 +42,7 @@ Throughout San Andreas, you’ll encounter different emergency situations. Your 
 - Can be destroyed using **dynamite**.
 - ⚠️ Once destroyed, zombies will rush out.
 - 🧠 Zombies from nests give more XP than regular zombies.
+- After a nest has been destroyed, it takes 10 minutes before it can be destroyed again.
 
 ---
 
