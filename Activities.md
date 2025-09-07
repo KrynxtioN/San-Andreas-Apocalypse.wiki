@@ -45,7 +45,7 @@ Throughout San Andreas, you’ll encounter different emergency situations. Your 
 
 ---
 
-🎁 Airdrop Supplies
+## 🎁 Airdrop Supplies
 
 - ✈️ Every 5 minutes, an airdrop lands at a random location.
 - 📦 Contains a large number of items.
