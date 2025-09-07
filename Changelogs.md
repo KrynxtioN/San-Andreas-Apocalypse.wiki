@@ -1,3 +1,25 @@
+## UPDATE #30 v.0.9.9Z2.3 (7 Septemberr 2025)
+
++ Prestige items can now be sold again. Players receive 75% of the base price in both money and brain mass.
++ A new quest is available in San Fierro Chinatown, requiring burgers, sweets, wine, and chicken legs. Completing it rewards, among other things, a new key.
++ Dillimore now has a shop where bonus points can be spent. These points are earned by collecting collectibles (horseshoes, parcels, Tiki statues, and GTA III logos). Documents can be purchased here.
++ Tents have been added. They can be placed and then selected as spawn points.
++ The Los Santos Gym is now enterable. Various workout machines allow players to burn fat and build muscle. Eating, drinking, or lack of movement will increase fat.
++ A bike rental is now available in Dillimore. Bikes remain while in use, but after dismounting, they are destroyed after 30 minutes. Mounting again resets the timer.
++ Documents can now be collected again.
++ Sprint level is no longer displayed during the tutorial. The first weapon purchased in the tutorial is now free.
++ The first Survivor Pass upgrade can now be completed again. The task “Buy your first vehicle” is now “Own a vehicle,” and the required number of zombie kills for Survivor Pass Upgrade II has been reduced to 1000.
++ The Double Money Coupon now works correctly.
++ Decoration NPCs no longer use unintended skins.
++ Some pickups now include descriptions, e.g., the weekly zombie kills challenge.
++ Server safes are functional again.
++ Rusty chainsaws can now be collected again.
++ Missing quest blips have been added.
++ Radio data for zombie nests is now awarded during the related quest.
++ Lootable vehicles can now be towed, allowing the Junkyard quest to be completed.
++ Daily rewards have been added. Progress resets every Sunday with the script restart.
++ Daily and weekly tasks can now be purchased.
+
 ## UPDATE #29 v.0.9.9Z2.2 (17 August 2025)
 
 Added:
