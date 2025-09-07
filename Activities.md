@@ -50,10 +50,10 @@ Throughout San Andreas, you’ll encounter different emergency situations. Your 
 - ✈️ Every 5 minutes, an airdrop lands at a random location.
 - 📦 Contains a large amount of items including item crates and tool crates.
   * 🎲 Crate Chances:
-  * 50% chance for a crate (otherwise no crate).
-  * If a crate spawns:
-  * Type: 50% item crate, 50% tool crate.
-  * Size: Normal 50% (5/10), XL 40% (4/10), XXL 10% (1/10).
+    * 50% chance for a crate (otherwise no crate).
+    * If a crate spawns:
+    * Type: 50% item crate, 50% tool crate.
+    * Size: Normal 50% (5/10), XL 40% (4/10), XXL 10% (1/10).
 - 🗺️ Each airdrop is marked on the map with a blip.
 - 🔢 By default, up to 20 airdrops can exist at the same time.
 - ⭐ Bonus Event [CHANCE 1:3] (possible every hour):
