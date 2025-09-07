@@ -47,4 +47,137 @@
 |45|Ammo: Submachine Guns|/|
 |46|Ammo: Assault Rifles|/|
 |47|Ammo: Rifles|/|
-| 68 | SAA Coin Crate | Open an SAA Coin Crate and, with a bit of luck, receive a large amount of SAA Coins. |
+|48|Tattoo Ink|/|
+|49|Burger|/|
+|50|Donut|/|
+|51|Wine|/|
+|52|Chicken Drumstick|/|
+|53|Scissors|/|
+|54|Police Cap|/|
+|55|Firefighter Helmet|/|
+|56|Spray Can|/|
+|57|Gunpowder|/|
+|58|Handcuffs|/|
+|59|Ice Cream|/|
+|60|Apple|/|
+|61|Orange|/|
+|62|Race Token|/|
+|63|Chip|/|
+|64|Diving Goggles|/|
+|65|Swim Fins|/|
+|66|Oxygen Bottle|/|
+|67|Seashell|/|
+|68|SA Coin Crate|Open an SAA Coin Crate and, with a bit of luck, receive a large amount of SAA Coins.|
+|69|Vehicle Crate (Pizzaboy)|/|
+|70|Engine|/|
+|71|Tire|/|
+|72|Item Crate|/|
+|73|Item Crate XL|/|
+|74|Item Crate XXL|/|
+|75|Toolbox|/|
+|76|Toolbox XL|/|
+|77|Toolbox XXL|/|
+|78|Nail|/|
+|79|Hammer|/|
+|80|Saw|/|
+|81|Screws|/|
+|82|Apple Tree Seed|/|
+|83|Orange Tree Seed|/|
+|84|Hemp Seed|/|
+|85|Box of Chocolates|/|
+|86|Stone|/|
+|87|Diamond 1|/|
+|88|Diamond 2|/|
+|89|Diamond 3|/|
+|90|Diamond 4|/|
+|91|Diamond 5|/|
+|92|Hemp|/|
+|93|Treasure Map 1/3|/|
+|94|Seed Mix|/|
+|95|Beer|/|
+|96|Lemonade|/|
+|97|Coffee|
+|98|Pumpkin Spice Latte|/|
+|99|Love Potion|/|
+|100|Apple Juice|/|
+|101|Orange Juice|/|
+|102|Pickaxe|/|
+|103|Treasure Map 2/3|/|
+|104|Treasure Map 3/3|/|
+|105|Oxygen|/|
+|106|Diving Suit|/|
+|107|Hunting Knife|/|
+|108|Bear Fur|/|
+|109|Worm|/|
+|110|Shrimp|/|
+|111|Bait Meat|/|
+|112|Fishing Hook|/|
+|113|Fishing Net|/|
+|114|Iron Ore|/|
+|115|Gold Ore|/|
+|116|Bulletin Board|/|
+|117|Meat|/|
+|118|Leather|/|
+|119|Trash|/|
+|120|Safe|/|
+|121|Cactus Seed|/|
+|122|Cactus|/|
+|123|Weapon Box|/|
+|124|Chilli Cheese Dog|/|
+|125|BBQ Hot Dog|/|
+|126|Brainmass Hot Dog|/|
+|127|Water Dispenser|/|
+|128|Bigfoot's Head|/|
+|129|Iron Bar|/|
+|130|Gold Bar|/|
+|131|Storage Crate|/|
+|132|Rusty Chainsaw|/|
+|133|Glowjaw|/|
+|134|Flashfin|/|
+|135|Creeper|/|
+|136|Stripeclown|/|
+|137|Coral Knight|/|
+|138|Puffball|/|
+|139|Current Snapper|/|
+|140|Reef Glider|/|
+|141|Blubberlin|/|
+|142|Sunfin|/|
+|143|Rocket|/|
+|144|Shark Fin|/|
+|145|Metal Detector|/|
+|146|Iron Armor|/|
+|147|Gold Armor|/|
+|148|Needle|/|
+|149|Syringe Sleeve|/|
+|150|Area 51 - Personal Card|/|
+|151|Electronic Scrap|/|
+|152|Glass Lens|/|
+|153|Battery|/|
+|154|Plastic Casing|/|
+|155|Cable|/|
+|156|Wooden Handle|/|
+|157|Metal Scrap|/|
+|158|Duct Tape|/|
+|159|Whetstone|/|
+|160|Metal Parts|/|
+|161|Lock Mechanism|/|
+|162|Grip Material|/|
+|163|Camera|/|
+|164|Axe|/|
+|165|Pressure Container|/|
+|166|Chemical Powder|/|
+|167|Valve|/|
+|168|Hose|/|
+|169|Fire Extinguisher|/|
+|170|Fertilizer|/|
+|171|Super Fertilizer|/|
+|172|Special Fertilizer|/|
+|173|Shovel|/|
+|174|Bone|/|
+|175|Moonstone|/|
+|176|Classic Shake|/|
+|177|Chocolate Shake|/|
+|178|Vanilla Shake|/|
+|179|Brainmass Shake|/|
+|180|Bonuspoints|/|
+|181|Tent|/|
