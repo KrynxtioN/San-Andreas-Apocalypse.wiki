@@ -29,6 +29,11 @@ With the daily script restart, players receive 5 randomly selected daily tasks. 
 | Treasure Hunter's Legend   | -     |
 | Bear Infestation    | -     |
 | The Legend of Bigfoot    | -     |
+|Apocalyptic Junkyard|-|
+|Saws for Salvation|-|
+|/|-|
+|The Beeping in the Wind|-|
+|Supplies for the Triads|-|
 
 ### Quest Series  
 
