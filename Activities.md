@@ -55,6 +55,7 @@ Throughout San Andreas, you’ll encounter different emergency situations. Your 
   * Increases the limit by 15 additional airdrops (max. 35).
   * During the event, a new airdrop spawns every 2 minutes.   
   * The bonus lasts for 1 hour.
+  * Players receive double experience points and 5 bonus items per airdrop.
 
 ---
 
