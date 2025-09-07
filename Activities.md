@@ -45,11 +45,16 @@ Throughout San Andreas, you’ll encounter different emergency situations. Your 
 
 ---
 
-## 🎁 Airdrop Supplies
+🎁 Airdrop Supplies
 
-- Supply drops land at **random locations** every 15 minutes after being collected.
-- 📦 Contain a **large number of items**.
-- 🗺️ Marked on the map with a **Blip**.
+- ✈️ Every 5 minutes, an airdrop lands at a random location.
+- 📦 Contains a large number of items.
+- 🗺️ Each airdrop is marked on the map with a blip.
+- 🔢 By default, up to 20 airdrops can exist at the same time.
+- ⭐ Bonus Event [CHANCE 1:3] (possible every hour):
+  * Increases the limit by 15 additional airdrops (max. 35).
+  * During the event, a new airdrop spawns every 2 minutes.   
+  * The bonus lasts for 1 hour.
 
 ---
 
