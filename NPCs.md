@@ -20,3 +20,18 @@
 |18|Dr. Brain|11|Shop + Quest|
 |19|Mr. Skeleton|11|Halloween Event|
 |20|Crecky|11|Quest|
+|21|Liam Parker|11|Quest|
+|22|Crazy Joe|11|Quest|
+|23|/|/|-|
+|24|Ricky Jey|11|Survivor Pass|
+|25|Michael Carter|11|Create your own colony|
+|26|Jason Brooks|11|Quest|
+|27|David Scott|-|-|
+|28|Emily Turner|-|-|
+|29|Samuel Foster|-|-|
+|30|Roger Moore|-|Quest|
+|31|Clive Johnson|-|Hot Dog Shop|
+|32|Dean Mitchell|-|Vehicle Shop|
+|33|Benjamin Harris|-|Special Vehicle Shop|
+|34|Jonathan Reed|-|Safe Shop|
+|35|Nathan Walker|-|Quest|
