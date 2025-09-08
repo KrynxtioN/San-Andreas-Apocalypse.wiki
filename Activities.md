@@ -29,14 +29,14 @@ At police stations, hospitals, and fire departments, you can find special vehicl
 
 - 👥 Survivors will be loaded into your vehicle upon interaction.  
 - 🚨 If you abandon the mission, you'll still receive partial rewards based on progress.  
-- ✅ Properly completing missions (e.g., delivering survivors) grants **more XP, money, and skill points**.
+- ✅ Properly completing missions (e.g., delivering survivors) grants more XP, money, and skill points.
 
 ---
 
 ## 🧟‍♂️ Nests
 
 - Found all over San Andreas.
-- Can be destroyed using **dynamite**.
+- Can be destroyed using dynamite.
 - ⚠️ Once destroyed, zombies will rush out.
 - 🧠 Zombies from nests give more XP than regular zombies.
 - ⏰ After a nest has been destroyed, it takes 10 minutes before it can be destroyed again.
