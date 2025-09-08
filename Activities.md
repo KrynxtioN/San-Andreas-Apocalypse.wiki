@@ -25,12 +25,9 @@ Visit a fishing shop, find a spot you like, and try your luck at catching fish a
 
 ## 🚓 Vehicle Missions
 
-At police stations, hospitals, and fire departments, you can find special vehicles that start missions when entered. The type of mission depends on the vehicle — whether it's a police car, ambulance, or fire truck.
+At police stations, hospitals, and fire departments, you can find special vehicles (police cars, fire trucks, and ambulances) that start a mission when you enter them. Throughout San Andreas, survivors must be rescued.
 
-Throughout San Andreas, you’ll encounter different emergency situations. Your task is to respond accordingly: rescue injured survivors, assist in emergencies, or handle threats.
-
-- 👥 Survivors or mission-related targets will be loaded into your vehicle upon interaction.  
-- 🧠 You earn experience points for each successful action.  
+- 👥 Survivors will be loaded into your vehicle upon interaction.  
 - 🚨 If you abandon the mission, you'll still receive partial rewards based on progress.  
 - ✅ Properly completing missions (e.g., delivering survivors) grants **more XP, money, and skill points**.
 
