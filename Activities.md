@@ -33,6 +33,13 @@ At police stations, hospitals, and fire departments, you can find special vehicl
 
 ---
 
+## 🛡️ Rhinos
+
+Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destroyed, or you can enter them to search.
+Inside, you will find missiles and other valuable items.
+
+---
+
 ## 🧟‍♂️ Nests
 
 - Found all over San Andreas.
