@@ -1,5 +1,5 @@
-|ID|Character|Zone|NPC Type|
-|---|---|---|---|
+|ID|Character|Zone|NPC Type|Information|
+|---|---|---|---|---|
 |1|Billy Miller|11|Shop for Drinks|
 |2|Jack Miller|11|Weaponshop|
 |3|Leeroy Miller|11|Wheel of Fortune|
@@ -17,7 +17,7 @@
 |15|Matthew Davis|11|Vehicle Shop|
 |16|Ryder|11|Coupon Shop|
 |17|James Anderson|11|Toplist|
-|18|Dr. Brain|11|Shop + Quest|
+|18|Dr. Brain|11|Shop + Quest|In Dr. Brain's shop you can purchase syringes and the crafting recipe for a syringe for blood samples.|
 |19|Mr. Skeleton|11|Halloween Event|
 |20|Crecky|11|Quest|
 |21|Liam Parker|11|Quest|
