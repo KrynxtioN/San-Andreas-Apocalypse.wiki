@@ -69,12 +69,10 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 ---
 
 ## 🧫 Infected Survivors
-
-- Infected survivors spawn all across San Andreas and roam the world aimlessly.  
+- Infected survivors spawn all across San Andreas.  
 - 🩸 You can take a blood sample from a living infected survivor using a syringe.  
-- 💵 When killed, infected survivors drop small amounts of money.  
-- ⏳ After death, an infected survivor will respawn after 5 minutes.  
-- ⏰ Every hour there is a 1 in 3 chance that a bonus will be activated for the next hour, granting double experience points when killing a survivor.  
+- 💵 Killing them drops money. They respawn after 5 minutes.
+- ⏰ Every hour there is a 1 in 3 chance that a bonus will be activated for the next hour, granting double experience points when killing a survivor.   
 
 ---
 
