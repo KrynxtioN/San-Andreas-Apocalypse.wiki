@@ -19,7 +19,7 @@
 
 ## 🎣 Fishing
 
-🎣 Fishing allows players to catch fish and collect shells at various locations, such as the Yacht Harbor Pier.  
+Fishing allows players to catch fish and collect shells at various locations, such as the Yacht Harbor Pier.  
 
 **🛠️ Equipment**
 - 🪝 Hook (required)  
