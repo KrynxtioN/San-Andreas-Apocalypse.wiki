@@ -43,6 +43,8 @@ Fishing allows players to catch fish and collect shells at various locations, su
 - 📜 Required for quests  
 - 🔢 At the Yacht Harbor Pier, up to 200 shells can be purchased per day  
 
+### Available Fish
+
 | Fish             | Price   | Bait Required |
 |------------------|---------|---------------|
 | Glowjaw          | 471-500 | Bait Meat     |
