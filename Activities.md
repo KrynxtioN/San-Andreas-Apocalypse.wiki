@@ -47,16 +47,16 @@ Fishing allows players to catch fish and collect shells at various locations, su
 
 | Fish             | Price   | Bait Required |Fried Fish from cooking|
 |------------------|---------|---------------|---|
-| Glowjaw          | 471-500 | Bait Meat     |7|
-| Thunderfin       | 436-470 | Bait Meat     |7|
-| Creeper          | 381-435 | Bait Meat     |7|
-| Stripeclown      | 336-380 | Shrimp        |4|
-| Coral Knight     | 271-335 | Shrimp        |4|
-| Puffball         | 241-270 | Shrimp        |4|
-| Current Snapper  | 201-240 | Shrimp        |4|
-| Reef Glider      | 176-200 | Worm          |2|
-| Bubblerlin       | 126-175 | Worm          |2|
-| Sunfin           | 100-125 | Worm          |2|
+| Glowjaw          | $471 - $500 | Bait Meat     |7|
+| Thunderfin       | $436 - $470 | Bait Meat     |7|
+| Creeper          | $381 - $435 | Bait Meat     |7|
+| Stripeclown      | $336 - $380 | Shrimp        |4|
+| Coral Knight     | $271 - $335 | Shrimp        |4|
+| Puffball         | $241 - $270 | Shrimp        |4|
+| Current Snapper  | $201 - $240 | Shrimp        |4|
+| Reef Glider      | $176 - $200 | Worm          |2|
+| Bubblerlin       | $126 - $175 | Worm          |2|
+| Sunfin           | $100 - $125 | Worm          |2|
 
 ---
 
