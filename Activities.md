@@ -33,30 +33,30 @@ Fishing allows players to catch fish and collect shells at various locations, su
 - 🌟 Better bait allows more possible fish to bite  
 
 **🐠 Fish**
-- 💰 Can be sold (prices change regularly)  
-- 🍳 Can be cooked and eaten  
-- 🏞️ Can be placed in an aquarium to generate experience points  
+- 💰 Can be sold (prices change regularly).  
+- 🍳 Can be cooked over a campfire. Fried fish can be eaten.
+- 🏞️ Can be placed in an aquarium to generate experience points.  
 
 **🐚 Shells**
-- 🎁 Collected while fishing or found in the game world  
-- 🏪 Can be spent at fishing shops  
-- 📜 Required for quests  
-- 🔢 At the Yacht Harbor Pier, up to 200 shells can be purchased per day  
+- 🎁 Collected while fishing or found in the game world.  
+- 🏪 Can be spent at fishing shops.  
+- 📜 Required for quests.  
+- 🔢 At the Yacht Harbor Pier, up to 200 shells can be purchased per day.  
 
 ### Available Fish
 
-| Fish             | Price   | Bait Required |
-|------------------|---------|---------------|
-| Glowjaw          | 471-500 | Bait Meat     |
-| Thunderfin       | 436-470 | Bait Meat     |
-| Creeper          | 381-435 | Bait Meat     |
-| Stripeclown      | 336-380 | Shrimp        |
-| Coral Knight     | 271-335 | Shrimp        |
-| Puffball         | 241-270 | Shrimp        |
-| Current Snapper  | 201-240 | Shrimp        |
-| Reef Glider      | 176-200 | Worm          |
-| Bubblerlin       | 126-175 | Worm          |
-| Sunfin           | 100-125 | Worm          |
+| Fish             | Price   | Bait Required |Fried Fish from cooking|
+|------------------|---------|---------------|---|
+| Glowjaw          | 471-500 | Bait Meat     |7|
+| Thunderfin       | 436-470 | Bait Meat     |7|
+| Creeper          | 381-435 | Bait Meat     |7|
+| Stripeclown      | 336-380 | Shrimp        |4|
+| Coral Knight     | 271-335 | Shrimp        |4|
+| Puffball         | 241-270 | Shrimp        |4|
+| Current Snapper  | 201-240 | Shrimp        |4|
+| Reef Glider      | 176-200 | Worm          |2|
+| Bubblerlin       | 126-175 | Worm          |2|
+| Sunfin           | 100-125 | Worm          |2|
 
 ---
 
