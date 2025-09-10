@@ -24,7 +24,7 @@
 
 Added:
 + Survivor Pass Upgrade II   
-This upgrade can be found in the House of the Episode, which now also serves as a kind of information hub. The second and final upgrade requires 10,000 zombie kills.
+This upgrade can be found in the Hall of Achievements, which now also serves as a kind of information hub. The second and final upgrade requires 10,000 zombie kills.
 Upgrading costs $7,500 and 1,000 brain mass. After upgrading, players can access Zone 19, which includes Area 51 among other locations.
 + Moon   
 The questline where players collect rocket parts could already be completed, but the rocket itself was missing. This has now been added. After completing the questline, players can fly to the Moon. While on the Moon, players with a pickaxe can collect moon stones. Since there is only one rocket, only one player can be on the Moon at a time. Moon stones currently have no function, but a shop for them will be added in the next update.
