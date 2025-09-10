@@ -19,7 +19,30 @@
 
 ## 🎣 Fishing
 
-Visit a fishing shop, find a spot you like, and try your luck at catching fish and also collect shells. Fish can be sold, cooked and eaten, or placed in an aquarium where they generate experience points.
+🎣 Fishing allows players to catch fish and collect shells at various locations, such as the Yacht Harbor Pier.  
+
+**🛠️ Equipment**
+- 🪝 Hook (required)  
+- 🪝 Bait (optional, but increases chances and variety)  
+- 🏪 Both can be purchased at fishing shops  
+
+**🎯 How it works**
+- ❌ Without bait: very low chance of catching a fish  
+- ✅ With bait: a fish will always bite  
+- 🐟 Type of fish depends on the bait used  
+- 🌟 Better bait allows more possible fish to bite  
+
+**🐠 Fish**
+- 💰 Can be sold (prices change regularly)  
+- 🍳 Can be cooked and eaten  
+- 🏞️ Can be placed in an aquarium to generate experience points  
+
+**🐚 Shells**
+- 🎁 Collected while fishing or found in the game world  
+- 🏪 Can be spent at fishing shops  
+- 📜 Required for quests  
+- 🔢 At the Yacht Harbor Pier, up to 200 shells can be purchased per day  
+
 
 ---
 
