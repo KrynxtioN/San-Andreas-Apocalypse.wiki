@@ -43,6 +43,18 @@ Fishing allows players to catch fish and collect shells at various locations, su
 - 📜 Required for quests  
 - 🔢 At the Yacht Harbor Pier, up to 200 shells can be purchased per day  
 
+| Fish             | Price   | Bait Required |
+|------------------|---------|---------------|
+| Glowjaw          | 471-500 | Bait Meat     |
+| Thunderfin       | 436-470 | Bait Meat     |
+| Creeper          | 381-435 | Bait Meat     |
+| Stripeclown      | 336-380 | Shrimp        |
+| Coral Knight     | 271-335 | Shrimp        |
+| Puffball         | 241-270 | Shrimp        |
+| Current Snapper  | 201-240 | Shrimp        |
+| Reef Glider      | 176-200 | Worm          |
+| Bubblerlin       | 126-175 | Worm          |
+| Sunfin           | 100-125 | Worm          |
 
 ---
 
