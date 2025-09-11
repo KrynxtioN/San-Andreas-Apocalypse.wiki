@@ -6,7 +6,7 @@
 
 ## 💼 Jobs
 
-- 🌊 Search the sea for treasures and shells as a **Treasure Hunter**.  
+- 🌊 As a Treasure Hunter, explore the sea by boat, search for treasures and shells, retrieve them with a magnet, and sell your finds.
 - 🪨 Collect stones, ores, and diamonds as a **Cave Explorer**.  
 - 🌲 Collect wood and process or sell it as a **Lumberjack**.  
 - 🧹 Collect trash using a sweeper as a **Street Cleaner**.  
