@@ -7,10 +7,10 @@
 ## 💼 Jobs
 
 - 🌊 As a Treasure Hunter, explore the sea by boat, search for treasures and shells, retrieve them with a magnet, and sell your finds. Get a Marquis for collecting and selling 100 treasures.
-- 🛠️ Assist in towing vehicles as a Mechanic Helper.  
 - 🪨 Collect stones, ores, and diamonds as a Cave Explorer.  
 - 🧹 Clean the streets of San Andreas as a Street Cleaner using a Sweeper. Collect 500 pieces of trash to earn a Sweeper.
 - 🧭 Search all over San Andreas with a metal detector for treasures like a true Treasure Seeker.
+- 🛠️ Assist in towing vehicles as a Mechanic Helper.  
 - ⚰️ Maintain graves as a Grave Keeper. The more the grave flowers bloom, the more experience points you gain.   
 - 🛢️ Work as an Oil Delivery Driver. Deliver the cargo safely to its destination and return the vehicle intact.
 - 🌲 Once you’ve unlocked the chainsaw, you can work as a Lumberjack. Chop down trees and either sell or process the wood.
