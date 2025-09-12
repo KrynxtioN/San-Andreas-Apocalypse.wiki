@@ -181,3 +181,26 @@
 |179|Brainmass Shake|/|
 |180|Bonuspoints|/|
 |181|Tent|/|
+
+
+## 🔑 Keys
+
+| ID  | Name                                      | Info |
+|-----|-------------------------------------------|------|
+| 1   | Dillimore's Hope 1/3 - Backrooms          |      |
+| 2   | Dillimore's Hope 1/3 - Storage Room       |      |
+| 3   | Dillimore's Hope 1/3 - Gas Station        |      |
+| 4   | Dillimore's Hope 1/3 - Police Department  |      |
+| 5   | Dillimore's Hope 1/3 - Gas Station Backrooms |      |
+| 6   | Dillimore's Hope 1/3 - Backrooms Storage Room |      |
+| 7   | Dillimore's Hope 1/3 - Crazy Joe's House  |      |
+| 8   | San Fierro Rippers 2/2 - Cloth Factory    |      |
+| 9   | Dillimore's Hope 2/3 - Tattoo Studio      |      |
+| 10  | Dillimore's Hope 1/3 - Hair Salon         |      |
+| 11  | San Fierro Rippers 2/2 - Vehicle Factory  |      |
+| 12  | Dillimore's Hope 1/3 - Crazy Joe's Barn   |      |
+| 13  | Dillimore's Hope 2/3 - Safe Key           |      |
+| 14  | Bigfoot Club Clubhouse                    |      |
+| 15  | Storage Room (Metal Detector)             |      |
+| 16  | Graveyard Basement                        |      |
+| 17  | Triad Casino Basement Rooms               |      |
