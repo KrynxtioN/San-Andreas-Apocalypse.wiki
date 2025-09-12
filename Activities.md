@@ -232,15 +232,17 @@ Earn bonus skill points for looting multiple things within a time limit:
 
 ## 🔫 Shooter Arena
 
-- In the **Shooter Arena**, players battle each other while driving an **Infernus**.
-- Your vehicle is equipped with **vehicle weapons**, allowing you to shoot while driving.
-- The goal is to eliminate other players by **ramming** and **shooting** them off the arena.
+- In the Shooter Arena, players battle each other while driving an Infernus.
+- Your vehicle is equipped with vehicle weapons, allowing you to shoot while driving.
+- The goal is to eliminate other players by ramming and shooting them off the arena.
 - You respawn automatically after being destroyed, with no penalties.
 
 ---
 
 ## 🏁 Race Arena
 
-- The **Race Arena** lets you compete against other players in fast-paced **vehicle races**.
-- Tracks are set up across San Andreas with **checkpoints** and **laps**.
-- All players start at the same time, and the race begins after a short countdown.
+- The Race Arena lets you compete against other players in fast-paced vehicle races for a small entry fee.  
+- Various tracks across San Andreas feature checkpoints and laps to complete.  
+- A minimum of 5 players is required for a race to start.  
+- All players start at the same time after a short countdown.  
+- The top 3 finishers receive race tokens, which can be exchanged in the Race Shop for rewards.  
