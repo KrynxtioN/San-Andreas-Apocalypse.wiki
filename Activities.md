@@ -119,10 +119,10 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 ### 🚗 Abandoned Vehicles
 
 - Found all across the map.
-- Initiates a **15-second minigame** (click as many items as possible).
+- Initiates a 15-second minigame (click as many items as possible).
 - 🎯 More clicks = more loot.
 - ⏳ 15-minute cooldown (per player).
-- 🚘 Vehicle indicator: **white = lootable**, **red = cooldown**.
+- 🚘 Vehicle indicator: white = lootable, red = cooldown.
 
 👉 [Watch on YouTube](https://youtu.be/OlWt0GRx5uA)
 
@@ -130,8 +130,8 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 
 ### 🏚️ Lootable Houses
 
-- Require a **crowbar** to enter.
-- Lootable for **15 minutes** after being opened.
+- Require a crowbar to enter.
+- Lootable for 15 minutes after being opened.
 - ⏳ 30-minute cooldown (global).
 - ⚠️ Chance of zombies appearing.
 - 🧰 Search interiors for items.
@@ -155,10 +155,10 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 ### 🏢 Lootable Buildings
 
 - Similar to lootable houses.
-- Require **more crowbars**.
+- Require more crowbars.
 - 🧰 Search crates inside for items.
 - 💎 One exclusive item per building type.
-- 🎁 Loot all objects = **bonus**.
+- 🎁 Loot all objects = bonus.
 - ⚠️ Chance of zombies spawning.
 
 👉 [Watch on YouTube](https://youtu.be/uxf7okANVE8)
@@ -166,24 +166,24 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 #### 🔐 Special Building Features
 
 - **Police Department: Evidence Room**  
-  - Kill zombie with **keycard** OR use **dynamite**.  
+  - Kill zombie with keycard OR use dynamite.  
   👉 [Watch on YouTube](https://youtu.be/XLf2RCRExxE)
 
 - **Police Department: Prison Cells**  
-  - Find **keycard** or use dynamite.  
+  - Find keycard or use dynamite.  
   👉 [Watch on YouTube](https://youtu.be/N52pz9TRlww)
 
 - **Police Department & Fire Station**  
-  - Contains **documents**.
+  - Contains documents.
 
 ---
 
 ### 🚪 Lootable Garages
 
-- Blown open using **dynamite**.
-- Stay open for **15 minutes**.
-- ⏳ Cooldown: **30 minutes**.
-- May contain **loot** or a **dismantlable vehicle**.
+- Blown open using dynamite.
+- Stay open for 15 minutes.
+- ⏳ Cooldown: 30 minutes.
+- May contain loot or a dismantlable vehicle.
 
 ---
 
@@ -204,7 +204,7 @@ Earn bonus skill points for looting multiple things within a time limit:
 | Vehicle          | 2 minutes  |
 | Building         | 15 minutes |
 
-- 🆙 From **streak 3 onward**, you earn **bonus skill points**.
+- 🆙 From streak 3 onward, you earn **bonus skill points.
 
 ---
 
