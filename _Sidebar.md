@@ -13,4 +13,5 @@
 * [Objects](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Objects)
 * [Items](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Items)
 * [Collectibles](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Collectibles)
+* [Events](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Events)
 * [Changelogs](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Changelogs)
