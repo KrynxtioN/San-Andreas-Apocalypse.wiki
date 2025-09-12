@@ -204,7 +204,7 @@ Earn bonus skill points for looting multiple things within a time limit:
 | Vehicle          | 2 minutes  |
 | Building         | 15 minutes |
 
-- 🆙 From streak 3 onward, you earn **bonus skill points.
+- 🆙 From streak 3 onward, you earn bonus skill points.
 
 ---
 
