@@ -2,18 +2,39 @@
 
 ## 🌍 World & Zones
 
-The map is divided into **24 zones**.  
-Some of these zones require the **Survivor Pass** and its upgrades to access.
+The map is divided into 24 zones.  
+Some of these zones require the Survivor Pass and its upgrades to access.
 
 ---
 
-### 📡 Radio Towers
+## 📡 Radio Towers
 
-Each zone contains a **radio tower** that reveals key locations in that zone.
+Each zone has a radio tower. Once you unlock the Radio (available in the Item Shop), you can visit the towers to unlock locations and reveal map blips.  
+
+Unlocking the radio also enables:  
+- **F11 map** 🗺️  
+- **Minimap & Compass** 🧭  
+- Zombie proximity display 🧟‍♂️ 
+
+⚠️ Not all locations can be unlocked via radio towers. Some are obtained from characters during the storyline 🎭 and appear on your radio.   
+
+| ID  | Name                             | Info |
+|-----|----------------------------------|------|
+| 1   | Liam Parker's Cameras            |      |
+| 2   | Missing Brother                  |      |
+| 3   | Shop for Special Weapons         |      |
+| 4   | Shooting Range                   |      |
+| 5   | Bigfoot?                         |      |
+| 6   | The Bigfoot Club                 |      |
+| 7   | Yacht Harbor Pier                |      |
+| 8   | Dr. Brain's Keycard              |      |
+| 9   | Dinosaur Caves                   |      |
+| 10  | Zombie Nests                     |      |
+
 
 ---
 
-### 🐗 Wildlife & Hunting
+## 🐗 Wildlife & Hunting
 
 Animals roam the world.  
 Once you’ve unlocked the **hunting knife**, you can kill animals to gather:
@@ -24,13 +45,13 @@ Once you’ve unlocked the **hunting knife**, you can kill animals to gather:
 
 ---
 
-### 🧍 Decorative NPCs
+## 🧍 Decorative NPCs
 
 Decorative NPCs can be clicked to earn **experience points**.
 
 ---
 
-### 🧑‍🤝‍🧑 Interactive Characters
+## 🧑‍🤝‍🧑 Interactive Characters
 
 You’ll find dozens of characters throughout the world.  
 
@@ -41,14 +62,14 @@ You’ll find dozens of characters throughout the world.
 
 ---
 
-### 🗺️ Discoverable Locations
+## 🗺️ Discoverable Locations
 
 There are **discoverable locations** that act as **safe zones**.  
 Once discovered, they become visible on your map.
 
 ---
 
-### 🏠 Shelters
+## 🏠 Shelters
 
 Buy **shelters** to set new spawn points.
 
