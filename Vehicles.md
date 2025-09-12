@@ -1,7 +1,7 @@
-You can acquire vehicles via **shops**, **dealers**, or as **quest rewards**.  
-➡️ A **free vehicle slot** is required to buy or receive a vehicle.
+You can acquire vehicles via shops, dealers, or as quest rewards.  
+➡️ A free vehicle slot is required to buy or receive a vehicle.
 
-### 🎯 Vehicle Slots
+## 🎯 Vehicle Slots
 - Granted by specific NPCs.
 - Additional slots via a skill.
 
@@ -9,8 +9,8 @@ You can acquire vehicles via **shops**, **dealers**, or as **quest rewards**.
 
 ## 🏠 Server Garage
 
-- Vehicles are stored in the **server garage** by default.
-- Accessible from all **colony bases**.
+- Vehicles are stored in the server garage by default.
+- Accessible from all colony bases.
 - Vehicles are loaded automatically on login.
 
 ---
@@ -22,7 +22,7 @@ You can acquire vehicles via **shops**, **dealers**, or as **quest rewards**.
 | Toggle engine    | `X` |
 | Toggle lights    | `L` |
 
-- Vehicles require **fuel** (found while looting or at gas stations).
+- Vehicles require fuel (found while looting or at gas stations).
 
 ---
 
@@ -55,9 +55,9 @@ Offer unique vehicles not found in shops:
 
 ## 🔧 Customization & Tuning
 
-- **Tuning garages**: Upgrade vehicles with parts & money.
-- **Mechanic**: Installs performance engines (higher top speed).
-- **Pay ‘N Sprays**: Change vehicle color.
+- Tuning garages: Upgrade vehicles with parts & money.
+- Mechanic: Installs performance engines (higher top speed).
+- Pay ‘N Sprays: Change vehicle color.
 
 ---
 
