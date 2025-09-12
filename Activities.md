@@ -226,7 +226,9 @@ Earn bonus skill points for looting multiple things within a time limit:
 | Bar                   | Wine                 |
 | Hair Salon            | Scissors             |
 | Donut Shop            | Donut                |
-| Tattoo Studio         | Tattoo Ink           |
+| Tattoo Studio         | Tattoo Ink           |   
+
+There is a very small chance of obtaining building-exclusive items through other activities as well.
 
 ---
 
