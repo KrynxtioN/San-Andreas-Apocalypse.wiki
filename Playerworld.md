@@ -12,11 +12,12 @@ Some of these zones require the Survivor Pass and its upgrades to access.
 Each zone has a radio tower. Once you unlock the Radio (available in the Item Shop), you can visit the towers to unlock locations and reveal map blips.  
 
 Unlocking the radio also enables:  
-- **F11 map** 🗺️  
-- **Minimap & Compass** 🧭  
+- F11 map 🗺️  
+- Minimap & Compass 🧭  
 - Zombie proximity display 🧟‍♂️ 
 
-⚠️ Not all locations can be unlocked via radio towers. Some are obtained from characters during the storyline 🎭 and appear on your radio.   
+⚠️ Not all locations can be unlocked via radio towers.   
+Some are obtained from characters during the storyline 🎭 and appear on your radio.   
 
 | ID  | Name                             | Info |
 |-----|----------------------------------|------|
