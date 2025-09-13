@@ -66,3 +66,4 @@ There are also additional collectibles related to quests, such as:
 - 👮 Police Badges  
 - 🦯 Batons  
 - 🦈 Sharks
+- 📷 Photos
