@@ -44,7 +44,7 @@ Fishing allows players to catch fish and collect shells at various locations, su
 - 📜 Required for quests.  
 - 🔢 At the Yacht Harbor Pier, up to 200 shells can be purchased per day.  
 
-### Available Fish
+#### Available Fish
 
 | Fish             | Price   | Bait Required |Fried Fish from cooking|
 |------------------|---------|---------------|---|
@@ -187,28 +187,7 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 
 ---
 
-## 💀 Bossfights
-
-- 📌 [Click here for Bossfights](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Bossfights)
-
----
-
-## 🔁 Looting Streaks
-
-Earn bonus skill points for looting multiple things within a time limit:
-
-| Type             | Time Limit |
-|------------------|------------|
-| Trash Bin        | 1 minute   |
-| House            | 5 minutes  |
-| Vehicle          | 2 minutes  |
-| Building         | 15 minutes |
-
-- 🆙 From streak 3 onward, you earn bonus skill points.
-
----
-
-## 🏬 Lootable Building Types
+### 🏬 Lootable Building Types
 
 | Building Type         | Exclusive Item       |
 |-----------------------|----------------------|
@@ -229,6 +208,27 @@ Earn bonus skill points for looting multiple things within a time limit:
 | Tattoo Studio         | Tattoo Ink           |   
 
 There is a very small chance of obtaining building-exclusive items through other activities as well.
+
+---
+
+### 🔁 Looting Streaks
+
+Earn bonus skill points for looting multiple things within a time limit:
+
+| Type             | Time Limit |
+|------------------|------------|
+| Trash Bin        | 1 minute   |
+| House            | 5 minutes  |
+| Vehicle          | 2 minutes  |
+| Building         | 15 minutes |
+
+- 🆙 From streak 3 onward, you earn bonus skill points.
+
+---
+
+## 💀 Bossfights
+
+- 📌 [Click here for Bossfights](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Bossfights)
 
 ---
 
