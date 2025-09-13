@@ -1,3 +1,5 @@
+## 🎒 Items
+
 | ID      | Item      | Informations      |-|
 |--------------|--------------|--------------|------------|
 |1| Brain Mass | / |📦|
@@ -181,7 +183,11 @@
 |179|Brainmass Shake|/|
 |180|Bonuspoints|/|
 |181|Tent|/|
+|182|Fried Fish|/|
+|183|Totem|/|
+|184|Pumpkin Seed|/|
 
+---
 
 ## 🔑 Keys
 
