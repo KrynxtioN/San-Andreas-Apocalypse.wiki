@@ -232,6 +232,22 @@ There is a very small chance of obtaining building-exclusive items through other
 
 ---
 
+## 🤿 Diving
+
+- 🧥 To dive, you need a Diving Suit.  
+  * Crafted with 3 items:  
+    - Diving Goggles  
+    - Swim Fins  
+    - Oxygen Tank  
+  * These items can be obtained in Fishing Shops.  
+- 🎒 The Diving Suit can be equipped/unequipped via the inventory.  
+- 🌬️ Oxygen is required for diving.  
+  * Oxygen is consumed while underwater.  
+  * Can be refilled using Oxygen Tanks.  
+- 🚢 In the waters of San Andreas you can find shipwrecks to explore.  
+
+---
+
 ## 🔫 Shooter Arena
 
 - In the Shooter Arena, players battle each other while driving an Infernus.
