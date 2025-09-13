@@ -176,18 +176,7 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 - **Police Department & Fire Station**  
   - Contains documents.
 
----
-
-### 🚪 Lootable Garages
-
-- Blown open using dynamite.
-- Stay open for 15 minutes.
-- ⏳ Cooldown: 30 minutes.
-- May contain loot or a dismantlable vehicle.
-
----
-
-### 🏬 Lootable Building Types
+#### 🏬 Lootable Building Types
 
 | Building Type         | Exclusive Item       |
 |-----------------------|----------------------|
@@ -208,6 +197,15 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 | Tattoo Studio         | Tattoo Ink           |   
 
 There is a very small chance of obtaining building-exclusive items through other activities as well.
+
+---
+
+### 🚪 Lootable Garages
+
+- Blown open using dynamite.
+- Stay open for 15 minutes.
+- ⏳ Cooldown: 30 minutes.
+- May contain loot or a dismantlable vehicle.
 
 ---
 
