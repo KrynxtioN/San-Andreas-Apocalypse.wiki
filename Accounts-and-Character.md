@@ -1,4 +1,4 @@
-After creating an account and a character, you will begin in Zone 11 — a region belonging to Dillimore’s Hope, a colony that rescued and took you in. After a short tutorial introducing the basic game mechanics, you are free to start your adventure and explore the world of San Andreas.
+After creating an account and a character, you will begin in Zone 11 — a region belonging to Dillimore’s Hope, a colony that rescued and took you in. After a short tutorial introducing the basic game mechanics, you are free to start your adventure and explore the world.
 
 ---
 
