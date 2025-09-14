@@ -320,7 +320,7 @@ Several reported bugs have been fixed, including:
 + Players now receive 5 daily and weekly tasks.
 + More items can now be found during all loot activities.
 
-## UPDATE 22 v.0.9.9U (6 April 2025)
+## 🛠️ UPDATE 22 v.0.9.9U (6 April 2025)
 
 + At Dr. Brain, you can now obtain not only syringes but also the crafting recipe for a syringe. This requires 50 blood samples. The interface has been redesigned.
 + Radio towers are now a different object. Each zone now contains one radio tower, which unlocks all locations within the same zone. Also, the diskette pickup has been replaced by an interactive keypad.
