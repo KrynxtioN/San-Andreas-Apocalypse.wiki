@@ -50,7 +50,7 @@ Changed:
 + Texts in the help menu have been updated.
 + Players can now move while smoking, eating, and drinking.
 
-## UPDATE #28 v.0.9.9Z2.1 (27 July 2025)
+## 🛠️ UPDATE #28 v.0.9.9Z2.1 (27 July 2025)
 
 Added:
 + 2 documents, 36 achievements, and 9 daily and weekly tasks have been added.
