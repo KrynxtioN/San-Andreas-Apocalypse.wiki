@@ -1,5 +1,68 @@
-* **Newcomer Questline**   
-There is a Newcomer Questline that rewards you with the Survivor Pass upon completion. This pass allows you to leave the starting zone, explore San Andreas, and access other zones. Not all zones are accessible right away. Once you complete more questlines, you’ll receive upgrades, which grants access to the territories controlled by other colonys.   After obtaining the Survivor Pass, you can receive the locations of all quest givers.
+## 🌱 Newcomer Questline  
+Begin your journey with the Newcomer Questline! 🌍✨  
+By completing it, you’ll earn the 🎫 Survivor Pass – your key to leaving the starting zone and exploring San Andreas. 🗺️  
+
+🔓 Not all areas are open at first. As you progress and finish more questlines, you’ll unlock upgrades that grant access to territories controlled by other colonies 🏰⚔️.  
+
+Once you hold the Survivor Pass, you’ll also gain access to the locations of all quest givers 📍🤝, making your adventure even smoother.  
+
+---
+
+## 🏹 Quests  
+
+
+### 📜 Main Quests
+Main quests are obtained from characters. Completing them rewards you with important items for game progression.  
+
+| Quest                          | Character |
+|--------------------------------|-----------|
+| 🛡️ Badge and Batons            | -         |
+| 🛣️ The Stolen Freeway          | -         |
+| 📚 Secrets of the Lost Collection | -      |
+| 🔍 Evidence of the Truth        | -         |
+| 🔧 Wrenches of the Wasteland    | -         |
+| 🏍️ The Stolen Sanchez           | -         |
+| 🍕 The Pizza Rescue             | -         |
+| 🚒 Firefighters Legacy          | -         |
+| 📦 Emergency Supplies           | -         |
+| 🧵 The Fabric Factory           | -         |
+| 🎨 The Tattoo Studio            | -         |
+| 💈 Reviving the Barber Shop     | -         |
+| 💣 Dynamite Demolition          | -         |
+| 🏎️ Tuning Expert               | -         |
+| ⛓️ Prison Break                 | -         |
+| 🔥 Fire Against Steel           | -         |
+| 🌙 Mission: Moonflight          | -         |
+| 🚚 Vehicle Recovery Operation   | -         |
+| 🏆 Treasure Hunter's Legend     | -         |
+| 🐻 Bear Infestation             | -         |
+| 🦶 The Legend of Bigfoot        | -         |
+| 🏚️ Apocalyptic Junkyard         | -         |
+| 🪚 Saws for Salvation           | -         |
+| 🦈 Shark King of the Coast      | -         |
+| 📡 The Beeping in the Wind      | -         |
+| 🛵 Supplies for the Triads      | -         |
+
+### 📜 Quest Series  
+
+Quest series always consist of 3 stages, where a specific item must be submitted to progress.  
+
+| Series                          | Character |
+|---------------------------------|-----------|
+| 🧠 Brains and Hordes            | -         |
+| 🌙 Mission: Moonflight           | -         |
+
+### ⚡ Standard Quests  
+
+Standard quests are obtained from characters and can be completed multiple times. They usually involve simpler tasks.  
+
+| Quest                          | Character |
+|--------------------------------|-----------|
+| 🚬 Nicotine in the Apocalypse   | -         |
+| ⛽ Fuel for Hope                 | -         |
+| 🛠️ Tools of Survival             | -         |
+
+---
 
 ## 📝 Daily & Weekly Tasks Overview
 
