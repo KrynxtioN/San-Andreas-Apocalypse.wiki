@@ -14,53 +14,53 @@ Once you hold the Survivor Pass, you’ll also gain access to the locations of a
 ### 📜 Main Quests
 Main quests are obtained from characters. Completing them rewards you with important items for game progression.  
 
-| Quest                          | Character |
-|--------------------------------|-----------|
-| 🛡️ Badge and Batons            | -         |
-| 🛣️ The Stolen Freeway          | -         |
-| 📚 Secrets of the Lost Collection | -      |
-| 🔍 Evidence of the Truth        | -         |
-| 🔧 Wrenches of the Wasteland    | -         |
-| 🏍️ The Stolen Sanchez           | -         |
-| 🍕 The Pizza Rescue             | -         |
-| 🚒 Firefighters Legacy          | -         |
-| 📦 Emergency Supplies           | -         |
-| 🧵 The Fabric Factory           | -         |
-| 🎨 The Tattoo Studio            | -         |
-| 💈 Reviving the Barber Shop     | -         |
-| 💣 Dynamite Demolition          | -         |
-| 🏎️ Tuning Expert               | -         |
-| ⛓️ Prison Break                 | -         |
-| 🔥 Fire Against Steel           | -         |
-| 🌙 Mission: Moonflight          | -         |
-| 🚚 Vehicle Recovery Operation   | -         |
-| 🏆 Treasure Hunter's Legend     | -         |
-| 🐻 Bear Infestation             | -         |
-| 🦶 The Legend of Bigfoot        | -         |
-| 🏚️ Apocalyptic Junkyard         | -         |
-| 🪚 Saws for Salvation           | -         |
-| 🦈 Shark King of the Coast      | -         |
-| 📡 The Beeping in the Wind      | -         |
-| 🛵 Supplies for the Triads      | -         |
+| Quest                          |
+|--------------------------------|
+| 🛡️ Badge and Batons            |
+| 🛣️ The Stolen Freeway          |
+| 📚 Secrets of the Lost Collection |
+| 🔍 Evidence of the Truth        |
+| 🔧 Wrenches of the Wasteland    |
+| 🏍️ The Stolen Sanchez           |
+| 🍕 The Pizza Rescue             |
+| 🚒 Firefighters Legacy          |
+| 📦 Emergency Supplies           |
+| 🧵 The Fabric Factory           |
+| 🎨 The Tattoo Studio            |
+| 💈 Reviving the Barber Shop     |
+| 💣 Dynamite Demolition          |
+| 🏎️ Tuning Expert               |
+| ⛓️ Prison Break                 |
+| 🔥 Fire Against Steel           |
+| 🌙 Mission: Moonflight          |
+| 🚚 Vehicle Recovery Operation   |
+| 🏆 Treasure Hunter's Legend     |
+| 🐻 Bear Infestation             |
+| 🦶 The Legend of Bigfoot        |
+| 🏚️ Apocalyptic Junkyard         |
+| 🪚 Saws for Salvation           |
+| 🦈 Shark King of the Coast      |
+| 📡 The Beeping in the Wind      |
+| 🛵 Supplies for the Triads      |
 
 ### 📜 Quest Series  
 
 Quest series always consist of 3 stages, where a specific item must be submitted to progress.  
 
-| Series                          | Character |
-|---------------------------------|-----------|
-| 🧠 Brains and Hordes            | -         |
-| 🌙 Mission: Moonflight           | -         |
+| Series                          |
+|---------------------------------|
+| 🧠 Brains and Hordes            |
+| 🌙 Mission: Moonflight           |
 
 ### ⚡ Standard Quests  
 
-Standard quests are obtained from characters and can be completed multiple times. They usually involve simpler tasks.  
+Standard quests are obtained by speaking to characters and can be completed multiple times. They usually involve simpler tasks.  
 
-| Quest                          | Character |
-|--------------------------------|-----------|
-| 🚬 Nicotine in the Apocalypse   | -         |
-| ⛽ Fuel for Hope                 | -         |
-| 🛠️ Tools of Survival             | -         |
+| Quest                          |
+|--------------------------------|
+| 🚬 Nicotine in the Apocalypse   |
+| ⛽ Fuel for Hope                 |
+| 🛠️ Tools of Survival             |
 
 ---
 
