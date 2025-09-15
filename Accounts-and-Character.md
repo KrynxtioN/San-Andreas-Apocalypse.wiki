@@ -11,9 +11,9 @@ Referred players can be viewed via the Self Menu (`/me`).
 ---
 
 ## 🎁 Daily Login Reward
-Log in every day to claim your reward! ✨
-Each day brings new surprises, so don’t miss out. 🔑
-Keep coming back and watch your stash grow with exclusive items and bonuses! ⏳
+Log in every day to claim your reward! ✨   
+Each day brings new surprises, so don’t miss out. 🔑   
+Keep coming back and watch your stash grow with exclusive items and bonuses! ⏳   
 
 
 ---
