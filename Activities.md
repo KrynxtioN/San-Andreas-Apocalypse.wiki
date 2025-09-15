@@ -209,6 +209,14 @@ There is a very small chance of obtaining building-exclusive items through other
 
 ---
 
+### 💰 Lootable Casino Safes   
+
+- Casino vaults can be blown open with dynamite. 💥   
+- Inside the vault, you’ll find additional safes that can also be blown open.   
+- ⏳ Casinos can be looted again after 1 hour.   
+
+---
+
 ### 🔁 Looting Streaks
 
 Earn bonus skill points for looting multiple things within a time limit:
