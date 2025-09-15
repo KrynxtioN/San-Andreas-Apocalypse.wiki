@@ -42,6 +42,8 @@ Main quests are obtained from characters. Completing them rewards you with impor
 | 🦈 Shark King of the Coast      |
 | 📡 The Beeping in the Wind      |
 | 🛵 Supplies for the Triads      |
+| 🛢️ Oil Deliveries |
+| 🛠️ Vehicle Dismantling |
 
 ### 📜 Quest Series  
 
