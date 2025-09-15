@@ -61,6 +61,15 @@ Offer unique vehicles not found in shops:
 
 ---
 
+## 🚗 Vehicle Dismantling
+
+- 🛠️ Old vehicles can be dismantled to get parts like tires, engines, and more.  
+- 🔑 Parts are needed for various activities on the server.  
+- 🚪 Old vehicles can be found in lootable garages and around San Andreas.  
+- 🎯 Lootable vehicles can be unlocked using the Handbrake skill and brought to your garage for dismantling.
+
+---
+
 ## 🏡 Private Garages
 
 Buyable garages exist in the world.  
