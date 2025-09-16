@@ -1,6 +1,6 @@
 ## 🏕️ Colony System
-- 🌍 Found your own **Colony** and play as a team.
-- ⚔️ Killing zombies grants **experience points** to your colony.
+- 🌍 Found your own Colony and play as a team.
+- ⚔️ Killing zombies grants experience points to your colony.
 - 📈 Colony Level Progression:
   - Start: 5 player slots 👥 + 1 vehicle slot 🚗
   - Every 5 levels: +1 player slot 👥 and +1 vehicle slot 🚗
@@ -8,18 +8,18 @@
     ```
     2500 * (current colony level + 1) + ((current colony level + 1) * 25)
     ```
-- 🖥️ Press **F7** to open the Colony Menu → manage members & check important info.
+- 🖥️ Press F7 to open the Colony Menu → manage members & check important info.
 
 ---
 
 ## 🗑️ Trash Compactor
-- ♻️ Colony members can throw items into the **Trash Compactor**.
+- ♻️ Colony members can throw items into the Trash Compactor.
 - 🔨 Once full, it can be compacted → rewards for the player & the colony + a Trash Block 🧱.
 
 ---
 
 ## 🏭 Warehouses
-- 📦 The higher your colony level, the more **warehouses** can be purchased.
+- 📦 The higher your colony level, the more warehouses can be purchased.
 - 🚚 Warehouses allow safe storage of items and vehicles.
 
 ---
@@ -30,12 +30,12 @@
 ---
 
 ## 📅 Daily & Weekly Tasks
-- 📜 Complete colony-wide **daily and weekly missions** for special rewards 🎁.
+- 📜 Complete colony-wide daily and weekly missions for special rewards 🎁.
 
 ---
 
 ## ⚗️ Lab Battles
-- 💥 Destroy and capture enemy **laboratories** in battles against other colonies.
+- 💥 Destroy and capture enemy laboratories in battles against other colonies.
 - 🗺️ Labs are color-coded on the map based on the owning colony.
 
 ---
@@ -46,17 +46,17 @@
 ---
 
 ## 💰 Money Transport
-- 🚛 Find abandoned **money transporters** across San Andreas.
+- 🚛 Find abandoned money transporters across San Andreas.
 - 💵 Load them with cash and deliver them safely to your colony shelter.
 
 ---
 
 ## 🚩 Flag Hunt
-- 🏁 After the daily restart, a random shelter will spawn a **flag**.
+- 🏁 After the daily restart, a random shelter will spawn a flag.
 - 🏃 Colony members can capture the flag and bring it back to their shelter → extra bonuses.
 
 ---
 
 ## 🛡️ Shelter
-- 🏠 Shelters can be converted into **colony shelters**.
+- 🏠 Shelters can be converted into colony shelters.
 - 🔑 Once converted, all colony members gain access.
