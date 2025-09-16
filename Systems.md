@@ -5,6 +5,23 @@
 
 ---
 
+## 🍗 Needs
+
+- There is hunger and thirst.  
+- Players must regularly eat and drink.  
+- If hunger or thirst gets too low, health will decrease.  
+
+**🥘 Ways to get food & drinks**
+- Shops  
+- Cooking fish  
+- Planting trees  
+- Other food sources in the world  
+
+**⚡ Additional effects**
+- Some food and drink items prevent hunger or thirst from decreasing for a certain period.
+
+---
+
 ## 🤝 Parties
 
 - Create a temporary party to team up with others and defeat zombies together.
