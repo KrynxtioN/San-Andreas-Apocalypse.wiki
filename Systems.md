@@ -77,6 +77,14 @@ Available Skills:
 
 ---
 
+## 🌟 Reputation System
+
+- The more zombies you killed the previous day, the higher your reputation level will be set the next day.  
+- Maximum reputation level is 10.  
+- For each reputation level, you gain 2 bonus experience points per zombie kill.
+
+---
+
 ## ⛏️ Mining
 
 - During the mining activity, you can collect ores.
