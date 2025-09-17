@@ -41,7 +41,7 @@ Violations may lead to account sanctions, which can be temporary or permanent ba
 
 ## 🧭 Spawn Points
 
-You can choose between the following spawn locations:
+You can choose between the following spawn locations (if unlocked):
 
 - Dillimore (Safe Zone)
 - Crazy Joe’s Farm
