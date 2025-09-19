@@ -200,10 +200,10 @@
 | 5   | Dillimore's Hope 1/3 - Gas Station Backrooms |      |
 | 6   | Dillimore's Hope 1/3 - Backrooms Storage Room |      |
 | 7   | Dillimore's Hope 1/3 - Crazy Joe's House  |      |
-| 8   | San Fierro Rippers 2/2 - Cloth Factory    |      |
-| 9   | Dillimore's Hope 2/3 - Tattoo Studio      |      |
-| 10  | Dillimore's Hope 1/3 - Hair Salon         |      |
-| 11  | San Fierro Rippers 2/2 - Vehicle Factory  |      |
+| 8   | Cloth Factory    |      |
+| 9   | Tattoo Studio      |      |
+| 10  | Hair Salon         |      |
+| 11  | Vehicle Factory  |      |
 | 12  | Dillimore's Hope 1/3 - Crazy Joe's Barn   |      |
 | 13  | Dillimore's Hope 2/3 - Safe Key           |      |
 | 14  | Bigfoot Club Clubhouse                    |      |
