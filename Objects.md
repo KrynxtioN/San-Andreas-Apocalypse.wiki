@@ -4,14 +4,13 @@ You can acquire and place various objects in the game. 🎮✨
 
 ### 🔹 Features
 - 🛒 Obtain different types of objects
-- 📍 Place objects anywhere in the environment
-- 🎨 Customize and interact with objects
+- 📍 Place objects
+- 🎨 interact with objects
 
 ### 🛠️ How to Use
-1. 🗃️ Acquire an object from the inventory or shop.
-2. ✋ Select the object you want to place.
-3. 📌 Position it in the desired location.
-4. ✅ Confirm placement to finalize.
+1. ✋ Select the object you want to place from your inventory
+3. 📌 Position it
+4. ✅ Confirm placement to finalize
 
 |Object|Functionality|How to get?|
 |---|---|---|
