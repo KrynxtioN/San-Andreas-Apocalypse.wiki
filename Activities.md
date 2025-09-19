@@ -36,7 +36,6 @@ Fishing allows players to catch fish and collect shells at various locations, su
 **🐠 Fish**
 - 💰 Can be sold (prices change regularly).  
 - 🍳 Can be cooked over a campfire. Fried fish can be eaten.
-- 🏞️ Can be placed in an aquarium to generate experience points.  
 
 **🐚 Shells**
 - 🎁 Collected while fishing or found in the game world.  
