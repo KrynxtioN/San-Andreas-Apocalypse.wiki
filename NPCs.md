@@ -1,3 +1,14 @@
+## 🤖 NPCs
+
+NPCs can be found all over San Andreas. 🌆  
+You can interact with them in various ways.  
+
+### 🔹 Features
+- 💬 Receive tips and advice from NPCs
+- 📝 Some NPCs offer quests
+- 🛍️ Some NPCs run shops
+- 🌍 Explore the world and meet different NPCs
+
 |ID|Character|Zone|NPC Type|Information|
 |---|---|---|---|---|
 |1|Billy Miller|11|Shop for Drinks|
