@@ -46,3 +46,16 @@ You can interact with them in various ways.
 |33|Benjamin Harris|-|Special Vehicle Shop|
 |34|Jonathan Reed|-|Safe Shop|
 |35|Nathan Walker|-|Quest|
+|36||-|Weaponshop|
+|37||-|Skill Base|
+|38||-|Vehicle Shop|
+|39||-|-|
+|40||-|-|
+|41||-|Special Engine Shop|
+|42||-|Skill Base|
+|43||-|Vehicle Shop|
+|43||-|Vehicle Shop|
+|43||-|Vehicle Shop|
+|43||-|Vehicle Shop|
+|43||-|Vehicle Shop|
+|43||-|Vehicle Shop|
