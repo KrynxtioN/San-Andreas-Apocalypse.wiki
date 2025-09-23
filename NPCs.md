@@ -46,16 +46,18 @@ You can interact with them in various ways.
 |33|Benjamin Harris|-|Special Vehicle Shop|
 |34|Jonathan Reed|-|Safe Shop|
 |35|Nathan Walker|-|Quest|
-|36||-|Weaponshop|
-|37||-|Skill Base|
-|38||-|Vehicle Shop|
-|39||-|-|
-|40||-|-|
-|41||-|Special Engine Shop|
-|42||-|Skill Base|
-|43||-|Vehicle Shop|
-|43||-|Vehicle Shop|
-|43||-|Vehicle Shop|
-|43||-|Vehicle Shop|
-|43||-|Vehicle Shop|
-|43||-|Vehicle Shop|
+|36|Ethan Johnson|-|Weaponshop|
+|37|Oliver Smith|-|Skill Base|
+|38|Benjamin Taylor|-|Vehicle Shop|
+|39|Lucas Carter|-|-|
+|40|Samuel Adams|-|-|
+|41|Nathan Clark|-|Special Engine Shop|
+|42|William King|-|Skill Base|
+|43|Alexander Scott|-|Vehicle Shop|
+|44|Isaac Harris|-|Vehicle Shop|
+|45|George Mitchell|-|Vehicle Shop|
+|46|Maxwell Daniels|-|Vehicle Shop|
+|47|Luke Walker|-|Vehicle Shop|
+|48|Zachary Lee|-|Vehicle Shop|
+|49|Christian Moore|-|Vehicle Shop|
+|50|Aiden Gray|-|Vehicle Shop|
