@@ -1,3 +1,50 @@
+## UPDATE #31 v.0.9.9Z3 (20 September 2025)
+
+Added:
++ Every 2 hours, there is a 1:5 chance to activate a Job Activity Bonus for 2 hours, granting double XP, skill points, and money
++ A new skill, Evacuation Driver, increases survivor spawn speed during vehicle missions and provides more money and experience at higher levels
++ A Reputation Level system has been introduced, leveling up every 250 zombie kills, max level 10, with 2 bonus XP per zombie per level. Daily kills are evaluated on script restart
++ Hourly, there is a 1:3 chance to activate the Infected Survivor Bonus for one hour, granting double XP and money for killing infected survivors
++ Caught fish can now be cooked at a campfire via inventory. Rarer fish yield more cooked fish. Cooked fish restores 20 HP
++ Additional achievements and trophies have been added
++ Crafting recipes for iron and gold armor and campfires can now be purchased in the Bonus Points Shop
++ The location of the House of Achievements is now revealed after obtaining the Survivor Pass and completing the first upgrade
++ Two new main quests have been added: Oil Delivery and Vehicle Dismantling
++ The Barber Shop in Dillimore can now be entered to purchase new hairstyles
++ A Tattoo Shop has been added
++ In the Coupon Shop, a coupon for double skill points for 10 minutes can now be purchased
++ The new clothing factory in Las Venturas allows crafting pants, shirts, shoes, and headgear. The factory location is revealed after completing the Cloth Scraps quest
++ A Weapon Factory has been added where ammunition can be crafted from weapon parts. Ammunition can be used via inventory when holding the corresponding weapon
++ Motels have been added. Membership allows players to have a room in all motels as a spawn point
++ If you have the documents "Diary of a Survivor" 2, 3, and 4, you gain access to the Elite Team Base (all related information can be found in the documents). 
+Changes:
++ Maximum concurrent airdrops increased to 20. Hourly airdrop bonus chance increased from 1:5 to 1:3. During the bonus, players receive double XP, 5 items, and 5 skill points
++ Treasures in the treasure-hunting activity now give more money. An arrow now points to the treasure, and magnet progress is displayed
++ Road sweeper vehicles now respawn if destroyed or left unmanned for 5 minutes. Required trash for the road-cleaning quest reduced from 1000 to 500. Activity start now shows information
++ Oil Delivery payouts now depend on the distance between start and delivery points
++ Loot now includes additional items. Items previously restricted to specific buildings can now also appear in various activities (low probability)
++ Skill menu UI redesigned
++ Achievement requirements and rewards adjusted
++ Fish selling payouts increased and dynamically updated daily
++ Fishing now allows “No Bait” option with very low catch probability. Bait type affects which fish can bite
++ Stolen quest vehicles now spawn more frequently
++ 10 second cooldown added between opening loot boxes
+
+Fixed:
++ Weekly zombie challenge was resetting daily; now it starts every Sunday with the script restart
++ Dinosaur caves now close correctly
++ Lumberjack activity fixed (logs could not be picked up). Additional instructions added
++ Radio data for the special engine quest now awarded correctly
++ Molotovs can now be used via inventory as a weapon
++ Knives and fire extinguishers can now be crafted
++ Offline XP gain now grants level-ups
+
+Additional Updates:
++ More achievements, trophies, and documents added
++ Experience, money, and rewards adjusted across various systems
++ Various texts updated
++ Minor bug fixes and quality-of-life improvements implemented 
+
 ## 🛠️ UPDATE #30 v.0.9.9Z2.3 (7 September 2025)
 
 + Prestige items can now be sold again. Players receive 75% of the base price in both money and brain mass.
