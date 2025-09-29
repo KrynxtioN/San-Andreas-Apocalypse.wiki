@@ -10,7 +10,7 @@ You can interact with them in various ways.
 - 🌍 Explore the world and meet different NPCs
 
 |ID|Character|NPC Type|Information|
-|---|---|---|---|---|
+|---|---|---|---|
 |1|Billy Miller|Shop for Drinks|
 |2|Jack Miller|Weaponshop|
 |3|Leeroy Miller|Wheel of Fortune|
