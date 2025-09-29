@@ -9,7 +9,7 @@ You can interact with them in various ways.
 - 🛍️ Some NPCs run shops
 - 🌍 Explore the world and meet different NPCs
 
-|ID|Character|Zone|NPC Type|Information|
+|ID|Character|NPC Type|Information|
 |---|---|---|---|---|
 |1|Billy Miller|Shop for Drinks|
 |2|Jack Miller|Weaponshop|
