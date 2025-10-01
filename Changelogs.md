@@ -1,3 +1,11 @@
+## UPDATE #32 v.0.9.9Z4 (1 October 2025)
+
++ The Halloween event has been expanded with many new systems and is now active
++ Fixed sprint skill system exploit where sprint progress could be gained by pressing the sprint key while standing still
++ If you own the documents "Diary of a Survivor" 2–4, the location of the Elite Team Base will now be transmitted to your radio
++ In safe zones, seeds can no longer be planted
++ Achievements for colony activities have been added
+
 ## UPDATE #31 v.0.9.9Z3 (20 September 2025)
 
 Added:
