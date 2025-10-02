@@ -77,7 +77,7 @@ You can interact with them in various ways.
 |64|Daniel Lee|Wheel of Fortune|
 |65|Thomas Hall|Wheel of Fortune|
 |66|Christopher King|Quest|
-|67|Mark Allen||Quest|
+|67|Mark Allen|Quest|
 |68|Nathan King|Quest|
 |69|Aaron Jackson|Quest|
 |70|Mr. Romantic|Valentine's Day Event|
