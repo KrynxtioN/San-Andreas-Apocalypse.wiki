@@ -51,6 +51,16 @@
 
 ---
 
+## 🔫 Arms Transport
+- 🚛 Can be started once your colony has at least **3 players** (up to **5 players** total).
+- 🏭 Delivery points:
+  - If your colony owns a **warehouse** → deliver directly there.
+  - Without a warehouse → a random buyer is generated.
+- 💰 Successful delivery rewards both **players & the colony**.
+- ⚠️ Coordination and teamwork are essential → each player can take on tasks during the transport.
+
+---
+
 ## 🚩 Flag Hunt
 - 🏁 After the daily restart, a random shelter will spawn a flag.
 - 🏃 Colony members can capture the flag and bring it back to their shelter → extra bonuses.
