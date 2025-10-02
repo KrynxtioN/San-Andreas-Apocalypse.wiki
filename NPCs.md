@@ -73,3 +73,18 @@ You can interact with them in various ways.
 |60|Robert White|/|
 |61|William Scott|/|
 |62|James Wilson|/|
+|63|Benjamin Adams|Wheel of Fortune|
+|64|Daniel Lee|Wheel of Fortune|
+|65|Thomas Hall|Wheel of Fortune|
+|66|Christopher King|Quest|
+|67|Mark Allen||Quest|
+|68|Nathan King|Quest|
+|69|Aaron Jackson|Quest|
+|70|Mr. Romantic|Valentine's Day Event|
+|71|Adam Turner|Quest|
+|72|Joshua Baker|Weaponshop|
+|73|Ethan Scott|/|
+|74|James Mitchel|/|
+|75|Liam Brown|Claim Safe Key|
+|76|Lance Addison|Fisher Shop|
+|77|Trevor Henderson|Fisher Shop|
