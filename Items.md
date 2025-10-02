@@ -186,6 +186,12 @@
 |182|Fried Fish|/|
 |183|Totem|/|
 |184|Pumpkin Seed|/|
+|185|First Aid Kit|/|
+|186|Knife|/|
+|187|Coupon - Double Skillpoints (10 Minutes)|/|
+|188|Halloween Key 1|/|
+|189|Halloween Key 2|/|
+|190|Halloween Key 3|/|
 
 ---
 
