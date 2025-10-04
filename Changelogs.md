@@ -1,3 +1,9 @@
+## UPDATE #33 v.1.0.0 (3 October 2025)
+
+Several bugs have been fixed once again, adjustments have been made, and unfinished systems have been completed. San Andreas Apocalypse is now at v1.0.0, as everything I had planned has been implemented. However, the project will remain in beta, since it cannot yet be guaranteed that absolutely everything works and nothing has been overlooked.
+
+Bugs, improvement suggestions, and general feedback can be submitted in the Bugs and Suggestions section on our Discord.
+
 ## UPDATE #32 v.0.9.9Z4 (1 October 2025)
 
 + The Halloween event has been expanded with many new systems and is now active
