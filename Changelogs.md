@@ -1,3 +1,57 @@
+## v.1.0.2 | UPDATE #35 | 12 October 2025
+
++ The visibility range for blips has been increased from 50 to 250 meters.
++ A new quest has been added: "A Post-Apocalyptic World". You receive it when purchasing the radio (if you already own one, it will be granted upon login). The objective is to visit all 24 radio towers.
++ An info text is now displayed above the radio tower keypads indicating that they are clickable.
++ Every 30 minutes, all online players receive a mini challenge where they must kill at least 200 zombies within the next 10 minutes. Completing the challenge rewards experience points and money, calculated based on the player’s level.
++ Fixed a bug where, after dying while looting a house, players could still press 'E' to leave, which teleported them back to the house.
++ Fixed an issue where dumpsters could not be searched again even after the cooldown had expired.
++ You now receive a message after blowing up a safe in lootable houses.
++ You now receive a message when you have looted everything in a lootable house.
++ Missing character images have been added.
++ Blueberry is now a discoverable location.
++ A new standard quest has been added.
+
+## v.1.0.1 | UPDATE #34 | 8 October 2025
+
++ In the Register/Login screen, the Halloween logo variant is now displayed during the Halloween season.
++ Fixed a bug where stolen vehicles for quests would sometimes spawn twice in the same location.
++ Fixed an issue where campfires didn’t work indoors.
++ Fixed an issue with infected survivors that caused them to occasionally spawn multiple times in the same location.
++ After a script restart, players now receive 250 experience points and $50 per level if they have accumulated at least 10 hours of gameplay during the week.
++ Three weekly rewards can now be collected in the Dillimore's Hope base after accumulating 5, 10, and 15 hours of gameplay during the week. Rewards include money, experience points, and items, including dynamite.
++ Fixed a bug where the "ask for help" function didn’t update the ID of the character you were interacting with, causing the intended dialogues not to play.
++ Fixed an issue where the blips for radio towers were not displayed even though players had obtained them. They are now correctly added to the player's radio when asking Dr. Brain for help.
++ Fixed an issue where the blips for quest NPCs were not displayed even though players had obtained them. They are now correctly added to the player's radio after speaking with Ricky Jey.
++ Removed a faulty radio tower in Zone 7.
++ Reduced the cost of the radio to $5,000.
++ The message about a survivor being spotted during vehicle missions now appears only once when entering the vehicle, instead of for every spawned survivor.
++ All character NPCs now have names.
++ The chat is now hidden when any window is open.
++ Safe zones were previously displayed even if not unlocked; this has been fixed.
++ Players now receive a message that a radio is required when interacting with the radio tower keypad without owning a radio.
++ Fixed an issue where some characters had no dialogue when meeting them.
++ The number of treasures required for the Treasure Hunter quest has been reduced to 25.
++ Fixed an issue where the nearby zombie count was not displayed immediately after purchasing a radio and only appeared after reconnecting.
++ Added two additional tutorial pickups to remind players to ask Dr. Brain and Ricky Jey for help.
++ Christopher Brown now informs players that they can interact with safes by clicking on them when speaking with him.
++ The vehicle name is no longer displayed when entering a vehicle.
++ Added two additional possible interiors for lootable houses.
++ Added 40 new bonus points.
++ Fixed broken markers during the tutorial.
++ You can no longer click through the Halloween window.
++ Safes in lootable houses no longer open the Safe UI when they shouldn’t.
++ Fixed incorrect color code display in some info messages.
++ Medkits can now be used.
++ The Survivor Pass can be requested again.
++ Mini-races can now be found throughout San Andreas. You can start them and must complete a course within a certain time. After finishing, the race becomes available again after 15 minutes
++ You can now find a doctor in the Dillimore base who can heal you.
++ Fixed an issue where players did not receive the spawn point "Dillimore Safezone".
++ You now also receive the positions of all characters in the respective zone after visiting the radio tower.
++ Players with less than 5 hours now receive 2 dynamite at payday.
++ Towable vehicles have been placed around the towing activity area.
++ The map objects in Angel Pine were missing. They are now restored.
+
 ## UPDATE #33 v.1.0.0 (3 October 2025)
 
 Several bugs have been fixed once again, adjustments have been made, and unfinished systems have been completed. San Andreas Apocalypse is now at v1.0.0, as everything I had planned has been implemented. However, the project will remain in beta, since it cannot yet be guaranteed that absolutely everything works and nothing has been overlooked.
