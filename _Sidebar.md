@@ -1,5 +1,6 @@
 **Wiki**
 
+* [Home](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki)
 * [Accounts and Characters](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Accounts-and-Character)
 * [Playerworld](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Playerworld)
 * [Zombies](https://github.com/BEMYDRE4M/San-Andreas-Apocalypse/wiki/Zombies)   
