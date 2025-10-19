@@ -1,3 +1,20 @@
+## v.1.0.3 | UPDATE #36 | 19 October 2025
+
++ Fixed an issue where the wrong message was displayed when claiming a free spin.
++ Added a short respawn delay after death.
++ During an active Zombie Challenge, the number of zombies already killed is now briefly displayed when killing a zombie.
++ The number of crowbars required for the Metal Detector quest has been reduced to 50.
++ Fixed an incorrect description for the Classic Hot Dog in the Hot Dog window.
++ Characters and quest givers previously shared the same blip color. This has been changed — quest givers now use orange person blips, while regular characters use purple person blips.
++ Added three new fast travel destinations.
++ Fixed missing radio tower object in Zone 1.
++ Markers for lootable vehicles are now hidden after the vehicle has been towed.
++ Zombies no longer attack the player while a window is open.
++ Generators can now be found in all safe zones.
++ The missing map objects in the storage room of Dillimore's Hope have been restored.
++ You can now claim a daily weapon bonus in the Dillimore's Hope base.
++ A shake shop can now also be found in Blueberry.
+
 ## v.1.0.2 | UPDATE #35 | 12 October 2025
 
 + The visibility range for blips has been increased from 50 to 250 meters.
