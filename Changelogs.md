@@ -1,3 +1,10 @@
+## v.1.0.4 | UPDATE #37 | 15 November 2025
+
++ Fixed an issue where chips in the inventory could not be clicked
++ The level bar is now hidden during an active race (side activity)
++ The Race Arena in San Fierro is now a discoverable location and a safe zone
++ The progress bar was not hidden when cancelling the collection of airdrops or searching trash bins
+
 ## v.1.0.3 | UPDATE #36 | 19 October 2025
 
 + Fixed an issue where the wrong message was displayed when claiming a free spin.
