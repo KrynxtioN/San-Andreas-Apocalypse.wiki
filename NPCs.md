@@ -88,3 +88,15 @@ You can interact with them in various ways.
 |75|Liam Brown|Claim Safe Key|
 |76|Lance Addison|Fisher Shop|
 |77|Trevor Henderson|Fisher Shop|
+|78|Victor Hayes|Fisher Shop|
+|79|Ethan Price|Skill Base|
+|80|Frank Morgan|Fisher Shop|
+|81|Henry Walton|Quest|
+|82|Teddy Grayson|Quest|
+|83|Lucas Morgan|Create a temporary Party|
+|84|Berry Lester|Bonuspoints Shop|
+|85|Adam Chaplin|Weapon Skills|
+|86|Bill Williamson|Weaponshop|
+|87|Brian Duck|Wheel of Fortune|
+|88| |Quest|
+|89| |Quest|
