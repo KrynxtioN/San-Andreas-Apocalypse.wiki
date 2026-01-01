@@ -98,5 +98,20 @@ You can interact with them in various ways.
 |85|Adam Chaplin|Weapon Skills|
 |86|Bill Williamson|Weaponshop|
 |87|Brian Duck|Wheel of Fortune|
-|88| |Quest|
-|89| |Quest|
+|88|Damien Cross|Quest|
+|89|Oliver Bennett|Quest|
+|90|Lucas Reid|Weapon Transport|
+|91|Isaac Hart|Quest|
+|92|Ethan Blake|Bigfoot Club Spawnpoint|
+|93|Mason Carter|Quest|
+|94|Sebastian Cole|Warehouse Transport|
+|95|Aaron Knight|Quest|
+|96|Gideon Price|Oil Delivery Task|
+|97|Julian Dawson|-|
+|98|Harvey Wells|Shake Shop|
+|99|Liam Summers|Fisher Shop|
+|100|Nathaniel Frost|Sell Fish|
+|101|Evan Bennett|Quest|
+|102|Evan Harper| |
+|103|Mrs. Skeleton|Halloween Event|
+|104|Skeleton Jr.|Halloween Event|
