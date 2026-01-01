@@ -33,13 +33,13 @@ You can interact with them in various ways.
 |20|Crecky|Quest|
 |21|Liam Parker|Quest|
 |22|Crazy Joe|Quest|
-|23|/|-|
+|23|/|/|
 |24|Ricky Jey|Survivor Pass|
 |25|Michael Carter|Create your own colony|
 |26|Jason Brooks|Quest|
-|27|David Scott|-|
-|28|Emily Turner|-|
-|29|Samuel Foster|-|
+|27|David Scott|/|
+|28|Emily Turner|/|
+|29|Samuel Foster|/|
 |30|Roger Moore|Quest|
 |31|Clive Johnson|Hot Dog Shop|
 |32|Dean Mitchell|Vehicle Shop|
@@ -49,8 +49,8 @@ You can interact with them in various ways.
 |36|Ethan Johnson|Weaponshop|
 |37|Oliver Smith|Skill Base|
 |38|Benjamin Taylor|Vehicle Shop|
-|39|Lucas Carter|-|
-|40|Samuel Adams|-|
+|39|Lucas Carter|/|
+|40|Samuel Adams|/|
 |41|Nathan Clark|Special Engine Shop|
 |42|William King|Skill Base|
 |43|Alexander Scott|Vehicle Shop|
@@ -107,11 +107,11 @@ You can interact with them in various ways.
 |94|Sebastian Cole|Warehouse Transport|
 |95|Aaron Knight|Quest|
 |96|Gideon Price|Oil Delivery Task|
-|97|Julian Dawson|-|
+|97|Julian Dawson|/|
 |98|Harvey Wells|Shake Shop|
 |99|Liam Summers|Fisher Shop|
 |100|Nathaniel Frost|Sell Fish|
 |101|Evan Bennett|Quest|
-|102|Evan Harper| |
+|102|Evan Harper|/|
 |103|Mrs. Skeleton|Halloween Event|
 |104|Skeleton Jr.|Halloween Event|
