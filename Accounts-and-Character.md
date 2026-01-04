@@ -48,3 +48,4 @@ You can choose between the following spawn locations (if unlocked):
 - Blueberry (Safe Zone)
 - Adam Turner's Cabin (in the woods)
 - Bigfoot Club
+- Motel
