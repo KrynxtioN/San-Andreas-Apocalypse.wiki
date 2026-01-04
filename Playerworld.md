@@ -31,7 +31,17 @@ Some are obtained from characters during the storyline 🎭 and appear on your r
 | 8   | Dr. Brain's Keycard              |      |
 | 9   | Dinosaur Caves                   |      |
 | 10  | Zombie Nests                     |      |
-
+| 11  | Special Engine Shop                     |      |
+| 12  | House of Trophys                     |      |
+| 13  | Tattoo Studio                     |      |
+| 14  | Oil Deliveries                     |      |
+| 15  | Vehicle Dismantling                     |      |
+| 16  | Cloth Fabric                     |      |
+| 17  | Halloween Event: Totems                     |      |
+| 18  | Elite Team Base                     |      |
+| 19  | Vehicle Missions                     |      |
+| 20  | Radio Towers                     |      |
+| 21  | Quest NPCs                     |      |
 
 ---
 
