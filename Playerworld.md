@@ -90,14 +90,14 @@ Buy shelters to set new spawn points.
 
 The world includes a variety of shops:
 
-- Vest Shop
+- Vest Shops
 - Bars
-- Coupon Shop
-- Fisherman’s Store
+- Coupon Shops
+- Fisherman’s Stores
 - Food Vendors (Hot Dog stands, Snack/Drink machines, Water dispensers)
-- Item Shop
-- Key Store
-- Vehicle Dealership
-- Weapon Store
-- Seed Shop
-- Clothes Shop
+- Item Shops
+- Key Stores
+- Vehicle Dealerships
+- Weapon Stores
+- Seed Shops
+- Clothes Shops
