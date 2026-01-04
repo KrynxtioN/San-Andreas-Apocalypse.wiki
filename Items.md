@@ -1,5 +1,7 @@
 ## 🎒 Items
 
+📦 = findable by looting activities
+
 | ID      | Item      | Informations      |-|
 |--------------|--------------|--------------|------------|
 |1| Brain Mass | / |📦|
