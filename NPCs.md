@@ -9,8 +9,8 @@ You can interact with them in various ways.
 - 🛍️ Some NPCs run shops
 - 🌍 Explore the world and meet different NPCs
 
-|ID|Character|NPC Type|Information|
-|---|---|---|---|
+|ID|Character|NPC Type|
+|---|---|---|
 |1|Billy Miller|Shop for Drinks|
 |2|Jack Miller|Weaponshop|
 |3|Leeroy Miller|Wheel of Fortune|
