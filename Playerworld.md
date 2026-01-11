@@ -19,29 +19,29 @@ Unlocking the radio also enables:
 ⚠️ Not all locations can be unlocked via radio towers.   
 Some are obtained from characters during the storyline 🎭 and appear on your radio.   
 
-| ID  | Name                             | Info |
-|-----|----------------------------------|------|
-| 1   | Liam Parker's Cameras            |      |
-| 2   | Missing Brother                  |      |
-| 3   | Shop for Special Weapons         |      |
-| 4   | Shooting Range                   |      |
-| 5   | Bigfoot?                         |      |
-| 6   | The Bigfoot Club                 |      |
-| 7   | Yacht Harbor Pier                |      |
-| 8   | Dr. Brain's Keycard              |      |
-| 9   | Dinosaur Caves                   |      |
-| 10  | Zombie Nests                     |      |
-| 11  | Special Engine Shop                     |      |
-| 12  | House of Trophys                     |      |
-| 13  | Tattoo Studio                     |      |
-| 14  | Oil Deliveries                     |      |
-| 15  | Vehicle Dismantling                     |      |
-| 16  | Cloth Fabric                     |      |
-| 17  | Halloween Event: Totems                     |      |
-| 18  | Elite Team Base                     |      |
-| 19  | Vehicle Missions                     |      |
-| 20  | Radio Towers                     |      |
-| 21  | Quest NPCs                     |      |
+| ID  | Name                             |
+|-----|----------------------------------|
+| 1   | Liam Parker's Cameras            |
+| 2   | Missing Brother                  |
+| 3   | Shop for Special Weapons         |
+| 4   | Shooting Range                   |
+| 5   | Bigfoot?                         |
+| 6   | The Bigfoot Club                 |
+| 7   | Yacht Harbor Pier                |
+| 8   | Dr. Brain's Keycard              |
+| 9   | Dinosaur Caves                   |
+| 10  | Zombie Nests                     |
+| 11  | Special Engine Shop                     |
+| 12  | House of Trophys                     |
+| 13  | Tattoo Studio                     |
+| 14  | Oil Deliveries                     |
+| 15  | Vehicle Dismantling                     |
+| 16  | Cloth Fabric                     |
+| 17  | Halloween Event: Totems                     |
+| 18  | Elite Team Base                     |
+| 19  | Vehicle Missions                     |
+| 20  | Radio Towers                     |
+| 21  | Quest NPCs                     |
 
 ---
 
