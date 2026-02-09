@@ -8,7 +8,7 @@
 
 - 🌊 As a Treasure Hunter, explore the sea by boat, search for treasures and shells, retrieve them with a magnet, and sell your finds. Get a Marquis for collecting and selling 100 treasures.
 - 🪨 Collect stones, ores, and diamonds as a Cave Explorer.  
-- 🧹 Clean the streets of San Andreas as a Street Cleaner using a Sweeper. Collect 500 pieces of trash to earn a Sweeper.
+- 🧹 Clean the streets of San Andreas as a Street Cleaner using a Sweeper. Collect trash 500 times to earn a Sweeper.
 - 🧭 Search all over San Andreas with a metal detector for treasures like a true Treasure Seeker.
 - 🛠️ Assist in towing vehicles as a Mechanic Helper.  
 - ⚰️ Maintain graves as a Grave Keeper. The more the grave flowers bloom, the more experience points you gain.   
