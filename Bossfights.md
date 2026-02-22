@@ -13,10 +13,10 @@ Inside the Clubhouse:
 - 📍 You unlock the spawn point "Bigfoot Club"
 - ♻️ You can repeatedly turn in 5 Bigfoot heads for:
   - ⭐ Experience Points  
-  - 🗝️ A Safe Key  
+  - 🗝️ A Safe Key (With these, you can open safes in Blueberry)
   - 🎁 A Random Item Crate  
 
-📈 Additionally, the captured Bigfoot passively generates experience points while you're online,  
+📈 Additionally, a captured Bigfoot passively generates experience points while you're online,  
 provided you’re a member of the club.
 
 
