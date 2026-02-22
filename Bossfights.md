@@ -24,7 +24,7 @@ provided you’re a member of the club.
 
 The mighty Spinosaurus lurks inside sealed caves.  
 To find them, you must uncover a document with their coordinates.  
-Only after an earthquake do the caves become accessible.
+The caves open after an earthquake and remain open for 30 minutes. Outside of this time window, you need two pickaxes to enter them.
 
 To defeat the Spinosaurus:
 - 🎯 Lure him into dynamite traps
