@@ -31,3 +31,16 @@ To defeat the Spinosaurus:
 - 🎯 Lure him into dynamite traps
 - 💥 Detonate carefully to avoid blowing yourself up
 - 📸 Killing him grants you a photo and a massive amount of Experience Points
+
+
+## 🦈 Shark
+
+W.I.P
+
+## 🐊 Alligator
+
+W.I.P
+
+## 👻 Ghost
+
+W.I.P
