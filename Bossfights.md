@@ -27,6 +27,7 @@ To find them, you must uncover a document with their coordinates.
 The caves open after an earthquake and remain open for 30 minutes. Outside of this time window, you need two pickaxes to enter them.
 
 To defeat the Spinosaurus:
+- 🧨 Collect dynamite
 - 🎯 Lure him into dynamite traps
 - 💥 Detonate carefully to avoid blowing yourself up
 - 📸 Killing him grants you a photo and a massive amount of Experience Points
