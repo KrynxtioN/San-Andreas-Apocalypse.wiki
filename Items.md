@@ -201,19 +201,19 @@
 
 | ID  | Name                                      | Info |
 |-----|-------------------------------------------|------|
-| 1   | Dillimore's Hope 1/3 - Backrooms          |      |
-| 2   | Dillimore's Hope 1/3 - Storage Room       |      |
-| 3   | Dillimore's Hope 1/3 - Gas Station        |      |
-| 4   | Dillimore's Hope 1/3 - Police Department  |      |
-| 5   | Dillimore's Hope 1/3 - Gas Station Backrooms |      |
-| 6   | Dillimore's Hope 1/3 - Backrooms Storage Room |      |
-| 7   | Dillimore's Hope 1/3 - Crazy Joe's House  |      |
+| 1   | Dillimore's Hope 2/3 - Backrooms          |      |
+| 2   | Dillimore's Hope 2/3 - Storage Room       |      |
+| 3   | Dillimore's Hope 2/3 - Gas Station        |      |
+| 4   | Dillimore's Hope 2/3 - Police Department  |      |
+| 5   | Dillimore's Hope 2/3 - Gas Station Backrooms |      |
+| 6   | Dillimore's Hope 2/3 - Backrooms Storage Room |      |
+| 7   | Dillimore's Hope 2/3 - Crazy Joe's House  |      |
 | 8   | Cloth Factory    |      |
 | 9   | Tattoo Studio      |      |
 | 10  | Hair Salon         |      |
 | 11  | Vehicle Factory  |      |
-| 12  | Dillimore's Hope 1/3 - Crazy Joe's Barn   |      |
-| 13  | Dillimore's Hope 2/3 - Safe Key           |      |
+| 12  | Dillimore's Hope 2/3 - Crazy Joe's Barn   |      |
+| 13  | Dillimore's Hope 2/3 - Safe Key           |You receive this for turning in 5 Bigfoot heads at the Bigfoot Club.|
 | 14  | Bigfoot Club Clubhouse                    |      |
 | 15  | Storage Room (Metal Detector)             |      |
 | 16  | Graveyard Basement                        |      |
