@@ -3,6 +3,7 @@
 After killing Bigfoot for the first time and completing the associated quest, you gain access to powerful new features:
 
 - 🔫 You can collect a Minigun with limited ammo every 4 hours
+  - Every Bigfoot you defeat gives you 5 more rounds of ammunition when collecting the Minigun.
 - 📍 You receive the location of the Bigfoot Club, which includes:
   - 🏛️ The Bigfoot Prison
   - 🏚️ The Bigfoot Clubhouse
@@ -16,8 +17,7 @@ Inside the Clubhouse:
   - 🗝️ A Safe Key (With these, you can open safes in Blueberry)
   - 🎁 A Random Item Crate  
 
-📈 Additionally, a captured Bigfoot passively generates experience points while you're online,  
-provided you’re a member of the club.
+📈 Additionally, a captured Bigfoot generates experience points while you're online, provided you're a member of the club, which can be collected on-site.
 
 
 ## 🦖 Spinosaurus
