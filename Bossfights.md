@@ -13,7 +13,7 @@ After killing Bigfoot for the first time and completing the associated quest, yo
 Inside the Clubhouse:
 - 📍 You unlock the spawn point "Bigfoot Club"
 - ♻️ You can repeatedly turn in 5 Bigfoot heads for:
-  - ⭐ Experience Points (6250 + (125 * your own level)
+  - ⭐ Experience Points (6250 + (25 * your own level)
   - 🗝️ A Safe Key (With these, you can open safes in Blueberry)
   - 🎁 A Random Item Crate  
 
