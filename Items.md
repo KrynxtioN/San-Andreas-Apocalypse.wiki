@@ -213,7 +213,7 @@
 | 10  | Hair Salon         |      |
 | 11  | Vehicle Factory  |      |
 | 12  | Dillimore's Hope 2/3 - Crazy Joe's Barn   |      |
-| 13  | Dillimore's Hope 2/3 - Safe Key           |You receive this for turning in 5 Bigfoot heads at the Bigfoot Club.|
+| 13  | Dillimore's Hope 2/3 - Safe Key           |You receive this for turning in 5 Bigfoot heads at the Bigfoot Club. You can use safe keys to open safes in Blueberry. Inside you'll find random chests.|
 | 14  | Bigfoot Club Clubhouse                    |      |
 | 15  | Storage Room (Metal Detector)             |      |
 | 16  | Graveyard Basement                        |      |
