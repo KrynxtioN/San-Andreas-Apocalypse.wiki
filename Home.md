@@ -2,7 +2,6 @@
   <img src="https://i.imgur.com/spoIqj5.png" alt="Logo" width="400">
 </p>
 
-https://multitheftauto.com   
 mtasa://179.61.132.118:22003
 
 ### 🌍 Welcome to San Andreas Apocalypse
