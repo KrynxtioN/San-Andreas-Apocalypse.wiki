@@ -8,7 +8,7 @@
     ```
     2500 * (current colony level + 1) + ((current colony level + 1) * 25)
     ```
-- 🖥️ Press F7 to open the Colony Menu → manage members & check important info.
+- 🖥️ Press F7 to open the Colony Menu → manage members, view colony statistics, and access additional systems.
 
 ---
 
@@ -20,7 +20,7 @@
 
 ## 🏭 Warehouses
 - 📦 The higher your colony level, the more warehouses can be purchased.
-- 🚚 Warehouses allow safe storage of items and vehicles.
+- 🚚 Warehouses allow safe storage of items.
 
 ---
 
@@ -57,7 +57,6 @@
   - If your colony owns a **warehouse** → deliver directly there.
   - Without a warehouse → a random buyer is generated.
 - 💰 Successful delivery rewards both **players & the colony**.
-- ⚠️ Coordination and teamwork are essential → each player can take on tasks during the transport.
 
 ---
 
