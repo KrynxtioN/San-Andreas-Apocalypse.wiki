@@ -137,7 +137,7 @@ Additional Updates:
 + Various texts updated
 + Minor bug fixes and quality-of-life improvements implemented 
 
-## 🛠️ UPDATE #30 v.0.9.9Z2.3 (7 September 2025)
+## UPDATE #30 v.0.9.9Z2.3 (7 September 2025)
 
 + Prestige items can now be sold again. Players receive 75% of the base price in both money and brain mass.
 + A new quest is available in San Fierro Chinatown, requiring burgers, sweets, wine, and chicken legs. Completing it rewards, among other things, a new key.
@@ -159,7 +159,7 @@ Additional Updates:
 + Daily rewards have been added. Progress resets every Sunday with the script restart.
 + Daily and weekly tasks can now be purchased.
 
-## 🛠️ UPDATE #29 v.0.9.9Z2.2 (17 August 2025)
+## UPDATE #29 v.0.9.9Z2.2 (17 August 2025)
 
 Added:
 + Survivor Pass Upgrade II   
@@ -189,7 +189,7 @@ Changed:
 + Texts in the help menu have been updated.
 + Players can now move while smoking, eating, and drinking.
 
-## 🛠️ UPDATE #28 v.0.9.9Z2.1 (27 July 2025)
+## UPDATE #28 v.0.9.9Z2.1 (27 July 2025)
 
 Added:
 + 2 documents, 36 achievements, and 9 daily and weekly tasks have been added.
@@ -257,7 +257,7 @@ Adjusted:
 + The cost of tuning parts has been adjusted.
 + The safe zone in Bayside has been expanded.
 
-## 🛠️ UPDATE #27 v.0.9.9Z1 (19 May 2025)
+## UPDATE #27 v.0.9.9Z1 (19 May 2025)
 
 Added:
 + When receiving money, it is now displayed similarly to gaining experience points.
@@ -305,7 +305,7 @@ Fixed:
 + If you died while in AFK mode, you were no longer frozen afterward.
 + The oven now works.
 
-## 🛠️ UPDATE #26 v.0.9.9Y (4 May 2025)
+## UPDATE #26 v.0.9.9Y (4 May 2025)
 
 Added:
 + At the LS Docks, you can now find an Ocean Cleaner activity, available from level 50.
@@ -374,7 +374,7 @@ Bug fixes:
 
 Some of the features listed above have already been implemented throughout the week, while others will only become available after the server restart tomorrow morning. 
 
-## 🛠️ UPDATE #25 v.0.9.9X (27 April 2025)
+## UPDATE #25 v.0.9.9X (27 April 2025)
 
 + In the weapon skill training window, it now clearly shows which weapon skills are unlocked with each class.
 + Weapon skills were previously activated only after a reconnect upon successful training. This has been fixed.
@@ -427,7 +427,7 @@ Some of the features listed above have already been implemented throughout the w
 
 And various other bug fixes, text adjustments, and improvements.
 
-## 🛠️ UPDATE #24 v.0.9.9W (20 April 2025)
+## UPDATE #24 v.0.9.9W (20 April 2025)
 
 + 13 new achievements have been added.
 + Additional items are now available in fishing shops: Bait: Worms, Shrimps, Meat, Fishing Hook and Fishing Net
@@ -446,7 +446,7 @@ Several reported bugs have been fixed, including:
 + Trash bins that couldn’t be searched
 + And other minor issues
 
-## 🛠️ UPDATE #23 v.0.9.9V (13 April 2025)
+## UPDATE #23 v.0.9.9V (13 April 2025)
 
 + Collecting a supply package now also grants 1000 experience points and 10 skill points.
 + Searching a supply package can now be cancelled with ‘E’.
@@ -459,7 +459,7 @@ Several reported bugs have been fixed, including:
 + Players now receive 5 daily and weekly tasks.
 + More items can now be found during all loot activities.
 
-## 🛠️ UPDATE 22 v.0.9.9U (6 April 2025)
+## UPDATE 22 v.0.9.9U (6 April 2025)
 
 + At Dr. Brain, you can now obtain not only syringes but also the crafting recipe for a syringe. This requires 50 blood samples. The interface has been redesigned.
 + Radio towers are now a different object. Each zone now contains one radio tower, which unlocks all locations within the same zone. Also, the diskette pickup has been replaced by an interactive keypad.
@@ -475,7 +475,7 @@ Several reported bugs have been fixed, including:
 + Gun shops now have blips on the map.
 + Daily and weekly tasks have been added. New daily tasks are generated after the daily restart, and weekly tasks every Sunday after the restart. Active tasks are displayed on the left side of the screen.
 
-## 🛠️ UPDATE #21 v.0.9.9T (30 March 2025)
+## UPDATE #21 v.0.9.9T (30 March 2025)
 
 * The colony menu has been completely redesigned and now includes a list of all members with the following information:
   * Rank
@@ -492,7 +492,7 @@ Several reported bugs have been fixed, including:
 + The team rank “Developer” has been added.
 + Colonies now have levels. Killing zombies grants experience points to the colony. Every fifth level unlocks an additional player slot and an additional vehicle slot.
 
-## 🛠️ UPDATE #20 v.0.9.9S (March 23, 2025)
+## UPDATE #20 v.0.9.9S (March 23, 2025)
 
 + In the interior of the Dillimore's Hope, players can now create a temporary party for free, where up to four additional players can be added. The party remains active until the player leaves the server. To create or join a party, the player must not be a member of a colony. As a party member, you will earn 50% of the experience points collected through zombie kills by your party members when you are near them. Party members will be displayed on the left side of the screen in a list. They will also be marked on the map (if the player has a radio and the radar is unlocked). The party can be managed using F7.
 + In San Andreas, storage rooms can now be found and blown up with dynamite, after which they can be looted.
@@ -502,7 +502,7 @@ Several reported bugs have been fixed, including:
 
 Furthermore, various adjustments, bug fixes, and preparations for future updates have been made.
 
-## 🛠️ UPDATE #19 v.0.9.9R (15 March 2025)
+## UPDATE #19 v.0.9.9R (15 March 2025)
 
 + The HUD and radar (if a radio is equipped) are now hidden when a window with cinematic bars is opened.
 + Weather conditions that negatively affect indoor environments have been removed. Additionally, the weather now changes every hour.
@@ -521,7 +521,7 @@ Furthermore, various adjustments, bug fixes, and preparations for future updates
 + The diving suit can now be equipped and unequipped through the inventory. To dive, oxygen is required, which can be obtained from fishing shops. An oxygen bottle provides 100 units of air. The diving suit’s oxygen tank can hold up to 1000 units, with 100 units allowing for 5 minutes of diving.
 + The treasure hunting activity now rewards players with seashells.
 
-## 🛠️ UPDATE #18 v.0.9.9Q (9 March 2025)
+## UPDATE #18 v.0.9.9Q (9 March 2025)
 
 + A new fisherman's shop has been added. Additionally, the following changes have been made: Each shop now has its own items, and two more treasure maps have been added. One is available at each shop. Furthermore, each shop now offers a part of the diving equipment.
 + When purchasing a piece of diving equipment for the first time, players now receive the crafting recipe for a diving suit.
@@ -535,7 +535,7 @@ Furthermore, various adjustments, bug fixes, and preparations for future updates
 + The number of planted seeds and harvested plants and trees is now saved and has been integrated into the leaderboard.
 + The item combination of a crafting recipe can now also be viewed under F2.
 
-## 🛠️ UPDATE #17 v.0.9.9P (2 March 2025)
+## UPDATE #17 v.0.9.9P (2 March 2025)
 
 + Weapons at weapon dealers now cost weapon parts in addition to money.
 + Various prices and requirements, such as for the Survivor Pass, have been adjusted.
@@ -576,7 +576,7 @@ Furthermore, various adjustments, bug fixes, and preparations for future updates
 
 Various adjustments and bug fixes have also been made.
 
-## 🛠️ UPDATE #15 v.0.9.9N (16 February 2025)
+## UPDATE #15 v.0.9.9N (16 February 2025)
 
 + The issue where the exit warning would not be dismissed after leaving and re-entering Zone 1 without a Survivor Pass has been fixed. Additionally, the exit warning has been visually enhanced.
 + When entering a zone, its name is now displayed.
@@ -605,7 +605,7 @@ Various adjustments and bug fixes have also been made.
 + During character creation, you are now notified if you have entered a name that is already taken.
 And further bug fixes, adjustments, and quality of life changes.
 
-## 🛠️ UPDATE #14 (v.0.9.9M) (9 February 2025)
+## UPDATE #14 (v.0.9.9M) (9 February 2025)
 
 + In police stations (except for the one in Dillimore), players can now find the key to the prison cells while looting, allowing them to open them. Killing infected prisoners grants a baton. The cells can be opened by clicking the keypad on the wall next to them. There is a chance that the mechanism is broken, preventing the cells from opening.
 + Players could sometimes enter and exit zones without meeting the necessary requirements. This issue has been fixed.
@@ -637,7 +637,7 @@ And further bug fixes, adjustments, and quality of life changes.
 + The inventory can now be scrolled.
 + Upon reaching level 10, players now receive the quest "Brains and Hordes."
 
-## 🛠️ Update #13 (v.0.9.9L) (2 February 2024)
+## Update #13 (v.0.9.9L) (2 February 2024)
 
 + There are now three different types of loot items: very common, common, and less common.
 + Zone 4 is now displayed on the map when pressing TAB. Additionally, Zone 4 now also has a generator.
@@ -727,7 +727,7 @@ And further bug fixes, adjustments, and quality of life changes.
 
 And other small things.
 
-## 🛠️ Update #11 (v.0.9.9J) (19 January 2024)
+## Update #11 (v.0.9.9J) (19 January 2024)
 
 + New Items: Water bottles and chips. Items can now be bought to-go at vending machines with a right-click.
 + New Item: Hot Dog. Hot dogs can now be bought to-go at hot dog stands with a right-click.
@@ -749,7 +749,7 @@ And other small things.
 + Shelters can now be purchased and are marked with an "S" on the map. Players can spawn at their shelters.
 + Command /m has been fixed.
 
-## 🛠️ Update #10 (v.0.9.9I) (15 December 2024)
+## Update #10 (v.0.9.9I) (15 December 2024)
 
 + Characters can now be gifted every four hours separately. The number of gifts a character has received is now tracked.
 + You can now complete the second newcomer questline to increase your Survivor Pass level.
@@ -778,7 +778,7 @@ And other small things.
 + Prestige items have been added. These can be bought with money and brain matter and generate money and experience points hourly.
 + A bloodscreen effect has been added.
 
-## 🛠️ Update #9 (v.0.9.9H) (8 December 2024)
+## Update #9 (v.0.9.9H) (8 December 2024)
 
 + Zone 1 has been expanded in terms of mapping.
 + The blip legend on the map now only shows locations for blips you have discovered at least once. You can now toggle blips on and off by clicking on their respective categories.
@@ -796,7 +796,7 @@ And other small things.
 + In the ambulance mission, survivors are now shown only within a 1000-meter radius, ensuring they spawn near your current location.
 + Experience points and money rewards for activities have been rebalanced.
 
-## 🛠️ Update #8 (v.0.9.9G) (1 December 2024)
+## Update #8 (v.0.9.9G) (1 December 2024)
 
 + Before entering a house/building to search, you now have to remove wooden planks from the doors. Each plank removed gives between 2 and 5 experience points. Additionally, removing a plank will give between 1 and 2 wood. Also, the remaining search time for a house/building is now displayed on the side of the screen.
 + The running style has been changed.
@@ -815,7 +815,7 @@ And other small things.
 
 Additionally, gifts can now be collected by looting and killing zombies, and to match the Christmas season, a snow shader has been activated.
 
-## 🛠️ Update #7 (v.0.9.9F) (24 November 2024)
+## Update #7 (v.0.9.9F) (24 November 2024)
 
 + New radio towers to unlock the following locations: weapon shops and hospitals. Additionally, more radio tower locations will now be revealed after visiting the first radio tower and collecting the diskette from it.
 + Hospitals and weapon shops are now searchable. In weapon shops, you can find the new item "Weapon Part," while hospitals contain the new item "Bandage." Bandages can be used through the inventory to heal 5 HP.
@@ -837,7 +837,7 @@ Additionally, gifts can now be collected by looting and killing zombies, and to 
 + A quest for the pizza delivery scooter has been added. Pizzerias can now be searched.
 + A new server payday happens every hour, where players earn an XP bonus based on the number of working generators and zombies killed in the past hour.
 
-## 🛠️ Update #6 (v.0.9.9E) (18 November 2024)
+## Update #6 (v.0.9.9E) (18 November 2024)
 
 + Additional infected survivors have been placed. Zone 1 now contains a total of 43 infected survivors.
 + The number of infected kills is now tracked. Infected will respawn after 10 minutes.
@@ -868,7 +868,7 @@ Additionally, gifts can now be collected by looting and killing zombies, and to 
 + A second set of beginner tasks is now available to upgrade your Survivor Pass to level 1.
 + While talking to characters, you can now press 'P' to give them a gift.
 
-## 🛠️ Update #5 (v.0.9.9D2) (13 November 2024)
+## Update #5 (v.0.9.9D2) (13 November 2024)
 
 + Keys in the shop can no longer be purchased twice.
 + Language can now be changed via F5.
@@ -891,7 +891,7 @@ Additionally, gifts can now be collected by looting and killing zombies, and to 
 + Required level for the radio in the item shop has been lowered to 15.
 + Blip legend expanded.
 
-## 🛠️ Update #4 (v.0.9.9D) (10 November 2024)
+## Update #4 (v.0.9.9D) (10 November 2024)
 
 + The leaderboard now correctly displays the top ten players in each category.
 + The correct number of experience points is now shown.
@@ -935,7 +935,7 @@ Quest System:
 
 (Various minor adjustments, bug fixes, and optimizations in preparation for future updates.)
 
-## 🛠️ UPDATE #3 (v.0.9.9C) (13 October 2024)
+## UPDATE #3 (v.0.9.9C) (13 October 2024)
 
 With this update, several new systems have been implemented, and as a player, there is now much more to explore and accomplish. There may still be some errors.
 
@@ -964,7 +964,7 @@ Vehicle system:
 + Map improvements in Dillimore.
 + New helpmenu entries added.
 
-## 🛠️ Update #2 (v.0.9.9B) (21 September 2024)
+## Update #2 (v.0.9.9B) (21 September 2024)
 
 + Patched several vulnerabilities to enhance overall stability.
 + Players are now automatically placed in AFK mode after 5 minutes of inactivity.
@@ -986,7 +986,7 @@ Looting System
 
 Various minor adjustments, bug fixes, and optimizations in preparation for future updates.
 
-## 🛠️ Update #1 (v.0.9.9A) (8 September 2024)
+## Update #1 (v.0.9.9A) (8 September 2024)
 
 + Inventory and item system (accessible with 'I')
 + More achievements (a total of 40 now)
