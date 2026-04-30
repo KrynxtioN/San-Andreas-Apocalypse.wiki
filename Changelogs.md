@@ -1,3 +1,149 @@
+## v.1.0.6 | UPDATE #39 | HOTFIX | 15 February 2026
+
++ Some players were assigned colonies that do not exist, causing zombie kills not to be counted and rewards not to be given
++ For some players, the “No Thirst” system did not work (Shakes had no effect)
++ Weekly tasks were sometimes not processed correctly
++ Creating colonies did not work properly
++ In the Street-Cleaner activity, collecting trash for the first time did not grant experience points. Additionally, achievements were not awarded, and daily and weekly tasks were not counted
++ ATMs could sometimes not be opened
++ Markers in the Mining activity sometimes did not work
++ Dr. Brain’s shop did not work when the language was set to RU or PT
++ The Pumpkin Mod now loads even when the Halloween event is not active
++ Airdrops now spawn more reliably and consistently
++ Fixed an issue where no airdrop could appear even though spawn locations were still free
++ Improved the looting process to prevent multiple players from looting the same airdrop at the same time
++ Fixed rare cases where airdrops could disappear or behave incorrectly
++ The cancel/abort key now only works while you are actively looting a airdrop crate
++ Overall stability and reliability of airdrops has been improved
++ Players can now safely abort planting dynamite in a Zombie Nest if they die while planting
++ Once the dynamite is placed in a Zombie Nest, it will explode automatically after 5 seconds, even if the player dies
++ Zombies now spawn in waves in a Zombie Nest, instead of all at once, making fights more natural
++ Fixed cases where timers or player actions could interfere with each other when planting dynamite in a Zombie Nest
++ Overall stability and reliability of the Zombie Nest system has been improved
++ Hurt Survivor system now spawns survivors reliably every 5 seconds, even if some survivor IDs are already in use
++ Fixed an issue in the Hurt Survivor system where a survivor could fail to spawn because the creation function returned early
++ Hurt Survivor system now properly retries multiple candidate spawn points until a valid one is found
++ Fixed the Hurt Survivor system timer so that it starts and stops correctly when the player enters, exits, or dies, preventing missing spawns or duplicate timers
++ Fixed an issue in the Hurt Survivor system where other players entering the vehicle could reset the Hurt Survivor progress for the active player
++ The Progress Bar system now safely prevents multiple progress bars from running at the same time
++ The Progress Bar system now properly closes when an action finishes or is interrupted
++ The Progress Bar system now reliably stops when the player dies, preventing stuck UI elements
++ Overall stability and reliability of the Progress Bar system has been improved
++ The Information Bar system animation now runs smoothly, preventing visual glitches
++ The Information Bar system timer now only triggers the fade-out, ensuring smooth transitions
++ The Information Bar system render function is no longer added multiple times, preventing duplicate rendering
++ The Information Bar system panel and text are cleared properly when the player dies, preventing lingering UI elements
++ The Information Bar system code has been cleaned up for readability and better performance
++ Optimized the Infected Survivors System Ped text rendering to work smoothly with hundreds of Peds
++ Only the nearest visible Peds in the Infected Survivors System are shown on screen to improve performance
++ Ped texts in the Infected Survivors System are cached to reduce unnecessary calculations
++ The Infected Survivors System now skips frames automatically to reduce CPU usage while keeping animations smooth
++ The Infected Survivors System works seamlessly even with 500–1000- Peds without affecting FPS
++ The list in the fish shop was not updating correctly
++ If a player disconnected while fishing, the fishing spot was not released
++ Fish-catching achievements were awarded one fish too late
++ The treasure hunter activity awarded the wrong amount of experience points
++ In the oil delivery activity, deliveries could be submitted without a vehicle
++ Oil delivery activity achievements were not granted
++ If the vehicle in the oil delivery activity was destroyed, markers and blips were not removed
++ Money in the sea cleaner activity is no longer awarded with decimal points
++ If the vehicle in the sea cleaner activity was destroyed, the activity was not canceled
++ The calculation for achievements in the sea cleaner activity was incorrect
++ The text for the sea cleaner activity pickup was sometimes not displayed
++ Daily and weekly tasks in the mining activity were not functioning
++ Double bonus money in the mining activity was awarded incorrectly
++ When searching a spot with the metal detector, players were not frozen and could run away
++ The pickup at the kellet door for the metal detector was created twice
++ Trees in the lumberjack activity can now only be cut if the activity is active
++ Street cleaner activity achievements are now awarded more slowly; trash is now counted correctly
++ Timers for lootable vehicles continued running when a player disconnected
++ The rarity tier of lootable vehicles was not correctly considered when rewards were granted
++ Cancelling a trash can search left the player frozen and the animation did not stop
++ Lootable buildings sometimes caused issues due to an incorrectly set ID
++ The evidence room keycard did not always drop when a player died or left the server
++ The evidence room keycard could not be picked up after it had been dropped once
++ Some timers during the casino heist did not function correctly
++ Bigfoot kill achievements were not being awarded
++ The Bigfoot cave was not properly destroyed when leaving
++ The number of Bigfoot heads in the Bigfoot prison was not displayed correctly
++ The Bigfoot prison GUI showed 50 heads required instead of 5
++ EXP in the Bigfoot Club is no longer displayed with decimal points
++ Weekly tasks sometimes did not complete and just kept counting
++ The 15 casino vaults to blow up and 10 oil deliveries weekly tasks were completed after just a single vault/delivery
++ Fixed an issue when querying cameras
++ The gate to the area gate could under certain circumstances not be blown up
++ The bindkey for blowing up the area card gate was not removed when the player died
++ Dynamite at the area card gate could be placed multiple times
++ Vehicles in blowable garages remained indestructible after the explosion
++ The code marker in the camera quest was not deleted on reset and created twice
++ The code marker in the camera quest is no longer destroyed when a player picks up the code, since it's not guaranteed that they also open the door
++ Cameras can now only be clicked when standing directly in front of them
++ The gates in the prison quest did not work correctly after the first reset
++ The markers in the prison quest are now slightly visible
++ When blowing up prison quest gates, dynamite was not removed from the inventory
++ The text for the pickup of the survivor pass subscription sometimes did not appear
++ Vehicles from vehicle quests did not respawn if destroyed with a player inside who died; vehicle quest vehicles now always respawn 15 seconds after being destroyed
++ The blip for vehicle quest turn-in was not removed when exiting the vehicle
++ NPCs from side activities now all spawn immediately instead of at 1-hour intervals
++ Side quests from NPCs can now only be accepted when in immediate proximity to them
++ To claim a reward from a crate, players could previously click anywhere; now it works only via the designated button
++ Infoboxes sometimes had an animation bug
++ Oxygen while diving can no longer exceed the maximum limit or drop below 0
++ Shakes could not be used via the inventory; this has been fixed
++ Items are now saved more efficiently
++ The Dillimore Hope Zone 11 keys had the wrong name in the inventory; corrected
++ Objects in the inventory were incorrectly linked to the outfit section; fixed
++ Several syntax errors in database functions have been resolved
++ The hunger/thirst bars were sometimes displayed incorrectly; fixed
++ Team rank in the scoreboard was displayed in the wrong position; fixed
++ Health in the nametag was displayed incorrectly; fixed
++ Document achievements were granted one document too early
++ The achievement system now supports the language system and is available in Russian and Portuguese
++ Prestige items no longer generated experience points
++ The check for whether a player has a status always returned true
++ Statuses that were earned were not being saved
+
+## v.1.0.5 | UPDATE #38 | 1 February 2026
+
+Added:
++ Survivor Pass subscription added. Players who own the Survivor Pass can now purchase a subscription to enter zones even without the required Survivor Pass level. Costs $1500 once and $750 every payday. The subscription is automatically cancelled if it cannot be paid or once the final Survivor Pass upgrade is unlocked.
++ A diving suit can now be rented at the Yacht Harbor Pier. It only works near the pier and allows certain quests without owning a personal diving suit.
++ Additional collectible bonus points added to Zones 21, 22, 23 and 24.
++ Sewer entrances added in Las Venturas.
++ The Los Santos bank can now be entered. Money can be stored there for free and is automatically used to pay bills such as the Survivor Pass subscription.
++ The Los Santos cemetery is now a safe zone and discoverable location.
++ Graves in the Las Venturas desert can now be looted to obtain bones. Bones are required to perform a ritual at the cemetery to obtain the cemetery basement key. A document at the cemetery provides coordinates to some graves. Looting graves requires a shovel.
++ A garden shop has been added at the cemetery where players can purchase a shovel, fertilizer and a watering can (watering can available from level 75).
++ Gravedigger activity added. Take care of graves and water the flowers to generate experience points over time. If a plant’s water level drops to 0%, it withers.
++ Treasure maps can now be opened. They show an area where a key can be found. The corresponding treasure map must be owned to find the key.
++ A message is now displayed when entering a location: You have entered {location}.
++ Spinosaurus boss fight improved. Players must lure the Spinosaurus into dynamite. Dynamite is no longer infinite and now spawns during the fight every 10 seconds, up to a maximum of 5. Dynamite must be collected and placed using E and the current amount is displayed above the player’s head. The Spinosaurus now stomps players when they get too close, dealing 25 HP damage. The player respawns a short distance away and the fight continues. Sound effects added when the Spinosaurus attacks or takes damage.
++ Sounds added to the Bigfoot boss fight.
++ New item added: Rebirth Kit. If a player dies while owning at least one Rebirth Kit, they are asked whether they want to use it. If accepted, they respawn at the location of death. Otherwise, the normal respawn screen appears.
+
+Fixed:
++ Missing error feedback during registration when invalid input was provided.
++ Information NPC at the Yacht Harbor Pier no longer changes position incorrectly.
++ Weekly zombie challenge was not being evaluated.
++ Blood screen no longer appears while diving.
++ Decorative NPCs can no longer use the Bigfoot skin.
++ Minigun could be collected before defeating Bigfoot.
++ Some generators could not be interacted with.
++ Players can now move while smoking.
++ Various daily and weekly tasks not working correctly.
++ Shell shop daily limit fixed (200 instead of 199).
++ Gym stats were displayed behind the progress bar.
++ Sprint level progress was not saved.
++ Oil delivery quest could not be started.
++ Side quest where an NPC marks an object on the map did not reward the player.
++ Armor and health were not restored correctly on login and always reset to 100% health and 0% armor.
++ The Spinosaurus photo can now be viewed.
+
+Changed:
++ Sprint level is no longer displayed while the F11 map is open.
+
+Additionally, the Valentine’s Day event has been activated and will run until February 23. More information about the event can be found in-game.
+
 ## v.1.0.4 | UPDATE #37 | 15 November 2025
 
 + Fixed an issue where chips in the inventory could not be clicked
@@ -557,7 +703,7 @@ Furthermore, various adjustments, bug fixes, and preparations for future updates
 + More achievements have been added.
 + Fast travel is working again.
 
-## 🛠️ UPDATE #16 v.0.9.9O (23 February 2025)
+## UPDATE #16 v.0.9.9O (23 February 2025)
 
 + Inventory items can now be categorized. Available categories: Food/Drink and Healing.
 + Added more thirst-quenching items: Beer, Lemonade, Coffee, Pumpkin Spice Latte, Love Potion, Apple Juice, and Orange Juice.
@@ -569,10 +715,10 @@ Furthermore, various adjustments, bug fixes, and preparations for future updates
 + Zombies now produce sounds.
 + The player interaction menu can no longer be opened by clicking on yourself.
 
-+ Added three new explorable locations:
-  + Fisher Shop - Tierra Robada
-  + Fisher Shop - Angel Pine
-  + Seed Shop
+Added three new explorable locations:
++ Fisher Shop - Tierra Robada
++ Fisher Shop - Angel Pine
++ Seed Shop
 
 Various adjustments and bug fixes have also been made.
 
@@ -637,7 +783,7 @@ And further bug fixes, adjustments, and quality of life changes.
 + The inventory can now be scrolled.
 + Upon reaching level 10, players now receive the quest "Brains and Hordes."
 
-## Update #13 (v.0.9.9L) (2 February 2024)
+## UPDATE #13 (v.0.9.9L) (2 February 2024)
 
 + There are now three different types of loot items: very common, common, and less common.
 + Zone 4 is now displayed on the map when pressing TAB. Additionally, Zone 4 now also has a generator.
@@ -648,12 +794,12 @@ And further bug fixes, adjustments, and quality of life changes.
 + There are now purchasable garages, whose doors can be opened and closed by the owner using the command /mg.
 + The map has been expanded with several thousand objects.
 
-+ 5 New Main Quests:
-  + The Fabric Factory – Collect 500 fabric scraps to receive the key to the fabric factory.
-  + The Tattoo Studio – Collect 350 units of tattoo ink to receive the key to the tattoo studio.
-  + The Hair Salon – Collect 600 scissors to receive the key to the hair salon.
-  + Dynamite Recipe – Destroy 10 zombie nests to obtain the crafting recipe for dynamite.
-  + Tuning Expert – Kill 500 infected survivors to unlock the locations of the tuning garages.
+5 New Main Quests:
++ The Fabric Factory – Collect 500 fabric scraps to receive the key to the fabric factory.
++ The Tattoo Studio – Collect 350 units of tattoo ink to receive the key to the tattoo studio.
++ The Hair Salon – Collect 600 scissors to receive the key to the hair salon.
++ Dynamite Recipe – Destroy 10 zombie nests to obtain the crafting recipe for dynamite.
++ Tuning Expert – Kill 500 infected survivors to unlock the locations of the tuning garages.
 
 + Vehicles can now be refueled at gas stations, provided there is still fuel in the pump.
 + Obtained crafting recipes can now be viewed under F2.
@@ -663,15 +809,15 @@ And further bug fixes, adjustments, and quality of life changes.
 + A new skill, "Weapon Expert," has been added.
 + The kilometers traveled by a vehicle are now saved and displayed on the speedometer.
 + Changing a vehicle’s color now costs 25 spray cans.
-+ There is now a 1:5 chance that a killed zombie drops a chip. Chips will be needed for quests in the future. 
++ There is now a 1:5 chance that a killed zombie drops a chip. Chips will be needed for quests in the future.
 + New Diving Gear: Diving goggles, diving fins, and oxygen. These items can be purchased at the new fisherman's shop.
 + A fisherman's shop has been added, where players can buy diving goggles, diving fins, and oxygen. Additionally, there is a new quest in the shop that rewards a diving suit.
 + Players can now collect seashells near water, which can be exchanged at the fisherman’s shop and are required for quests.
 
-+ The race arena now displays how many players are in a lobby. Additionally, race rewards have been adjusted:
-  + 1st place: 10 race tokens
-  + 2nd place: 5 race tokens
-  + rd place: 3 race tokens
+The race arena now displays how many players are in a lobby. Additionally, race rewards have been adjusted:
++ 1st place: 10 race tokens
++ 2nd place: 5 race tokens
++ rd place: 3 race tokens
 
 + Players can now purchase Hotring Racer vehicles in front of race arenas.
 + A major performance-impacting bug has been fixed.
@@ -679,21 +825,21 @@ And further bug fixes, adjustments, and quality of life changes.
 + The inventory limit for weapons is now 40.
 + The experience points gained from activities and quests have been adjusted.
 
-+ Fast travel now requires level 25.
-  + At level 25, players can travel between Zone 1 and Zone 2.
-  + More destinations unlock at higher levels.
-  + NPCs are now stationed at all fast-travel helicopters.
-  + When closing the fast-travel window, players no longer get stuck inside the vehicle but instead exit automatically.
+Fast travel now requires level 25.
++ At level 25, players can travel between Zone 1 and Zone 2.
++ More destinations unlock at higher levels.
++ NPCs are now stationed at all fast-travel helicopters.
++ When closing the fast-travel window, players no longer get stuck inside the vehicle but instead exit automatically.
 
-+ New Lucky Wheel Rewards:
-  * Experience points
-  * Money
-  * Brain mass
-  * Free spin
-  * Coupons
-  * Items
-  * SA Coin Box
-  * Vehicle Box
+New Lucky Wheel Rewards:
+* Experience points
+* Money
+* Brain mass
+* Free spin
+* Coupons
+* Items
+* SA Coin Box
+* Vehicle Box
 
 + Lucky wheels are now available in all zones.
 + Collision immunity for 10 seconds after spawning or park out a vehicle. 
@@ -705,13 +851,13 @@ And further bug fixes, adjustments, and quality of life changes.
 + New items: SA Coin Boxes, Vehicle Boxes, Tires, Engine, Item boxes, toolboxes, engines, tires, hammers, screws, saws, and nails.
 + In Zone 2, players can now open safes if they have the required keys, obtaining a randomly selected box as a reward.
 
-+ The bonus code "ANEWHOPE" can now be redeemed via F5. It grants:
-  * 250 Brain Mass
-  * 10 Crowbars
-  * 2 Vehicle Slots
-  * Status: San Andreas Apocalypse
+The bonus code "ANEWHOPE" can now be redeemed via F5. It grants:
+* 250 Brain Mass
+* 10 Crowbars
+* 2 Vehicle Slots
+* Status: San Andreas Apocalypse
 
-## 🛠️ Update #12 (v.0.9.9K) (26 January 2024)
+## UPDATE #12 (v.0.9.9K) (26 January 2024)
 
 + A new radio tower has been added for tattoo studio locations.
 + Two new quests have been added, requiring fireman helmets and bandages. Additionally, two new crafting recipes (fire extinguisher and medkit) are available upon completing the new quests.
@@ -727,7 +873,7 @@ And further bug fixes, adjustments, and quality of life changes.
 
 And other small things.
 
-## Update #11 (v.0.9.9J) (19 January 2024)
+## UPDATE #11 (v.0.9.9J) (19 January 2024)
 
 + New Items: Water bottles and chips. Items can now be bought to-go at vending machines with a right-click.
 + New Item: Hot Dog. Hot dogs can now be bought to-go at hot dog stands with a right-click.
@@ -749,7 +895,7 @@ And other small things.
 + Shelters can now be purchased and are marked with an "S" on the map. Players can spawn at their shelters.
 + Command /m has been fixed.
 
-## Update #10 (v.0.9.9I) (15 December 2024)
+## UPDATE #10 (v.0.9.9I) (15 December 2024)
 
 + Characters can now be gifted every four hours separately. The number of gifts a character has received is now tracked.
 + You can now complete the second newcomer questline to increase your Survivor Pass level.
@@ -778,7 +924,7 @@ And other small things.
 + Prestige items have been added. These can be bought with money and brain matter and generate money and experience points hourly.
 + A bloodscreen effect has been added.
 
-## Update #9 (v.0.9.9H) (8 December 2024)
+## UPDATE #9 (v.0.9.9H) (8 December 2024)
 
 + Zone 1 has been expanded in terms of mapping.
 + The blip legend on the map now only shows locations for blips you have discovered at least once. You can now toggle blips on and off by clicking on their respective categories.
@@ -796,7 +942,7 @@ And other small things.
 + In the ambulance mission, survivors are now shown only within a 1000-meter radius, ensuring they spawn near your current location.
 + Experience points and money rewards for activities have been rebalanced.
 
-## Update #8 (v.0.9.9G) (1 December 2024)
+## UPDATE #8 (v.0.9.9G) (1 December 2024)
 
 + Before entering a house/building to search, you now have to remove wooden planks from the doors. Each plank removed gives between 2 and 5 experience points. Additionally, removing a plank will give between 1 and 2 wood. Also, the remaining search time for a house/building is now displayed on the side of the screen.
 + The running style has been changed.
@@ -815,7 +961,7 @@ And other small things.
 
 Additionally, gifts can now be collected by looting and killing zombies, and to match the Christmas season, a snow shader has been activated.
 
-## Update #7 (v.0.9.9F) (24 November 2024)
+## UPDATE #7 (v.0.9.9F) (24 November 2024)
 
 + New radio towers to unlock the following locations: weapon shops and hospitals. Additionally, more radio tower locations will now be revealed after visiting the first radio tower and collecting the diskette from it.
 + Hospitals and weapon shops are now searchable. In weapon shops, you can find the new item "Weapon Part," while hospitals contain the new item "Bandage." Bandages can be used through the inventory to heal 5 HP.
@@ -837,7 +983,7 @@ Additionally, gifts can now be collected by looting and killing zombies, and to 
 + A quest for the pizza delivery scooter has been added. Pizzerias can now be searched.
 + A new server payday happens every hour, where players earn an XP bonus based on the number of working generators and zombies killed in the past hour.
 
-## Update #6 (v.0.9.9E) (18 November 2024)
+## UPDATE #6 (v.0.9.9E) (18 November 2024)
 
 + Additional infected survivors have been placed. Zone 1 now contains a total of 43 infected survivors.
 + The number of infected kills is now tracked. Infected will respawn after 10 minutes.
@@ -868,7 +1014,7 @@ Additionally, gifts can now be collected by looting and killing zombies, and to 
 + A second set of beginner tasks is now available to upgrade your Survivor Pass to level 1.
 + While talking to characters, you can now press 'P' to give them a gift.
 
-## Update #5 (v.0.9.9D2) (13 November 2024)
+## UPDATE #5 (v.0.9.9D2) (13 November 2024)
 
 + Keys in the shop can no longer be purchased twice.
 + Language can now be changed via F5.
@@ -891,7 +1037,7 @@ Additionally, gifts can now be collected by looting and killing zombies, and to 
 + Required level for the radio in the item shop has been lowered to 15.
 + Blip legend expanded.
 
-## Update #4 (v.0.9.9D) (10 November 2024)
+## UPDATE #4 (v.0.9.9D) (10 November 2024)
 
 + The leaderboard now correctly displays the top ten players in each category.
 + The correct number of experience points is now shown.
@@ -964,7 +1110,7 @@ Vehicle system:
 + Map improvements in Dillimore.
 + New helpmenu entries added.
 
-## Update #2 (v.0.9.9B) (21 September 2024)
+## UPDATE #2 (v.0.9.9B) (21 September 2024)
 
 + Patched several vulnerabilities to enhance overall stability.
 + Players are now automatically placed in AFK mode after 5 minutes of inactivity.
@@ -986,7 +1132,7 @@ Looting System
 
 Various minor adjustments, bug fixes, and optimizations in preparation for future updates.
 
-## Update #1 (v.0.9.9A) (8 September 2024)
+## UPDATE #1 (v.0.9.9A) (8 September 2024)
 
 + Inventory and item system (accessible with 'I')
 + More achievements (a total of 40 now)
