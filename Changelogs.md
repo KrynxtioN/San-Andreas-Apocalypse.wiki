@@ -1,3 +1,104 @@
+## v.1.0.9 | UPDATE #42 | 15 March 2026
+
+- The dynamite the player has during the Spinosaurus boss fight is now displayed under the Spinosaurus health bar instead of above the player's head.
+- When you add or remove a friend, the affected player now receives a notification.
+- The party window has been moved slightly to the right so it no longer overlaps with the daily tasks and is now hidden when the daily tasks are opened.
+- Missing blip names in the blip legend under F11 have been added.
+- Characters that previously had no introduction text now have one. Some NPC system texts that were not translated into Russian have also been translated.
+- Chat is now disabled while the active bonus display is expanded.
+- All zones now have names.
+- The markers in the prison quest are now visible and a hint is shown when walking down the stairs to the cells.
+- Text is now displayed above the daily reward pickups.
+- The number of friends that are online is now considered when granting friend experience points.
+- A shop has been added to the mining activity where you can purchase pickaxes and other items.
+- All characters that previously had the CJ skin now have their own skin. Skins are no longer used multiple times.
+- In some windows, clicking in certain places caused the close button to disappear. This has been fixed.
+- The font used in NPC dialogs has been replaced because some letters and numbers were difficult to recognize.
+- The Elite Team base has been moved and received a new interior.
+- Lootable garages have been fixed.
+- You now receive 75 experience points every minute for each player you recruited when they are online while you are also online.
+- When borrowing a diving suit, the system is now explained. Additionally, you can collect two oxygen bottles daily at the pier and fishing achievements are now granted correctly.
+- A Colony Payday has been added. It takes into account the number of laboratories and whether you have the flag. You receive experience points, money and brain matter in the colony storage.
+- In the vest shop you can now see how much armor you already have during the purchase process. The issue where the wrong amount of armor was sometimes given has been fixed.
+- New item: Supply Package (restores 50% hunger and 50% thirst).
+- Animals could sometimes not be killed. This has been fixed.
+- Killing a zombie with a sniper headshot now grants bonus experience points.
+- Missing texts in the community task system have been integrated into the language system.
+- Mushrooms have been added. They can be found throughout San Andreas, can be collected with one click and respawn after 5 minutes. There are two different types of mushrooms. Mushrooms can be eaten and will be used to craft new items in the future.
+- Meat obtained from killing animals can now be cooked at a campfire to create cooked meat that can be eaten.
+- Training in the gym now grants experience points and training achievements have been added.
+- Water dispensers now restore more thirst.
+- Fixed an issue where clicking a water bottle in the inventory sometimes removed two bottles.
+- The moon quest text now mentions that a quest chain must be completed.
+- New item: Character Slot – allows the creation of a new character.
+- Treasure maps purchased in fishing shops can now be opened from the inventory and show the location where a key is hidden.
+- Locations where objects can be purchased are now marked with an excavator on the map.
+- Players could previously only get injured in Danger Zones, which was not intended. This has been fixed.
+- If you died while in AFK mode, you were no longer frozen after respawning. This has been fixed.
+- The tutorial has been expanded and now shows images to make completing tasks easier. The keypad can now be closed again and the keypad code is displayed while it is open.
+- A new skill has been added for the ocean cleaner activity that allows transporting up to 50,000 kilos of trash at once.
+- Two unreachable crates in lootable skin shops have been removed.
+- Steve Carter displayed the wrong text. This has been fixed.
+- The quest with David Brown could not be completed. This has been fixed.
+- After completing the bone quest in the Spinosaurus Club, the key you receive can now be used to enter the new Spinosaurus enclosure. The Spinosaurus generates experience points while you are online.
+- On Pirate Island you can now enter three buildings with the required keys and collect a daily reward.
+- The Area 51 laboratory has received a new interior.
+- Colony zombies now have a level that can be increased with DNA chips, allowing them to generate more colony experience points.
+- A new quest has been added at Emily Turner (back rooms of Dillimore’s Hope).
+- The Impala Event has been added in Zone 7. Killing a zombie there has a chance to drop an Impala Ticket. These can be exchanged at the event area opposite the House of Achievements for a Chevrolet Impala 67 (vehicle), a vehicle slot and the status "Impala 67".
+- Entering a Bonus/PvP zone now shows a notification. There are now always two active Bonus/PvP zones instead of one.
+- Under F2, achievements, documents and other items that you do not yet have are now displayed but greyed out.
+- The owner of placeable objects is now displayed when you are near them.
+- An information pickup has been added at the safes in Blueberry.
+- The bottom right of the screen now shows how many players are in each lobby (Apocalypse, Shooter Arena).
+- Leaderboard data is now updated only once per hour to improve performance.
+- Disassemblable vehicles found in garages now show the remaining delivery time and drop-off location while sitting in them.
+- The number of graves you have looted is now saved.
+- A Spinosaurus kill achievement series has been added.
+- Trophies have been added for completing the Bigfoot and Spinosaurus achievement series.
+- Spinosaurus caves now close faster (30 instead of 60 minutes) but can now also be opened with two pickaxes.
+- The current tasks and their progress in the Survivor Pass are now displayed at the bottom right of the screen.
+- Shooter Arena:
+  - The Shooter Arena now has a new map.
+  - Vehicles can now take three hits before exploding.
+  - A notification is shown on the right side of the screen when a player's vehicle is destroyed.
+  - Power-ups can now be collected: One additional hit and Nitro for 3.5 seconds
+
+## v.1.0.8 | UPDATE #41 | 1 March 2026
+
++ The number of times you have killed the Spinosaurus is now saved.
++ A message is now displayed if you have already completed the Bigfoot Jail quest.
++ When turning in five Bigfoot heads at the Bigfoot Club, you now receive an additional 25 XP × your level on top of the 6,250 XP.
++ The entire Bigfoot system is now fully logged.
++ If you rented a diving suit and returned it, it was automatically reactivated after death. // [NEEDS TESTING!]
++ After dying, you now respawn with 25% health instead of 10%.
++ The experience bonus gained from Reputation Level is now 2 × your level.
++ XP gained from zombie headshot streaks is now 0.5 × your level.
++ Zombie kills were not counted towards the Daily Task.
++ Killing the Spinosaurus now grants XP even after the first kill (750 + (25 × your level)).
++ Killing Bigfoot now grants XP even after the first kill (300 + (25 × your level)).
++ Above the Minigun pickup in the Bigfoot quest, it now displays how many times you have killed Bigfoot.
++ For each time you have killed Bigfoot, the Minigun now has 5 additional bullets.
++ A new collectible photo can now be found in the Bigfoot quest cabin.
++ A new pickup has been added in Bigfoot Jail where you can collect the Minigun.
++ After killing the Spinosaurus, you can now collect a Spinosaurus bone. When collecting your first Spinosaurus bone, you will receive the coordinates of the new Spinosaurus Club on your radio. There you will find new quests and new ways to earn XP.
++ Bicycles can no longer toggle their "engine" on and off. They now always move.
++ You can no longer shoot with lootable tanks.
++ The compass has been moved slightly downward.
++ XP rewards (for most repeatable activities) now scale with your level.
++ The design of several windows has been reworked.
++ Lab fights can now be started properly. Additionally, text messages now appear during attacks, and the remaining fight time is displayed in the fight UI.
++ During the mining activity, the pickaxe was not visible in hand.
++ The Shark quest was obtainable even if you were not a member of the Bigfoot Club.
++ PvP damage was calculated incorrectly, causing players to die too quickly.
++ Zombies always dealt damage regardless of whether you had a vest or extra armor.
++ A new bonus system now generates a random bonus that lasts 30 minutes. After a 5-minute break, a new bonus is generated.
+
+## v.1.0.7 | UPDATE #40 | 22 February 2026
+
+With this update, additional bugs have been fixed and quality-of-life improvements have been implemented.
+Furthermore, the language “Russian” is now available.
+
 ## v.1.0.6 | UPDATE #39 | HOTFIX | 15 February 2026
 
 + Some players were assigned colonies that do not exist, causing zombie kills not to be counted and rewards not to be given
@@ -785,77 +886,76 @@ And further bug fixes, adjustments, and quality of life changes.
 
 ## UPDATE #13 (v.0.9.9L) (2 February 2024)
 
-+ There are now three different types of loot items: very common, common, and less common.
-+ Zone 4 is now displayed on the map when pressing TAB. Additionally, Zone 4 now also has a generator.
-+ Progress bars for generators are now displayed correctly.
-+ Zombies spawning in the building for the quest "Cameras for Liam" are now visible to all players.
-+ Additional vehicles have been added that can spawn as searchable vehicles.
-+ Fast travel to Zone 4 is now possible.
-+ There are now purchasable garages, whose doors can be opened and closed by the owner using the command /mg.
-+ The map has been expanded with several thousand objects.
+- There are now three different types of loot items: very common, common, and less common.
+- Zone 4 is now displayed on the map when pressing TAB. Additionally, Zone 4 now also has a generator.
+- Progress bars for generators are now displayed correctly.
+- Zombies spawning in the building for the quest "Cameras for Liam" are now visible to all players.
+- Additional vehicles have been added that can spawn as searchable vehicles.
+- Fast travel to Zone 4 is now possible.
+- There are now purchasable garages, whose doors can be opened and closed by the owner using the command /mg.
+- The map has been expanded with several thousand objects.
+- 5 New Main Quests:
+  - The Fabric Factory – Collect 500 fabric scraps to receive the key to the fabric factory.
+  - The Tattoo Studio – Collect 350 units of tattoo ink to receive the key to the tattoo studio.
+  - The Hair Salon – Collect 600 scissors to receive the key to the hair salon.
+  - Dynamite Recipe – Destroy 10 zombie nests to obtain the crafting recipe for dynamite.
+  - Tuning Expert – Kill 500 infected survivors to unlock the locations of the tuning garages.
 
-5 New Main Quests:
-+ The Fabric Factory – Collect 500 fabric scraps to receive the key to the fabric factory.
-+ The Tattoo Studio – Collect 350 units of tattoo ink to receive the key to the tattoo studio.
-+ The Hair Salon – Collect 600 scissors to receive the key to the hair salon.
-+ Dynamite Recipe – Destroy 10 zombie nests to obtain the crafting recipe for dynamite.
-+ Tuning Expert – Kill 500 infected survivors to unlock the locations of the tuning garages.
+- Vehicles can now be refueled at gas stations, provided there is still fuel in the pump.
+- Obtained crafting recipes can now be viewed under F2.
+- Killing infected survivors now drops money instead of items.
+- There are now purchasable objects for colonies that can be used as bases.
+- Toll stations have been added.
+- A new skill, "Weapon Expert," has been added.
+- The kilometers traveled by a vehicle are now saved and displayed on the speedometer.
+- Changing a vehicle’s color now costs 25 spray cans.
+- There is now a 1:5 chance that a killed zombie drops a chip. Chips will be needed for quests in the future.
+- New Diving Gear: Diving goggles, diving fins, and oxygen. These items can be purchased at the new fisherman's shop.
+- A fisherman's shop has been added, where players can buy diving goggles, diving fins, and oxygen. Additionally, there is a new quest in the shop that rewards a diving suit.
+- Players can now collect seashells near water, which can be exchanged at the fisherman’s shop and are required for quests.
 
-+ Vehicles can now be refueled at gas stations, provided there is still fuel in the pump.
-+ Obtained crafting recipes can now be viewed under F2.
-+ Killing infected survivors now drops money instead of items.
-+ There are now purchasable objects for colonies that can be used as bases.
-+ Toll stations have been added.
-+ A new skill, "Weapon Expert," has been added.
-+ The kilometers traveled by a vehicle are now saved and displayed on the speedometer.
-+ Changing a vehicle’s color now costs 25 spray cans.
-+ There is now a 1:5 chance that a killed zombie drops a chip. Chips will be needed for quests in the future.
-+ New Diving Gear: Diving goggles, diving fins, and oxygen. These items can be purchased at the new fisherman's shop.
-+ A fisherman's shop has been added, where players can buy diving goggles, diving fins, and oxygen. Additionally, there is a new quest in the shop that rewards a diving suit.
-+ Players can now collect seashells near water, which can be exchanged at the fisherman’s shop and are required for quests.
+- The race arena now displays how many players are in a lobby. Additionally, race rewards have been adjusted:
+  - 1st place: 10 race tokens
+  - 2nd place: 5 race tokens
+  - 3rd place: 3 race tokens
 
-The race arena now displays how many players are in a lobby. Additionally, race rewards have been adjusted:
-+ 1st place: 10 race tokens
-+ 2nd place: 5 race tokens
-+ rd place: 3 race tokens
+- Players can now purchase Hotring Racer vehicles in front of race arenas.
+- A major performance-impacting bug has been fixed.
+- The chance of zombies spawning in houses has been set to 1:2. Additionally, a bug causing zombies to be invisible in some interiors has been fixed.
+- The inventory limit for weapons is now 40.
+- The experience points gained from activities and quests have been adjusted.
 
-+ Players can now purchase Hotring Racer vehicles in front of race arenas.
-+ A major performance-impacting bug has been fixed.
-+ The chance of zombies spawning in houses has been set to 1:2. Additionally, a bug causing zombies to be invisible in some interiors has been fixed.
-+ The inventory limit for weapons is now 40.
-+ The experience points gained from activities and quests have been adjusted.
+- Fast travel now requires level 25:
+  - At level 25, players can travel between Zone 1 and Zone 2.
+  - More destinations unlock at higher levels.
+  - NPCs are now stationed at all fast-travel helicopters.
+  - When closing the fast-travel window, players no longer get stuck inside the vehicle but instead exit automatically.
 
-Fast travel now requires level 25.
-+ At level 25, players can travel between Zone 1 and Zone 2.
-+ More destinations unlock at higher levels.
-+ NPCs are now stationed at all fast-travel helicopters.
-+ When closing the fast-travel window, players no longer get stuck inside the vehicle but instead exit automatically.
+- New Lucky Wheel Rewards:
+  - Experience points
+  - Money
+  - Brain mass
+  - Free spin
+  - Coupons
+  - Items
+  - SA Coin Box
+  - Vehicle Box
 
-New Lucky Wheel Rewards:
-* Experience points
-* Money
-* Brain mass
-* Free spin
-* Coupons
-* Items
-* SA Coin Box
-* Vehicle Box
+- Lucky wheels are now available in all zones.
+- Collision immunity for 10 seconds after spawning or parking out a vehicle.
+- 25 new purchasable shelters.
+- Bonus codes can now be redeemed under F5.
+- The blip legend now allows players to toggle blips for lootable houses and buildings on or off.
+- Three additional vehicle shops and three additional weapon shops have been added.
+- Prices for vehicles and weapons have been adjusted.
+- New items: SA Coin Boxes, Vehicle Boxes, Tires, Engines, Item boxes, toolboxes, hammers, screws, saws, and nails.
+- In Zone 2, players can now open safes if they have the required keys, obtaining a randomly selected box as a reward.
 
-+ Lucky wheels are now available in all zones.
-+ Collision immunity for 10 seconds after spawning or park out a vehicle. 
-+ 25 new purchasable shelters.
-+ Bonus codes can now be redeemed under F5.
-+ The blip legend now allows players to toggle blips for lootable houses and buildings on or off.
-+ Three additional vehicle shops and three additional weapon shops have been added.
-+ Prices for vehicles and weapons have been adjusted.
-+ New items: SA Coin Boxes, Vehicle Boxes, Tires, Engine, Item boxes, toolboxes, engines, tires, hammers, screws, saws, and nails.
-+ In Zone 2, players can now open safes if they have the required keys, obtaining a randomly selected box as a reward.
-
-The bonus code "ANEWHOPE" can now be redeemed via F5. It grants:
-* 250 Brain Mass
-* 10 Crowbars
-* 2 Vehicle Slots
-* Status: San Andreas Apocalypse
+- The bonus code "ANEWHOPE" can now be redeemed via F5. It grants:
+  - 250 Brain Mass
+  - 10 Crowbars
+  - 2 Vehicle Slots
+  - Status: San Andreas Apocalypse
 
 ## UPDATE #12 (v.0.9.9K) (26 January 2024)
 
