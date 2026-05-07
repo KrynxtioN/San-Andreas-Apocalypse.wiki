@@ -32,6 +32,7 @@ To defeat the Spinosaurus:
 - 💥 Detonate carefully to avoid blowing yourself up
 - 📸 Killing him grants you a photo, a spinosaurus bone and Experience Points
 
+If you kill the Spinosaurus for the first time, you will receive the coordinates to the Spinosaurus Club, where you can find activities similar to those in the Bigfoot Club.
 
 ## 🦈 Shark
 
