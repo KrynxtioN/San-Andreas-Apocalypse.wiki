@@ -123,8 +123,6 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 - ⏳ 15-minute cooldown (per player).
 - 🚘 Vehicle indicator: white = lootable, red = cooldown.
 
-👉 [Watch on YouTube](https://youtu.be/OlWt0GRx5uA)
-
 ---
 
 ### 🏚️ Lootable Houses
@@ -135,8 +133,6 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 - ⚠️ Chance of zombies appearing.
 - 🧰 Search interiors for items.
 
-👉 [Watch on YouTube](https://youtu.be/ctO8boTF-ZU)
-
 ---
 
 ### 🗑️ Searchable Trash Bins
@@ -146,8 +142,6 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 - ⏳ 5-minute cooldown (per bin).
 - 🎁 Can contain useful items.
 - 🟢 Marker system like vehicles.
-
-👉 [Watch on YouTube](https://youtu.be/6iESZ788JAM)
 
 ---
 
@@ -160,17 +154,13 @@ Throughout San Andreas, you can find abandoned Rhinos. These tanks can be destro
 - 🎁 Loot all objects = bonus.
 - ⚠️ Chance of zombies spawning.
 
-👉 [Watch on YouTube](https://youtu.be/uxf7okANVE8)
-
 #### 🔐 Special Building Features
 
 - **Police Department: Evidence Room**  
   - Kill zombie with keycard OR use dynamite.  
-  👉 [Watch on YouTube](https://youtu.be/XLf2RCRExxE)
 
 - **Police Department: Prison Cells**  
   - Find keycard or use dynamite.  
-  👉 [Watch on YouTube](https://youtu.be/N52pz9TRlww)
 
 - **Police Department & Fire Station**  
   - Contains documents.
