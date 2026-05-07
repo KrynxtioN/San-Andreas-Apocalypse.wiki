@@ -14,7 +14,7 @@
 
 ## 🗑️ Trash Compactor
 - ♻️ Colony members can throw items into the Trash Compactor.
-- 🔨 Once full, it can be compacted → rewards for the player & the colony + a Trash Block 🧱.
+- 🔨 Once full, it can be compacted → rewards for the colony.
 
 ---
 
