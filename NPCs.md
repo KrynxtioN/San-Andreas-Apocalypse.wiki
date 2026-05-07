@@ -119,4 +119,4 @@ You can interact with them in various ways.
 |106|???|Spinosaurus Club (Trade bones)|
 |107|???|Impala Event Shop|
 |108|???|Impala Event Daily Ticket Reward|
-|109|???|Impala Event Exchange Tickets for EXP, Money, Brainmass and Items|
+|109|???|Impala Event Tickets Exchange for EXP, Money, Brainmass and Items|
