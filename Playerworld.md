@@ -42,6 +42,9 @@ Some are obtained from characters during the storyline 🎭 and appear on your r
 | 19  | Vehicle Missions                     |
 | 20  | Radio Towers                     |
 | 21  | Quest NPCs                     |
+|22|Graves|
+|23|Spinosaurus Club|
+|24|Cash Transporter (Colony Activity)|
 
 ---
 
