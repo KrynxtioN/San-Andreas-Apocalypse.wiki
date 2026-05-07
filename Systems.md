@@ -74,6 +74,8 @@ Available Skills:
 - Mechanic
 - Weapon Expert
 - Vehicle Expert
+- Vehicle Missions
+- Ocean Cleaner
 
 ---
 
@@ -114,6 +116,7 @@ Placeable objects can be bought or crafted, and placed in the world:
   - Orange Trees  
   - Hemp  
   - Cacti
+  - Pumpkins
 
 ---
 
@@ -168,3 +171,4 @@ Placeable objects can be bought or crafted, and placed in the world:
 - If double experience is active, the bonus can be increased to x4 using an experience coupon.
 - A script restart takes place every morning.
 - Natural events (e.g. earthquakes) can occur and influence gameplay.
+- There is always an active bonus that grants double experience points for a specific activity. The activity changes regularly.
