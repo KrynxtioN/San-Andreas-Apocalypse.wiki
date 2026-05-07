@@ -104,3 +104,4 @@ The world includes a variety of shops:
 - Weapon Stores
 - Seed Shops
 - Clothes Shops
+- Hair, Accessories and Tattoos
