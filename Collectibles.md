@@ -58,11 +58,11 @@ Find and collect items scattered across the world:
 - 🗿 Tiki Statues  
 - 📦 Hidden Packages  
 
-These can be used in the Bonus Shop.  
+These grant bonus points that can be spent in the bonus points shop. 
 
 There are also additional collectibles related to quests, such as:
 
 - 🪚 Rusty Chainsaws  
 - 👮 Police Badges  
 - 🦯 Batons  
-- 🦈 Sharks
+- 🦈 Shark Fins
