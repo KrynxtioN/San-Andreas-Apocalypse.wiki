@@ -115,3 +115,8 @@ You can interact with them in various ways.
 |102|Evan Harper|/|
 |103|Mrs. Skeleton|Halloween Event|
 |104|Skeleton Jr.|Halloween Event|
+|105|???|Spinosaurus Club (Clubhouse Key)|
+|106|???|Spinosaurus Club (Trade bones)|
+|107|???|Impala Event Shop|
+|108|???|Impala Event Daily Ticket Reward|
+|109|???|Impala Event Exchange Tickets for EXP, Money, Brainmass and Items|
