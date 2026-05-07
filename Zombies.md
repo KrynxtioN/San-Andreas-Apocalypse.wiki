@@ -33,9 +33,7 @@ Additional bonuses:
 
 - Special Mini Boss Zombies can appear in the world  
 - These enemies drop collectible cards when defeated  
-- Cards can be used to purchase and upgrade captured zombies  
-
-📍 The location of this activity will be unlocked as you progress through the game  
+- Cards can be collected. Complete sets can be exchanged for rewards
 
 ## ⚠️ Survival Tips
 
