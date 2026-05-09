@@ -4,8 +4,8 @@
 🔄 = tradeable
 🤝 = this item can be offered by a character in trade
 
-| ID      | Item      | - |
-|--------------|--------------|------------|
+| ID      | Item      | - | Information |
+|--------------|--------------|------------|------------|
 |1| Brain Mass |📦🔄🤝|
 |2| Cigarette |📦🔄🤝|
 |3| Lighter |📦🔄🤝|
@@ -156,24 +156,24 @@
 |148|Needle|📦🔄🤝|
 |149|Syringe Sleeve|📦🔄🤝|
 |150|Area 51 - Personal Card| |
-|151|Electronic Scrap|📦🔄🤝|
-|152|Glass Lens|📦🔄🤝|
-|153|Battery|📦🔄🤝|
-|154|Plastic Casing|📦🔄🤝|
-|155|Cable|📦🔄🤝|
-|156|Wooden Handle|📦🔄🤝|
-|157|Metal Scrap|📦🔄🤝|
-|158|Duct Tape|📦🔄🤝|
-|159|Whetstone|📦🔄🤝|
-|160|Metal Parts|📦🔄🤝|
-|161|Lock Mechanism|📦🔄🤝|
-|162|Grip Material|📦🔄🤝|
-|163|Camera|📦🔄🤝|
-|164|Axe|📦🔄🤝|
-|165|Pressure Container|📦🔄🤝|
-|166|Chemical Powder|📦🔄🤝|
-|167|Valve|📦🔄🤝|
-|168|Hose|📦🔄🤝|
+|151|Electronic Scrap|📦🔄🤝|This item has no use, but it can be sold.|
+|152|Glass Lens|📦🔄🤝|This item has no use, but it can be sold.|
+|153|Battery|📦🔄🤝|This item has no use, but it can be sold.|
+|154|Plastic Casing|📦🔄🤝|This item has no use, but it can be sold.|
+|155|Cable|📦🔄🤝|This item has no use, but it can be sold.|
+|156|Wooden Handle|📦🔄🤝|This item has no use, but it can be sold.|
+|157|Metal Scrap|📦🔄🤝|This item has no use, but it can be sold.|
+|158|Duct Tape|📦🔄🤝|This item has no use, but it can be sold.|
+|159|Whetstone|📦🔄🤝|This item has no use, but it can be sold.|
+|160|Metal Parts|📦🔄🤝|This item has no use, but it can be sold.|
+|161|Lock Mechanism|📦🔄🤝|This item has no use, but it can be sold.|
+|162|Grip Material|📦🔄🤝|This item has no use, but it can be sold.|
+|163|Camera|📦🔄🤝|This item has no use, but it can be sold.|
+|164|Axe|📦🔄🤝|This item has no use, but it can be sold.|
+|165|Pressure Container|📦🔄🤝|This item has no use, but it can be sold.|
+|166|Chemical Powder|📦🔄🤝|This item has no use, but it can be sold.|
+|167|Valve|📦🔄🤝|This item has no use, but it can be sold.|
+|168|Hose|📦🔄🤝|This item has no use, but it can be sold.|
 |169|Fire Extinguisher|🔄🤝|
 |170|Fertilizer|🔄|
 |171|Super Fertilizer|🔄|
@@ -199,7 +199,7 @@
 |191|Watering Can| |
 |192|Rebirth Kit|🔄🤝|
 |193|Spinosaurus Bone|🔄|
-|194|Potion: Speed Bost|🔄🤝|
+|194|Potion: Speed Boost|🔄🤝|
 |195|Potion: Zombie Protection|🔄🤝|
 |196|Potion: Healing Boost|🔄🤝|
 |197|Potion: Zombie Stun|🔄🤝|
