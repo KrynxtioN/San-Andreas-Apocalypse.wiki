@@ -6,9 +6,9 @@
 
 | ID      | Item      | - | Information |
 |--------------|--------------|------------|------------|
-|1| Brain Mass |📦🔄🤝|
+|1| Brain Mass |📦🔄🤝|You get it by killing a zombie and as a reward for various activities.|
 |2| Cigarette |📦🔄🤝|
-|3| Lighter |📦🔄🤝|
+|3| Lighter |📦🔄🤝|It is needed to smoke a cigarette, cigar, or joint.|
 |4| Megaphone |📦🔄🤝|
 |5| Radio | |
 |6| Gasoline |📦🔄🤝|
