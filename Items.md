@@ -1,7 +1,7 @@
 ## 🎒 Items
 
 📦 = findable by looting activities   
-🔄 = tradeable
+🔄 = tradeable   
 🤝 = this item can be offered by a character in trade
 
 | ID      | Item      | - | Information |
