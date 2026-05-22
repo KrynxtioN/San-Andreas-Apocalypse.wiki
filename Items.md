@@ -1,5 +1,6 @@
 ## 🎒 Items
 
+🛠️ = this item is required for crafting
 📦 = findable by looting activities   
 🔄 = tradeable   
 🤝 = this item can be offered by a character in trade
@@ -8,7 +9,7 @@
 |--------------|--------------|------------|------------|
 |1| Brain Mass |📦🔄🤝|You get it by killing a zombie and as a reward for various activities.|
 |2| Cigarette |📦🔄🤝|
-|3| Lighter |📦🔄🤝|It is needed to smoke a cigarette, cigar, or joint.|
+|3| Lighter |🛠️📦🔄🤝|It is needed to smoke a cigarette, cigar, or joint.|
 |4| Megaphone |📦🔄🤝|
 |5| Radio | |
 |6| Gasoline |📦🔄🤝|
@@ -24,7 +25,7 @@
 |16| Coupon - Double Money (10 Minutes)|🔄|
 |17| Coupon - Zombie Immune (30 Minutes)|🔄|
 |18| Halloween Candy|🔄|
-|19| Cigar|🔄🤝|
+|19| Cigar|🛠️🔄🤝|
 |20| Joint|🔄🤝|
 |21|Car Parts|📦🔄🤝|
 |22|Weapon Parts|📦🔄🤝|
@@ -33,18 +34,18 @@
 |25|Camera (Quest Item)|🔄|
 |26|Dynamite|📦🔄🤝|
 |27|Wrench|📦🔄🤝|
-|28|Bandage|📦🔄🤝|
+|28|Bandage|🛠️📦🔄🤝|
 |29|Pizza|📦🔄🤝|
 |30|Virus sample|🔄🤝|
 |31|Syringe|📦🔄🤝|
-|32|Fabric|📦🔄🤝|
+|32|Fabric|🛠️📦🔄🤝|
 |33|Candy|📦🔄🤝|
-|34|Wood|📦🔄🤝|
+|34|Wood|🛠️📦🔄🤝|
 |35|Campfire|🔄|
 |36|Gingerbread Man|🔄|
 |37|/| |
 |38|Christmas Present|🔄|
-|39|Bottle|📦🔄🤝|
+|39|Bottle|🛠️📦🔄🤝|
 |40|Molotov|📦🔄🤝|
 |41|Water Bottle|🔄|
 |42|Hot Dog|🔄|
@@ -62,16 +63,16 @@
 |54|Police Cap|📦🔄🤝|
 |55|Firefighter Helmet|📦🔄🤝|
 |56|Spray Can|📦🔄🤝|
-|57|Gunpowder|📦🔄🤝|
-|58|Handcuffs|📦🔄|
+|57|Gunpowder|🛠️📦🔄🤝|
+|58|Handcuffs|🛠️📦🔄|
 |59|Ice Cream|🔄🤝|
 |60|Apple|🔄🤝|
 |61|Orange|🔄🤝|
 |62|Race Token|🔄🤝|
 |63|Chip|📦🔄🤝|
-|64|Diving Goggles| |
-|65|Swim Fins| |
-|66|Oxygen Bottle| |
+|64|Diving Goggles|🛠️|
+|65|Swim Fins|🛠️|
+|66|Oxygen Bottle|🛠️|
 |67|Seashell|📦🔄🤝|
 |68|SA Coin Crate|🔄🤝|
 |69|Vehicle Crate (Pizzaboy)|🔄🤝|
@@ -86,7 +87,7 @@
 |78|Nail|📦🔄🤝|
 |79|Hammer|📦🔄🤝|
 |80|Saw|📦🔄🤝|
-|81|Screws|📦🔄🤝|
+|81|Screws|🛠️📦🔄🤝|
 |82|Apple Tree Seed|📦🔄🤝|
 |83|Orange Tree Seed|📦🔄🤝|
 |84|Hemp Seed|📦🔄🤝|
@@ -97,7 +98,7 @@
 |89|Diamond 3|🔄🤝|
 |90|Diamond 4|🔄🤝|
 |91|Diamond 5|🔄🤝|
-|92|Hemp|📦🔄🤝|
+|92|Hemp|🛠️📦🔄🤝|
 |93|Treasure Map 1/3| |
 |94|Seed Mix|📦🔄🤝|
 |95|Beer|🔄🤝|
@@ -134,8 +135,8 @@
 |126|Brainmass Hot Dog|🔄|
 |127|Water Dispenser|🔄|
 |128|Bigfoot's Head|🔄|
-|129|Iron Bar|🔄🤝|
-|130|Gold Bar|🔄🤝|
+|129|Iron Bar|🛠️🔄🤝|
+|130|Gold Bar|🛠️🔄🤝|
 |131|Storage Crate|🔄|
 |132|Rusty Chainsaw| |
 |133|Glowjaw|🔄🤝|
@@ -153,27 +154,27 @@
 |145|Metal Detector| |
 |146|Iron Armor|🔄🤝|
 |147|Gold Armor|🔄🤝|
-|148|Needle|📦🔄🤝|
-|149|Syringe Sleeve|📦🔄🤝|
+|148|Needle|🛠️📦🔄🤝|
+|149|Syringe Sleeve|🛠️📦🔄🤝|
 |150|Area 51 - Personal Card| |
-|151|Electronic Scrap|📦🔄🤝|This item has no use, but it can be sold.|
-|152|Glass Lens|📦🔄🤝|This item has no use, but it can be sold.|
-|153|Battery|📦🔄🤝|This item has no use, but it can be sold.|
-|154|Plastic Casing|📦🔄🤝|This item has no use, but it can be sold.|
-|155|Cable|📦🔄🤝|This item has no use, but it can be sold.|
-|156|Wooden Handle|📦🔄🤝|This item has no use, but it can be sold.|
-|157|Metal Scrap|📦🔄🤝|This item has no use, but it can be sold.|
-|158|Duct Tape|📦🔄🤝|This item has no use, but it can be sold.|
-|159|Whetstone|📦🔄🤝|This item has no use, but it can be sold.|
-|160|Metal Parts|📦🔄🤝|This item has no use, but it can be sold.|
-|161|Lock Mechanism|📦🔄🤝|This item has no use, but it can be sold.|
-|162|Grip Material|📦🔄🤝|This item has no use, but it can be sold.|
-|163|Camera|📦🔄🤝|This item has no use, but it can be sold.|
-|164|Axe|📦🔄🤝|This item has no use, but it can be sold.|
-|165|Pressure Container|📦🔄🤝|This item has no use, but it can be sold.|
-|166|Chemical Powder|📦🔄🤝|This item has no use, but it can be sold.|
-|167|Valve|📦🔄🤝|This item has no use, but it can be sold.|
-|168|Hose|📦🔄🤝|This item has no use, but it can be sold.|
+|151|Electronic Scrap|🛠️📦🔄🤝||
+|152|Glass Lens|🛠️📦🔄🤝||
+|153|Battery|🛠️📦🔄🤝||
+|154|Plastic Casing|🛠️📦🔄🤝||
+|155|Cable|🛠️📦🔄🤝||
+|156|Wooden Handle|🛠️📦🔄🤝||
+|157|Metal Scrap|🛠️📦🔄🤝||
+|158|Duct Tape|🛠️📦🔄🤝||
+|159|Whetstone|🛠️📦🔄🤝||
+|160|Metal Parts|🛠️📦🔄🤝||
+|161|Lock Mechanism|🛠️📦🔄🤝||
+|162|Grip Material|🛠️📦🔄🤝||
+|163|Camera|🛠️📦🔄🤝||
+|164|Axe|🛠️📦🔄🤝||
+|165|Pressure Container|🛠️📦🔄🤝||
+|166|Chemical Powder|🛠️📦🔄🤝||
+|167|Valve|🛠️📦🔄🤝||
+|168|Hose|🛠️📦🔄🤝||
 |169|Fire Extinguisher|🔄🤝|
 |170|Fertilizer|🔄|
 |171|Super Fertilizer|🔄|
