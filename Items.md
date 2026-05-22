@@ -213,6 +213,11 @@
 |204|Easter Egg|🔄|
 |205|Zombie trading card pack|🔄|
 |206|Notepad| |
+|207]Ammunition Manufacturing Inventory Expansion| |
+|208|Pirate Island Postcard| |
+|209|Bundle of Fish| |
+|210|Mushroom Seed| |
+|211-240|Trading Card 1-30| |
 
 ---
 
