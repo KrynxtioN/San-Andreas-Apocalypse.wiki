@@ -1,6 +1,6 @@
 ## 🎒 Items
 
-🛠️ = this item is required for crafting
+🛠️ = this item is required for crafting   
 📦 = findable by looting activities   
 🔄 = tradeable   
 🤝 = this item can be offered by a character in trade
