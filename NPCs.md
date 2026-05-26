@@ -33,13 +33,13 @@ You can interact with them in various ways.
 |20|Crecky|Quest|
 |21|Liam Parker|Quest|
 |22|Crazy Joe|Quest|
-|23|/|/|
+|23|Olivia Mckenzie|Shake Shop|
 |24|Ricky Jey|Survivor Pass|
 |25|Michael Carter|Create your own colony|
 |26|Jason Brooks|Quest|
-|27|David Scott|/|
-|28|Emily Turner|/|
-|29|Samuel Foster|/|
+|27|David Scott|Quest|
+|28|Emily Turner|Quest|
+|29|Samuel Foster|Dynamite Dealer|
 |30|Roger Moore|Quest|
 |31|Clive Johnson|Hot Dog Shop|
 |32|Dean Mitchell|Vehicle Shop|
