@@ -107,12 +107,12 @@ You can interact with them in various ways.
 |94|Sebastian Cole|Warehouse Transport|
 |95|Aaron Knight|Quest|
 |96|Gideon Price|Oil Delivery Task|
-|97|Julian Dawson|/|
+|97|Julian Dawson|Graveyard Shop|
 |98|Harvey Wells|Shake Shop|
 |99|Liam Summers|Fisher Shop|
 |100|Nathaniel Frost|Sell Fish|
 |101|Evan Bennett|Quest|
-|102|Evan Harper|/|
+|102|Evan Harper|Furniture Shop|
 |103|Mrs. Skeleton|Halloween Event|
 |104|Skeleton Jr.|Halloween Event|
 |105|???|Spinosaurus Club (Clubhouse Key)|
