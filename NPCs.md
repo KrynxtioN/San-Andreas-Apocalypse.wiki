@@ -50,7 +50,7 @@ You can interact with them in various ways.
 |37|Oliver Smith|Skill Base|
 |38|Benjamin Taylor|Vehicle Shop|
 |39|Lucas Carter|Potion Shop|
-|40|Samuel Adams|/|
+|40|Samuel Adams|Trading Cards Album|
 |41|Nathan Clark|Special Engine Shop|
 |42|William King|Skill Base|
 |43|Alexander Scott|Vehicle Shop|
