@@ -49,7 +49,7 @@ You can interact with them in various ways.
 |36|Ethan Johnson|Weaponshop|
 |37|Oliver Smith|Skill Base|
 |38|Benjamin Taylor|Vehicle Shop|
-|39|Lucas Carter|/|
+|39|Lucas Carter|Potion Shop|
 |40|Samuel Adams|/|
 |41|Nathan Clark|Special Engine Shop|
 |42|William King|Skill Base|
@@ -70,9 +70,9 @@ You can interact with them in various ways.
 |57|David Brown|Quest|
 |58|John Miller|Skill Base|
 |59|Michael Clark|Vehicle Shop|
-|60|Robert White|/|
-|61|William Scott|/|
-|62|James Wilson|/|
+|60|Robert White|Fast Travel|
+|61|William Scott|Fast Travel|
+|62|James Wilson|Fast Travel|
 |63|Benjamin Adams|Wheel of Fortune|
 |64|Daniel Lee|Wheel of Fortune|
 |65|Thomas Hall|Wheel of Fortune|
