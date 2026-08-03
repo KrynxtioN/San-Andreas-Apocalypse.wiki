@@ -37,11 +37,3 @@ If you kill the Spinosaurus for the first time, you will receive the coordinates
 ## 🦈 Shark
 
 W.I.P
-
-## 🐊 Alligator
-
-W.I.P
-
-## 👻 Ghost
-
-W.I.P
