@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="https://i.imgur.com/spoIqj5.png" alt="Logo" width="400">
+  <img src="https://i.imgur.com/spoIqj5.png" alt="Logo" width="400">   
 </p>
 
-mtasa://179.61.132.118:22003
+Gameserver: mtasa://179.61.132.118:22003   
+_**(Information about new systems since update 1.1.0 is not included in this wiki)**_
 
 ### 🌍 Welcome to San Andreas Apocalypse
 
