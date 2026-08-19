@@ -1,6 +1,6 @@
 ## v.1.1.0 | UPDATE #43 | 7 August 2026
 
-### General Changes
+**General Changes**
 
 - An image is now displayed even when no Server Bonus is active.
 - The design of various windows has been revised.
@@ -20,7 +20,7 @@
 - Fixed an issue where players received a race failure message after dying even when they were not participating in a race.
 - Fixed an issue where triggering multiple Info Boxes at the same time could temporarily prevent the Info Box system from working.
 
-### Crafting & World
+**Crafting & World**
 
 - Unlocked crafting recipes are now displayed in the Crafting Menu.
 - Clicking an unlocked recipe automatically places the required items into the correct slots.
@@ -36,7 +36,7 @@
 - Mini Races can no longer be started without a vehicle.
 - Fixed an issue where zombies would sometimes fail to chase players.
 
-### Zombie Gameplay
+**Zombie Gameplay**
 
 - Certain zones now contain locations where players can earn rewards by defeating waves of zombies within a specific time limit.
 - Added a Zombie Kill Streak system.
@@ -47,7 +47,7 @@
 - Zombies now have a chance to carry melee weapons.
 - Added a Server Bonus for killing zombies.
 
-### Mini Bosses
+**Mini Bosses**
 
 - Mini Bosses have been added.
 - Mini Bosses have a lower spawn chance than regular zombies.
@@ -55,7 +55,7 @@
 - Mini Bosses cannot be instantly killed with a headshot.
 - Defeating a Mini Boss rewards a Zombie Trading Card Pack.
 
-### Events & Additional Improvements
+**Events & Additional Improvements**
 
 - Impala Event Shop items have been translated into English, Russian and Portuguese.
 - Halloween Event hearses now respawn after 3 minutes once all players have left the vehicle.
@@ -66,7 +66,7 @@
 - An Update icon has been added next to the Discord and YouTube icons in the bottom-left corner of the screen.
 - Clicking the Update icon opens an overview of all previous changelogs.
 
-### Notebook
+**Notebook**
 
 - A Notebook can now be purchased from the Bonus Points Shop.
 - The Notebook can be opened through the Inventory or by pressing `N`.
@@ -75,7 +75,7 @@
 - Players initially have one Notebook page and one saved-position slot.
 - Additional pages and position slots can be purchased with money.
 
-### Character Trading
+**Character Trading**
 
 - Players can now trade with characters.
 - Trades use different rarity tiers.
@@ -86,7 +86,7 @@
 - Each character can only be traded with once per day.
 - Trades are randomly selected again after the daily restart.
 
-### Bases, Fast Travel & Ammunition Crafting
+**Bases, Fast Travel & Ammunition Crafting**
 
 - Generators have been added to all Safe Zones that previously did not have one.
 - Fast Travel to Colony Warehouses has been added.
@@ -98,7 +98,7 @@
 - Added a new quest for Ethan Scott.
 - Added a new quest for Edward Lee.
 
-### Scrap Dealers & Skills
+**Scrap Dealers & Skills**
 
 - Scrap Dealers have been added.
 - Scrap Dealers can be found in bases and at various locations throughout San Andreas.
@@ -107,20 +107,20 @@
 - The Scavenger Skill increases the number of items received from loot activities.
 - The Impala photo is now displayed under `F2`.
 
-### Daily Login Streak
+**Daily Login Streak**
 
 - The Daily Login Bonus now includes a Weekly Streak system.
 - Collecting every daily reward for an entire week increases the streak by 1.
 - Missing one daily reward resets the streak.
 - Every time the seventh daily reward of the week is collected, the player receives an additional **10,000 EXP × Weekly Streak**.
 
-### Character Dialogue System
+**Character Dialogue System**
 
 - A new form of character interaction has been added.
 - This system allows conversations with multiple response options.
 - The system is currently used by the Pirate Guardian on Pirate Island.
 
-### Special Airdrop
+**Special Airdrop**
 
 - A Special Airdrop has been added.
 - A Special Airdrop spawns every hour.
@@ -129,7 +129,7 @@
 - Every player who killed at least one zombie can loot the Airdrop.
 - The amount of loot received depends on how many zombies the player killed.
 
-### Sewers, Farming & Seeds
+**Sewers, Farming & Seeds**
 
 - Additional lootable crates have been added to the Sewers.
 - Spray Cans can now be purchased from the Item Shop.
@@ -141,20 +141,20 @@
 - Additional collectible mushrooms have been placed throughout the world.
 - Fixed plant harvesting.
 
-### Language Support
+**Language Support**
 
 - Portuguese is now officially supported.
 - All systems have been translated into Portuguese.
 - Skills have been translated into Portuguese and Russian.
 
-### Badges
+**Badges**
 
 - Badges have been added to the Achievement House.
 - Badges can be claimed after completing their respective requirements.
 - Badges can be equipped.
 - Equipped Badges are displayed in the player's nametag.
 
-### Potions
+**Potions**
 
 - Potions have been added.
 - Healing Boost instantly restores 25 HP and then restores 5 HP every 1.5 seconds, 10 times.
@@ -165,20 +165,20 @@
 - Potions can be activated using keys `1-4` or by clicking the potion.
 - A Potion Shop has been added.
 
-### Jeweler & Accessories
+**Jeweler & Accessories**
 
 - A Jeweler has been added in Los Santos.
 - Diamonds can be exchanged for accessories such as watches, necklaces and glasses.
 - The Jeweler's location can be purchased for the Radio through the Bonus Points Shop.
 
-### World & Wildlife
+**World & Wildlife**
 
 - More animals have been placed throughout the world.
 - Foxes have been added.
 - Animal kills are now logged.
 - Additional decorative Peds have been placed throughout the world.
 
-### Mission Terminals
+**Mission Terminals**
 
 - Mission Terminals have been added.
 - Standard Quests can be purchased from Mission Terminals.
@@ -189,7 +189,7 @@
 - Fixed a bug affecting the assignment of Standard Quests.
 - Additional Questlines and Standard Quests have been added.
 
-### Colony Missions
+**Colony Missions**
 
 - Colony Missions have been added.
 - Colony Missions can be completed together with other players.
@@ -197,12 +197,12 @@
 - Each Colony Mission can be completed once per real-life day.
 - Completed Colony Missions become available again after the daily script restart.
 
-### Logging & Administration
+**Logging & Administration**
 
 - All shops are now logged.
 - Team members can now view logs through the Admin Menu.
 
-### Trading Cards
+**Trading Cards**
 
 - Trading Card Packs have been added.
 - Trading Card Packs can be opened through the Inventory.
@@ -214,7 +214,7 @@
 - This bonus applies across playthroughs and across characters.
 - The Album can currently be completed up to 5 times.
 
-### Garages & Furniture
+**Garages & Furniture**
 
 - Additional Server Underground Garages have been added.
 - A Furniture Store has been added in Los Santos.
@@ -222,7 +222,7 @@
 - Purchased furniture is stored in the Inventory under the Furniture category.
 - Text is now displayed above Server Underground Garage pickups.
 
-### Companions
+**Companions**
 
 - Companions have been added.
 - Companions are available from Level 100.
@@ -232,7 +232,7 @@
 - The Companion Terminal can be found inside Dillimore's Hope.
 - Companions can be purchased using money and Brain Mass.
 
-### Additional Fixes & Improvements
+**Additional Fixes & Improvements**
 
 - Text is now displayed above side mini-quest Peds requesting food or drink items.
 - Fixed the Weapon Dealer UI not displaying the required number of Weapon Parts.
@@ -246,7 +246,7 @@
 - Using the Skill Terminal for the first time grants an Inventory Expansion that allows the Skill Terminal to be opened from anywhere.
 - Regardless of how many times Bigfoot has been killed, players can now collect a maximum of 9,999 Minigun Ammo every 4 hours.
 
-### Money Transporter Activity
+**Money Transporter Activity**
 
 - Each of the 24 zones now contains two loadable Money Transporters.
 - Once a transporter has been fully loaded and the activity begins, the remaining time is displayed above the transporter.
@@ -258,16 +258,16 @@
 - Money Bags can now be dropped by pressing `E`.
 - An Achievement Series with a Trophy has been added to the activity.
 
-### Colonies
+**Colonies**
 
-#### Colony Payday & Flag
+_Colony Payday & Flag_
 
 - Colony Payday now displays how much EXP and money the player would have received from the Flag if they do not currently own it.
 - The Flag now correctly changes Interior and Dimension.
 - The Flag can now be dropped by pressing `E`.
 - A respawn timer is displayed above dropped Flags.
 
-#### Goods Delivery
+_Goods Delivery_
 
 - The Goods Delivery drop-off point is now only displayed to the driver of the transporter.
 - Fixed an issue where only 7 crates could be selected instead of the intended 8.
@@ -277,12 +277,12 @@
 - The remaining time is displayed above the transporter.
 - The Goods Delivery activity location has received new mapping.
 
-#### Weapon Transporter
+_Weapon Transporter_
 
 - The remaining time for the Weapon Transporter activity is now displayed above the boat.
 - An Achievement Series with a Trophy has been added to the Weapon Transporter activity.
 
-#### Colony Warehouses
+_Colony Warehouses_
 
 - Purchasing a Warehouse now immediately updates the list under `F7`.
 - Warehouses under `F7` now display the maximum item capacity.
@@ -290,17 +290,17 @@
 - Warehouse prices are now displayed.
 - Required Warehouse levels are now displayed.
 
-#### Trash Compactor
+_Trash Compactor_
 
 - The Trash Compactor now displays how much EXP and money each item provides.
 - It also displays the total amount of EXP and money the Colony will receive when starting the Trash Compactor.
 
-#### Colony Menu
+_Colony Menu_
 
 - Colony Menu tabs can now only be selected once the Colony has reached the required level.
 - Missing Colony Menu texts have been translated.
 
-#### Zombie Experiments
+_Zombie Experiments_
 
 - The maximum Zombie Level is now 10.
 - The cost of the next level is now displayed in the window.
@@ -312,7 +312,7 @@
 - The amount of EXP generated by a Zombie is now displayed in the Zombie Overview.
 - Generated EXP is also displayed in the Experiment Completion window.
 
-#### Laboratory Battles
+_Laboratory Battles_
 
 - Laboratory map markers are now displayed in the color of the Colony that currently controls the Laboratory.
 - A public message is now displayed whenever a Colony attacks a Laboratory.
@@ -322,47 +322,47 @@
 - Rewards generated by Laboratories during Colony Payday can now be viewed in the Colony Menu under `F7`.
 - Six different Laboratory Bonuses have been added to the Colony Menu.
 
-##### Bonus 1
+_Bonus 1_
 
 - Reward: 3,750 EXP × current Colony Level
 - Additional reward: +750 EXP per Colony member who is online at the time of activation
 - Required Laboratories: 2
 - Cooldown: 6 hours
 
-##### Bonus 2
+_Bonus 2_
 
 - Reward: $750 × current Colony Level
 - Additional reward: +$125 per Colony member who is online at the time of activation
 - Required Laboratories: 4
 - Cooldown: 6 hours
 
-##### Bonus 3
+_Bonus 3_
 
 - Reward: 50 Brain Mass × current Colony Level
 - Additional reward: +10 Brain Mass per Colony member who is online at the time of activation
 - Required Laboratories: 6
 - Cooldown: 12 hours
 
-##### Bonus 4
+_Bonus 4_
 
 - Reward: 250 random Loot Items
 - Additional reward: +10 Loot Items per Colony member who is online at the time of activation
 - Required Laboratories: 8
 - Cooldown: 12 hours
 
-##### Bonus 5
+_Bonus 5_
 
 - Reward: One additional Player Slot and one additional Vehicle Slot for the Colony
 - Required Laboratories: 10
 - Cooldown: 168 hours
 
-##### Bonus 6
+_Bonus 6_
 
 - Reward: The Colony gains one Level
 - Required Laboratories: All Laboratories
 - Cooldown: 168 hours
 
-##### Laboratory Bonus Rules
+_Laboratory Bonus Rules_
 
 - Once the required number of Laboratories has been captured, the corresponding Bonus can be activated.
 - If the Colony later falls below the required number of Laboratories, the cooldown continues running.
@@ -370,7 +370,7 @@
 - The Colony Menu now contains information explaining how Laboratory Battles work.
 - Clicking a Laboratory now displays an image of that Laboratory.
 
-#### Colony Invitations
+_Colony Invitations_
 
 - Colony Invitations must now be accepted within 60 seconds.
 - While a player already has an active Colony Invitation, they cannot receive another invitation until the current invitation has expired or been handled.
