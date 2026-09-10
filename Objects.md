@@ -18,4 +18,4 @@ You can acquire and place various objects in the game. 🎮✨
 |Black Board|Place a black board and add text to it. Other players can read the bulletin board by clicking on it.|Buyable in Zone 1|
 |Campfire|Place a campfire and heal yourself up to 75 HP every 10 minutes at it.|Craftable Item|
 |Safe|Place a safe and store money in it.|Buyable in Zone 12|
-|Storage Crate|/|
+|Storage Crate|/|/|
