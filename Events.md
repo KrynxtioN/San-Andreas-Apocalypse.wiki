@@ -1,7 +1,5 @@
 ## Valentine's Day 💘
 
-W.I.P
-
 ## 🎃 Halloween Event 🎃
 
 The Halloween Event runs from **October 1st until November 5th**.  
@@ -84,8 +82,3 @@ Two special Halloween questlines await, offering amazing rewards such as:
 | Collect pumpkins | 6,000 |
 
 After completing each level, you will receive a Halloween Key. These keys can be used to open special chests. If you open all three chests, you will unlock the Skeleton Outfit, which grants 15 experience points per zombie kill and 1 pumpkin while wearing it.
-
-
-## Christmas 🎄
-
-W.I.P
