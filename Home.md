@@ -3,7 +3,7 @@
 </p>
 
 Gameserver: mtasa://179.61.132.118:22003   
-_**(Information about new systems since update 1.1.0 is not included in this wiki)**_
+_**(Information about new systems introduced since update 1.1.0 is not included in this wiki. Some smaller details may also be missing, such as certain item descriptions.)**_
 
 ### 🌍 Welcome to San Andreas Apocalypse
 
